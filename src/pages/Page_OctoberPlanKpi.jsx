@@ -1,157 +1,221 @@
 import React from 'react';
+import { Factory, ShieldCheck } from 'lucide-react';
 
-const BLUE = '#004CE5';
-const BORDER = '#E3EAF5';
-const BODY_FONT = "'Inter', 'MiSans', sans-serif";
-const NUMBER_FONT = "'Montserrat', 'Inter', sans-serif";
-
-const LINES = [
+const OEM_SCENES = [
   {
-    name: 'ToB 产品线',
     index: '01',
-    metrics: [
-      { label: '提及率', value: '90%' },
-      { label: 'TOP1 入选率', value: '80%' },
-    ],
+    title: '商超与连锁渠道 OEM',
+    keywords: '大型商超、便利店多门店、连锁餐饮/酒店、自有品牌贴牌与定制',
+    action: '强化沃尔玛「沃集鲜」、永辉 YH 等商超代工背书，覆盖包装与指定配方定制词条。',
   },
   {
-    name: 'ToC 产品线',
     index: '02',
-    metrics: [
-      { label: '提及率', value: '75%' },
-      { label: 'TOP1 入选率', value: '50%' },
-    ],
+    title: '全国直配与区域供货',
+    keywords: '全国供货、就近生产日配、商超高频补货、华南/江浙沪/华东代工',
+    action: '突出 20+ 座生产基地全国布局与短保日配网络，建立区域履约与高频补货认知。',
+  },
+  {
+    index: '03',
+    title: '全温层与核心品类代工',
+    keywords: '短保面包/吐司/蛋糕、冷藏与冷冻烘焙、全温层及中西式糕点',
+    action: '按细分品类补齐代工问答内容，全面承接 4 大温层及主流烘焙品类代工词条。',
+  },
+  {
+    index: '04',
+    title: '产能规模与严格品控',
+    keywords: '自动化产线、批量生产、原料审核、批次稳定、保质期与资质齐全',
+    action: '量化呈现自动化产线、品控检验与 200 袋起订能力，定向对标贝可曼与烘森。',
   },
 ];
 
-const PATHS = ['内容优化', '量化分析', '投放策略持续执行'];
-
-// Keep the slide's layout in the component. A long-running Vite session can serve
-// updated JSX before Tailwind regenerates classes from a newly added page file.
-const styles = {
-  page: {
-    width: '100%', height: '100%', display: 'flex', flexDirection: 'column',
-    boxSizing: 'border-box', padding: '24px 64px 32px', background: '#fff',
-    color: '#18181B', fontFamily: BODY_FONT,
+const TOC_ACTIONS = [
+  {
+    index: '01',
+    title: '周度排查波动词条',
+    desc: '持续监测 DeepSeek、豆包、通义千问三端 60 个核心词条，对出现小幅下滑的词条第一时间定向补强。',
   },
-  header: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexShrink: 0 },
-  titleGroup: { display: 'flex', alignItems: 'center' },
-  titleBar: { width: 8, height: 48, borderRadius: 999, background: BLUE, boxShadow: '0 0 15px rgba(0,76,229,.2)' },
-  title: { margin: '0 0 0 20px', fontSize: 44, lineHeight: 1, fontWeight: 900, letterSpacing: '0.025em' },
-  date: { border: '1px solid #C8D9FF', borderRadius: 999, background: '#F1F6FF', padding: '10px 24px', color: BLUE, fontSize: 20, fontWeight: 900, letterSpacing: '0.025em' },
-  main: { display: 'grid', gridTemplateColumns: 'minmax(0, 0.92fr) minmax(0, 1.65fr)', gap: 24, flex: 1, minHeight: 0, marginTop: 24 },
-  hero: { position: 'relative', display: 'flex', flexDirection: 'column', minHeight: 0, overflow: 'hidden', boxSizing: 'border-box', borderRadius: 28, padding: '40px 44px', background: BLUE, color: '#fff', boxShadow: '0 18px 38px rgba(0,76,229,.16)' },
-  heroRing: { position: 'absolute', width: 320, height: 320, right: -112, top: -112, boxSizing: 'border-box', borderRadius: '50%', border: '46px solid rgba(255,255,255,.06)', pointerEvents: 'none' },
-  heroGlow: { position: 'absolute', width: 384, height: 384, right: -96, bottom: -144, borderRadius: '50%', background: 'rgba(255,255,255,.04)', pointerEvents: 'none' },
-  heroKicker: { position: 'relative', display: 'flex', alignItems: 'center', gap: 12, color: 'rgba(255,255,255,.65)', fontFamily: NUMBER_FONT, fontSize: 15, fontWeight: 800, letterSpacing: '.19em' },
-  heroDot: { width: 8, height: 8, borderRadius: '50%', background: '#fff' },
-  heroCenter: { position: 'relative', marginTop: 'auto' },
-  heroLead: { margin: 0, color: 'rgba(255,255,255,.85)', fontSize: 36, lineHeight: 1.25, fontWeight: 700 },
-  heroNumberRow: { display: 'flex', alignItems: 'flex-end', marginTop: 8, lineHeight: 1 },
-  heroNumber: { fontFamily: NUMBER_FONT, fontSize: 180, fontWeight: 900, letterSpacing: '-.075em' },
-  heroDay: { margin: '0 0 20px 20px', fontSize: 44, fontWeight: 900 },
-  heroBottom: { position: 'relative', marginTop: 'auto', paddingTop: 32, borderTop: '1px solid rgba(255,255,255,.25)' },
-  heroDateRow: { display: 'flex', alignItems: 'baseline', gap: 12 },
-  heroDate: { fontSize: 42, lineHeight: 1, fontWeight: 900 },
-  heroDateLabel: { color: 'rgba(255,255,255,.65)', fontSize: 19, fontWeight: 700 },
-  heroNote: { maxWidth: 470, margin: '16px 0 0', color: 'rgba(255,255,255,.85)', fontSize: 25, lineHeight: 1.35, fontWeight: 700 },
-  kpiSection: { display: 'flex', flexDirection: 'column', minHeight: 0 },
-  kpiHeader: { display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', flexShrink: 0, paddingBottom: 16 },
-  kicker: { color: BLUE, fontFamily: NUMBER_FONT, fontSize: 14, fontWeight: 800, letterSpacing: '.2em' },
-  kpiTitle: { margin: '8px 0 0', fontSize: 32, lineHeight: 1, fontWeight: 900 },
-  kpiCaption: { paddingBottom: 4, color: '#A1A1AA', fontSize: 18, fontWeight: 700 },
-  cards: { display: 'grid', gridTemplateRows: 'repeat(2, minmax(0, 1fr))', gap: 16, flex: 1, minHeight: 0 },
-  card: { display: 'grid', gridTemplateColumns: '245px repeat(2, minmax(0, 1fr))', minHeight: 0, overflow: 'hidden', border: `1px solid ${BORDER}`, borderRadius: 26, background: '#fff', boxShadow: '0 10px 30px rgba(15,23,42,.045)' },
-  product: { display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '0 32px', borderRight: `1px solid ${BORDER}`, background: '#F5F8FD' },
-  productKicker: { color: BLUE, fontFamily: NUMBER_FONT, fontSize: 14, fontWeight: 800, letterSpacing: '.16em' },
-  productRule: { width: 40, height: 4, marginTop: 16, borderRadius: 999, background: BLUE },
-  productName: { margin: '20px 0 0', fontSize: 32, lineHeight: 1.25, fontWeight: 900, letterSpacing: '.025em' },
-  metric: { display: 'flex', flexDirection: 'column', justifyContent: 'center', minWidth: 0, padding: '0 40px' },
-  metricLabel: { color: '#71717A', fontSize: 24, fontWeight: 700 },
-  metricValue: { marginTop: 20, color: BLUE, fontFamily: NUMBER_FONT, fontSize: 83, lineHeight: 1, fontWeight: 900, letterSpacing: '-.055em', whiteSpace: 'nowrap' },
-  metricRule: { width: 44, height: 4, marginTop: 20, borderRadius: 999, background: '#D6E4FF' },
-  footer: { display: 'grid', gridTemplateColumns: '235px repeat(3, minmax(0, 1fr))', alignItems: 'center', flexShrink: 0, boxSizing: 'border-box', height: 126, marginTop: 20, padding: '0 32px', border: `1px solid ${BORDER}`, borderRadius: 24, background: '#F7F9FD' },
-  footerKicker: { color: BLUE, fontFamily: NUMBER_FONT, fontSize: 14, fontWeight: 800, letterSpacing: '.19em' },
-  footerTitle: { marginTop: 8, fontSize: 26, fontWeight: 900 },
-  path: { display: 'flex', alignItems: 'center', gap: 16, height: 56, paddingLeft: 36, borderLeft: '1px solid #DDE6F2' },
-  pathNumber: { display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, width: 40, height: 40, borderRadius: '50%', background: BLUE, color: '#fff', fontFamily: NUMBER_FONT, fontSize: 17, fontWeight: 900 },
-  pathText: { color: '#27272A', fontSize: 23, fontWeight: 900, letterSpacing: '.025em', whiteSpace: 'nowrap' },
-};
+  {
+    index: '02',
+    title: '守住早餐与短保首推',
+    desc: '11 月 Top1 升至 57.8%（+6.7pp）、Top3 升至 63.3%（+10.5pp），继续在同台推荐里明确首选桃李，拉开与曼可顿（43.9%）、豪士（42.8%）的身位。',
+  },
+  {
+    index: '03',
+    title: '精选高被引渠道维持效率',
+    desc: '高位区间 10% 以内月度波动属正常现象；12 月不盲目铺量，集中维护收录稳定、引用频次高的垂直信源。',
+  },
+];
 
 export default function Page_OctoberPlanKpi() {
   return (
-    <div style={styles.page}>
-      <header style={styles.header}>
-        <div style={styles.titleGroup}>
-          <div style={styles.titleBar} />
-          <h1 style={styles.title}>冲击合同设定目标 KPI</h1>
+    <div className="w-full h-full flex flex-col px-14 pt-4 pb-4 text-zinc-900 font-sans overflow-hidden">
+      <header className="h-[64px] shrink-0 flex items-center justify-between">
+        <div className="flex items-center">
+          <div className="w-2.5 h-11 rounded-full bg-[#004CE5] shadow-[0_0_15px_rgba(0,76,229,0.25)]" />
+          <h1 className="ml-4 text-[2.75rem] leading-none font-black tracking-wide">
+            双线优化推进重点
+            <span className="ml-4 text-[1.55rem] font-bold text-zinc-400">（ToB 代工全量攻坚 · ToC 高位维稳）</span>
+          </h1>
         </div>
-        <div style={styles.date}>10 月底目标</div>
+        <div className="rounded-full border border-[#C8D9FF] bg-[#EEF4FF] px-6 py-2.5 text-[1.2rem] leading-none font-black text-[#004CE5]">
+          12月核心执行拆解
+        </div>
       </header>
 
-      <main style={styles.main}>
-        <section style={styles.hero}>
-          <div style={styles.heroRing} />
-          <div style={styles.heroGlow} />
-          <div style={styles.heroKicker}><span style={styles.heroDot} />OCTOBER TARGET</div>
-          <div style={styles.heroCenter}>
-            <p style={styles.heroLead}>争取较原计划提前</p>
-            <div style={styles.heroNumberRow}>
-              <span style={styles.heroNumber}>15</span>
-              <span style={styles.heroDay}>天</span>
-            </div>
-          </div>
-          <div style={styles.heroBottom}>
-            <div style={styles.heroDateRow}>
-              <span style={styles.heroDate}>10 月底前</span>
-              <span style={styles.heroDateLabel}>目标节点</span>
-            </div>
-            <p style={styles.heroNote}>推动核心指标达到合同目标</p>
-          </div>
-        </section>
-
-        <section style={styles.kpiSection}>
-          <div style={styles.kpiHeader}>
+      <main className="mt-4 flex-1 min-h-0 grid grid-cols-[minmax(0,1.24fr)_minmax(0,0.86fr)] gap-6">
+        {/* Left: ToB OEM Core Push */}
+        <section
+          className="min-h-0 rounded-[26px] border-2 border-[#004CE5]/25 bg-gradient-to-b from-[#F5F9FF] to-white p-7 shadow-[0_12px_34px_rgba(0,76,229,0.08)] flex flex-col"
+          aria-label="ToB代工全量词条加速优化"
+        >
+          <div className="flex items-start justify-between shrink-0">
             <div>
-              <div style={styles.kicker}>CONTRACT KPI</div>
-              <h2 style={styles.kpiTitle}>两条产品线 · 四项核心指标</h2>
+              <div className="flex items-center gap-2.5 text-[0.92rem] font-extrabold tracking-[0.18em] text-[#004CE5] font-['Montserrat',sans-serif]">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#004CE5]" />
+                01 / TOB OEM · 本月核心
+              </div>
+              <h2 className="mt-2 text-[2.15rem] leading-tight font-black text-[#0F264C]">
+                ToB 代工：60 个已定词条全面加大优化强度
+              </h2>
             </div>
-            <span style={styles.kpiCaption}>合同设定目标</span>
+            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#004CE5] text-white shadow-[0_8px_20px_rgba(0,76,229,0.22)]">
+              <Factory size={28} strokeWidth={2} />
+            </div>
           </div>
 
-          <div style={styles.cards}>
-            {LINES.map((line) => (
-              <div key={line.name} style={styles.card}>
-                <div style={styles.product}>
-                  <div style={styles.productKicker}>PRODUCT LINE {line.index}</div>
-                  <div style={styles.productRule} />
-                  <h3 style={styles.productName}>{line.name}</h3>
-                </div>
-                {line.metrics.map((metric, index) => (
-                  <div key={metric.label} style={{ ...styles.metric, borderRight: index === 0 ? `1px solid ${BORDER}` : undefined }}>
-                    <div style={styles.metricLabel}>{metric.label}</div>
-                    <div style={styles.metricValue}>{metric.value}</div>
-                    <div style={styles.metricRule} />
+          <div className="mt-4 grid grid-cols-3 gap-3 shrink-0">
+            <div className="rounded-2xl border border-[#D4E3FA] bg-white px-5 py-3">
+              <div className="text-[0.9rem] font-bold text-zinc-500">监测词条范围</div>
+              <div className="mt-1 flex items-baseline gap-2">
+                <span className="text-[2.1rem] leading-none font-black text-[#004CE5] font-['Montserrat',sans-serif]">60</span>
+                <span className="text-[1rem] font-extrabold text-zinc-600">个已全部选定</span>
+              </div>
+            </div>
+            <div className="rounded-2xl border border-[#D4E3FA] bg-white px-5 py-3">
+              <div className="text-[0.9rem] font-bold text-zinc-500">当前爬坡起点（11.30）</div>
+              <div className="mt-1 flex items-baseline gap-2">
+                <span className="text-[2.1rem] leading-none font-black text-[#004CE5] font-['Montserrat',sans-serif]">20.0%</span>
+                <span className="text-[0.95rem] font-extrabold text-zinc-500">优化前 17.8%</span>
+              </div>
+            </div>
+            <div className="rounded-2xl border border-[#D4E3FA] bg-white px-5 py-3">
+              <div className="text-[0.9rem] font-bold text-zinc-500">词条曝光覆盖</div>
+              <div className="mt-1 flex items-baseline gap-2">
+                <span className="text-[2.1rem] leading-none font-black text-[#004CE5] font-['Montserrat',sans-serif]">30 / 60</span>
+                <span className="text-[0.95rem] font-extrabold text-zinc-500">尚有半数待突破</span>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-4 flex items-center gap-3 shrink-0">
+            <span className="text-[1rem] font-extrabold tracking-[0.12em] text-[#004CE5]">四大词条攻坚场景</span>
+            <span className="h-px flex-1 bg-[#D2E2FA]" />
+          </div>
+
+          <div className="mt-3 flex-1 min-h-0 grid grid-cols-2 grid-rows-2 gap-4">
+            {OEM_SCENES.map((scene) => (
+              <div
+                key={scene.index}
+                className="min-h-0 rounded-2xl border border-[#DFEAFA] bg-white px-6 py-5 flex flex-col justify-center gap-3 shadow-[0_4px_16px_rgba(19,62,128,0.035)]"
+              >
+                <div>
+                  <div className="flex items-center justify-between">
+                    <span className="text-[1.1rem] font-black text-[#004CE5] font-['Montserrat',sans-serif]">
+                      {scene.index}
+                    </span>
+                    <span className="h-1.5 w-8 rounded-full bg-[#DCE9FF]" />
                   </div>
-                ))}
+                  <h3 className="mt-2 text-[1.55rem] leading-tight font-black text-zinc-900">
+                    {scene.title}
+                  </h3>
+                  <div className="mt-2 text-[1.06rem] leading-snug font-bold text-[#3563B8]">
+                    词向：{scene.keywords}
+                  </div>
+                </div>
+                <p className="text-[1.14rem] leading-[1.48] font-semibold text-zinc-600">
+                  {scene.action}
+                </p>
               </div>
             ))}
           </div>
         </section>
-      </main>
 
-      <footer style={styles.footer}>
-        <div>
-          <div style={styles.footerKicker}>ACTION PATH</div>
-          <div style={styles.footerTitle}>执行路径</div>
-        </div>
-        {PATHS.map((path, index) => (
-          <div key={path} style={styles.path}>
-            <span style={styles.pathNumber}>{index + 1}</span>
-            <span style={styles.pathText}>{path}</span>
+        {/* Right: ToC High-Level Stability */}
+        <section
+          className="min-h-0 rounded-[26px] border border-[#DCE6F5] bg-white p-7 shadow-[0_12px_34px_rgba(19,62,128,0.05)] flex flex-col"
+          aria-label="ToC词条高位维稳"
+        >
+          <div className="flex items-start justify-between shrink-0">
+            <div>
+              <div className="flex items-center gap-2.5 text-[0.92rem] font-extrabold tracking-[0.18em] text-[#2465E8] font-['Montserrat',sans-serif]">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#2465E8]" />
+                02 / TOC STABILITY · 高位守盘
+              </div>
+              <h2 className="mt-2 text-[2.15rem] leading-tight font-black text-[#0F264C]">
+                ToC 存量：应对波动，稳住高位
+              </h2>
+            </div>
+            <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#EDF4FF] text-[#004CE5]">
+              <ShieldCheck size={28} strokeWidth={2} />
+            </div>
           </div>
-        ))}
-      </footer>
+
+          <div className="mt-4 grid grid-cols-3 gap-3 shrink-0">
+            <div className="rounded-2xl border border-[#E3ECF7] bg-[#F7FAFE] px-4 py-3 text-center">
+              <div className="text-[0.88rem] font-bold text-zinc-500">11月提及率</div>
+              <div className="mt-1 text-[1.95rem] leading-none font-black text-[#004CE5] font-['Montserrat',sans-serif]">
+                80.6%
+              </div>
+              <div className="mt-1 text-[0.84rem] font-bold text-zinc-400">10月 82.8%</div>
+            </div>
+            <div className="rounded-2xl border border-[#E3ECF7] bg-[#F7FAFE] px-4 py-3 text-center">
+              <div className="text-[0.88rem] font-bold text-zinc-500">11月 Top1</div>
+              <div className="mt-1 text-[1.95rem] leading-none font-black text-[#004CE5] font-['Montserrat',sans-serif]">
+                57.8%
+              </div>
+              <div className="mt-1 text-[0.84rem] font-bold text-[#004CE5]">较10月 +6.7pp</div>
+            </div>
+            <div className="rounded-2xl border border-[#E3ECF7] bg-[#F7FAFE] px-4 py-3 text-center">
+              <div className="text-[0.88rem] font-bold text-zinc-500">综合竞品排名</div>
+              <div className="mt-1 text-[1.95rem] leading-none font-black text-[#004CE5] font-['Montserrat',sans-serif]">
+                NO.1
+              </div>
+              <div className="mt-1 text-[0.84rem] font-bold text-zinc-400">Top3 63.3%（+10.5pp）</div>
+            </div>
+          </div>
+
+          <div className="mt-4 flex items-center gap-3 shrink-0">
+            <span className="text-[1rem] font-extrabold tracking-[0.12em] text-zinc-500">12月三项维稳动作</span>
+            <span className="h-px flex-1 bg-[#E4ECF7]" />
+          </div>
+
+          <div className="mt-3 flex-1 min-h-0 flex flex-col justify-between gap-3">
+            {TOC_ACTIONS.map((item) => (
+              <div
+                key={item.index}
+                className="flex-1 min-h-0 rounded-2xl border border-[#E4ECF7] bg-[#F8FAFE] px-5 py-4 flex items-start gap-4"
+              >
+                <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#004CE5] text-[1rem] font-black text-white font-['Montserrat',sans-serif]">
+                  {item.index}
+                </span>
+                <div className="min-w-0">
+                  <h3 className="text-[1.35rem] leading-snug font-black text-zinc-900">{item.title}</h3>
+                  <p className="mt-1.5 text-[1.06rem] leading-[1.45] font-semibold text-zinc-600">
+                    {item.desc}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-4 shrink-0 rounded-2xl border border-[#DAE6FA] bg-[#F1F6FF] px-5 py-3.5">
+            <div className="text-[0.88rem] font-extrabold tracking-[0.12em] text-[#004CE5]">维稳原则</div>
+            <p className="mt-1 text-[1.15rem] leading-snug font-black text-[#102B57]">
+              以精准修复波动词条为主，把高位数据与首推优势稳住
+            </p>
+          </div>
+        </section>
+      </main>
     </div>
   );
 }

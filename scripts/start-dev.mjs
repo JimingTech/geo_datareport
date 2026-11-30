@@ -1,5 +1,5 @@
-import { execFile } from 'node:child_process'
-import { mkdirSync, readFileSync } from 'node:fs'
+import { spawn } from 'node:child_process'
+import { closeSync, mkdirSync, openSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -15,37 +15,18 @@ function probe() {
     .catch(() => false)
 }
 
-function createDetached(commandLine) {
-  const ps = `
-$ErrorActionPreference = 'Stop'
-$r = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{
-  CommandLine = @'
-${commandLine}
-'@
-  CurrentDirectory = @'
-${root}
-'@
-}
-if ($r.ReturnValue -ne 0) { throw "Win32_Process.Create failed: $($r.ReturnValue)" }
-Write-Output $r.ProcessId
-`.trim()
-
-  return new Promise((resolve, reject) => {
-    execFile(
-      'powershell.exe',
-      ['-NoProfile', '-NonInteractive', '-Command', ps],
-      { cwd: root, windowsHide: true },
-      (err, stdout, stderr) => {
-        if (err) {
-          reject(new Error((stderr || stdout || err.message).toString().trim()))
-          return
-        }
-        const pid = Number(String(stdout).trim().split(/\r?\n/).filter(Boolean).pop())
-        if (!pid) reject(new Error(`未拿到独立进程号: ${stdout}`))
-        else resolve(pid)
-      },
-    )
+function startDetached() {
+  const fd = openSync(logFile, 'a')
+  const child = spawn(process.execPath, [viteBin], {
+    cwd: root,
+    detached: true,
+    windowsHide: true,
+    stdio: ['ignore', fd, fd],
   })
+  child.unref()
+  closeSync(fd)
+  if (!child.pid) throw new Error('未拿到独立进程号')
+  return child.pid
 }
 
 async function waitUntilUp() {
@@ -64,8 +45,7 @@ if (await probe()) {
 
 mkdirSync(logDir, { recursive: true })
 
-const commandLine = `cmd.exe /d /s /c ""${process.execPath}" "${viteBin}" >> "${logFile}" 2>&1"`
-const pid = await createDetached(commandLine)
+const pid = startDetached()
 const up = await waitUntilUp()
 
 if (!up) {

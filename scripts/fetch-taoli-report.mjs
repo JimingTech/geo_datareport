@@ -176,6 +176,10 @@ async function fetchDay(projectId, date) {
 }
 
 async function main() {
+  if (!process.argv.includes('--allow-october-overwrite')) {
+    console.error('已停用：这个脚本会按 9月22日 / 10月29日覆盖整份数据。11月 ToC 用 scripts/fetch-taoli-toc-nov.mjs。');
+    process.exit(1);
+  }
   const user = await login();
   console.log(`已登录: ${user.name} (${user.company_name})`);
 

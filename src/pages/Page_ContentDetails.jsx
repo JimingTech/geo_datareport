@@ -7,7 +7,7 @@ const PLATFORMS = [
   { key: 'qwen', label: '通义千问', color: 'bg-purple-500' },
 ];
 
-export function ContentDetailsPage({ productKey, title }) {
+export function ContentDetailsPage({ productKey, title, monthLabel = '2026年10月' }) {
   const detail = contentDetails[productKey];
   const topArticles = detail.top10;
   const {
@@ -26,7 +26,7 @@ export function ContentDetailsPage({ productKey, title }) {
         <div className="w-2 h-10 bg-[#004CE5] rounded-full shadow-[0_0_15px_rgba(0,76,229,0.25)]" />
         <h1 className="text-4xl font-black text-zinc-900 tracking-wider ml-4 flex items-center">
           {title}
-          <span className="text-2xl font-bold text-zinc-400 ml-4">（2026年10月）</span>
+          <span className="text-2xl font-bold text-zinc-400 ml-4">（{monthLabel}）</span>
         </h1>
       </div>
 
@@ -147,5 +147,5 @@ export function ContentDetailsPage({ productKey, title }) {
 }
 
 export default function Page_ContentDetails() {
-  return <ContentDetailsPage productKey="toc" title="桃李面包 ToC 投放明细" />;
+  return <ContentDetailsPage productKey="toc" title="桃李面包 ToC 投放明细" monthLabel="2026年11月" />;
 }

@@ -1,162 +1,142 @@
+import React from 'react';
+
 const WORK_ITEMS = [
   {
     index: '01',
-    title: '量化系统开始发力',
-    shortTitle: '量化系统',
-    description:
-      '经过前期约1.5个月的数据积累、模型学习和效果回测，量化系统逐步进入稳定应用阶段。10月将进一步用于识别高效词条、内容方向及投放渠道，提高整体优化效率。',
-    focus: '识别高效词条与方向',
-    timeline: '高效词条、内容方向与渠道识别',
-    color: '#004CE5',
-    barStart: '0%',
-    barWidth: '52%',
+    title: 'ToB 代工全量加速优化',
+    tag: '本月核心',
+    featured: true,
+    status: '60 个词条已全部选定 · 当前提及率 20.5% · Top1 6.0%',
+    summary: '全部词条已选定，12 月作为本月核心全面加大内容与投放强度。',
+    points: [
+      '围绕全部 60 个已定词条集中放量，覆盖商超/连锁 OEM、全国直配日配、全温层品类及产能品控。',
+      '对标贝可曼、烘森等头部竞品，加快词条覆盖面、提及率与首推爬坡。',
+    ],
+    focus: '全量词条加大强度，推动数据加速爬坡',
   },
   {
     index: '02',
-    title: 'Agent 内容能力持续迭代',
-    shortTitle: 'Agent 内容',
-    description:
-      '基于前期已发布内容及AI端实际反馈，持续对内容结构、表达方式和有效信息进行复盘学习，提高内容生成的精准度、准确性和效率，同时提升单篇内容的利用率。',
-    focus: '提升生成质量与利用率',
-    timeline: '内容复盘与生成能力迭代',
-    color: '#2465E8',
-    barStart: '38%',
-    barWidth: '62%',
+    title: 'ToC 词条高位维稳',
+    tag: '高位维稳',
+    featured: false,
+    status: '提及率 78.5% · Top1 54.8% · NO.1',
+    summary: '目前在高位区间存在一定波动，12 月重点稳住核心数据、防止回落。',
+    points: [
+      '按周排查波动词条，对出现下滑的核心词及时补强。',
+      '在早餐、早八、短保等高频词继续守住桃李首推，维持高被引渠道。',
+    ],
+    focus: '尽量把提及率与首推稳在高位区间',
   },
   {
     index: '03',
-    title: '持续推进内容撰写',
-    shortTitle: '内容撰写',
-    description:
-      '按照不同产品线及重点优化词条，持续完成相关内容的策划与撰写，补充重点场景和核心问题的内容覆盖。',
-    focus: '补齐场景与核心问题',
-    timeline: '产品线、重点词条与场景内容',
-    color: '#3977ED',
-    barStart: '0%',
-    barWidth: '100%',
-  },
-  {
-    index: '04',
-    title: '优化投放策略',
-    shortTitle: '投放策略',
-    description:
-      '分析桃李面包当前AI引用信源结构，持续监测不同平台的收录及引用偏好，进一步筛选引用稳定、收录效果较好的垂直平台，提高有效投放占比。',
-    focus: '提高有效投放占比',
-    timeline: '信源监测与垂直平台筛选',
-    color: '#4C86EE',
-    barStart: '20%',
-    barWidth: '64%',
-  },
-  {
-    index: '05',
-    title: '监测重点竞品动作',
-    shortTitle: '竞品监测',
-    description:
-      '持续关注行业内表现较好的重点竞品，监测其近期在GEO相关内容、渠道及投入方面的动作，为后续优化策略调整提供参考。',
-    focus: '为策略调整提供参考',
-    timeline: '竞品内容、渠道与投入监测',
-    color: '#6095F0',
-    barStart: '44%',
-    barWidth: '56%',
+    title: '年前新品提前确认',
+    tag: '提前确认',
+    featured: false,
+    status: '对应春节档期 · 提前 4–6 周筹备',
+    summary: '年前可能上线新品及春节礼盒，12 月提前确认，避免临近旺季临时启动。',
+    points: [
+      '尽早对齐年前拟上线新品清单、主打款及核心卖点，锁定对应场景词条。',
+      '同步筹备首批内容与投放渠道，为 1 月节前消费高峰预留收录爬坡周期。',
+    ],
+    focus: '12 月内敲定年前新品与对应词条',
   },
 ];
 
-const PERIODS = ['10.7—10.12', '10.13—10.19', '10.20—10.26', '10.27—10.31'];
-const PERIOD_WIDTHS = '24% 28% 28% 20%';
-
 export default function Page_OctoberPlanWork() {
   return (
-    <div className="w-full h-full flex flex-col px-16 pt-3 pb-3 text-zinc-900 font-sans">
-      <header className="h-[68px] shrink-0 flex items-center justify-between">
-        <div className="flex items-center">
-          <div className="w-2.5 h-12 rounded-full bg-[#004CE5] shadow-[0_0_15px_rgba(0,76,229,0.25)]" />
-          <h1 className="ml-5 text-[3rem] leading-none font-black tracking-wide">详细工作安排</h1>
-        </div>
-        <div className="rounded-full bg-[#E9F1FF] px-6 py-2.5 text-[1.35rem] leading-none font-black text-[#004CE5]">
-          10月7日—10月31日
-        </div>
+    <div className="w-full h-full flex flex-col bg-white px-14 pt-3 pb-4 text-zinc-900 font-sans overflow-hidden">
+      <header className="h-[54px] shrink-0 flex items-center">
+        <div className="w-2.5 h-11 rounded-full bg-[#004CE5] shadow-[0_0_15px_rgba(0,76,229,0.22)]" />
+        <h1 className="ml-4 text-[44px] leading-none font-black tracking-wide text-zinc-900">
+          12月工作安排
+        </h1>
+        <span className="ml-5 text-[26px] leading-none font-bold text-zinc-400">
+          2026年12月
+        </span>
       </header>
 
-      <div className="mt-4 flex-1 min-h-0 grid grid-rows-[minmax(0,1.16fr)_minmax(0,1fr)] gap-4">
-        <section className="grid grid-cols-5 gap-4 min-h-0" aria-label="五项详细工作内容">
-          {WORK_ITEMS.map((item) => (
-            <article
-              key={item.index}
-              className="min-w-0 min-h-0 overflow-hidden rounded-[23px] border border-[#DCE7F8] bg-gradient-to-b from-[#F8FBFF] to-white shadow-[0_12px_28px_rgba(19,62,128,0.08)] flex flex-col"
+      <section
+        className="mt-5 flex-1 min-h-0 grid grid-rows-3 gap-5"
+        aria-label="12月三项重点工作"
+      >
+        {WORK_ITEMS.map((item) => (
+          <article
+            key={item.index}
+            className={`min-h-0 overflow-hidden rounded-[18px] border bg-white shadow-[0_6px_22px_rgba(19,62,128,0.05)] grid grid-cols-[10px_430px_minmax(0,1fr)_370px] ${
+              item.featured ? 'border-[#BFD5FF]' : 'border-[#DCE4F0]'
+            }`}
+          >
+            <div
+              style={{
+                background: item.featured
+                  ? 'linear-gradient(180deg, #004CE5, #3B82F6)'
+                  : 'linear-gradient(180deg, #2563EB, #9FC0FF)',
+              }}
+            />
+
+            <div
+              className={`px-8 py-5 flex flex-col justify-center border-r border-[#E6ECF5] ${
+                item.featured ? 'bg-[#EDF3FE]' : 'bg-[#F8FAFD]'
+              }`}
             >
-              <div className="h-2 shrink-0" style={{ background: `linear-gradient(90deg, ${item.color}, #A8C7FF)` }} />
-              <div className="flex-1 min-h-0 px-5 pt-4 pb-4 flex flex-col">
-                <div className="flex items-start justify-between">
-                  <span className="text-[3.25rem] leading-none font-black font-['Montserrat',sans-serif]" style={{ color: item.color }}>
-                    {item.index}
-                  </span>
-                  <span className="mt-1 rounded-full bg-[#E9F1FF] px-2.5 py-1 text-[0.88rem] font-extrabold text-[#3165B8]">
-                    持续推进
-                  </span>
-                </div>
-                <h2 className="mt-3 min-h-[66px] text-[1.65rem] leading-[1.25] font-black text-[#102B57]">
-                  {item.title}
-                </h2>
-                <p className="mt-3 text-[1.22rem] leading-[1.48] font-semibold text-[#485B76]">
-                  {item.description}
-                </p>
-                <div className="mt-auto pt-3 border-t border-[#DDE8F7]">
-                  <div className="text-[0.82rem] font-extrabold tracking-[0.12em] text-[#7C96B8]">本月重点</div>
-                  <div className="mt-1 text-[1.05rem] leading-tight font-black" style={{ color: item.color }}>
-                    {item.focus}
-                  </div>
-                </div>
+              <div className="flex items-center justify-between">
+                <span className="text-[46px] leading-none font-black text-[#004CE5] font-['Montserrat',sans-serif]">
+                  {item.index}
+                </span>
+                <span
+                  className={`rounded-full px-4 py-1.5 text-[18px] leading-none font-extrabold ${
+                    item.featured
+                      ? 'bg-[#004CE5] text-white'
+                      : 'bg-[#E5EFFF] text-[#285BB5]'
+                  }`}
+                >
+                  {item.tag}
+                </span>
               </div>
-            </article>
-          ))}
-        </section>
-
-        <section className="min-h-0 rounded-[25px] border border-[#E4EAF2] bg-[#F7F9FC] px-7 py-5 text-zinc-900 flex flex-col" aria-label="10月工作甘特图">
-          <div className="shrink-0 flex items-center justify-between">
-            <div className="flex items-center gap-4">
-              <div className="w-1.5 h-8 rounded-full bg-[#004CE5]" />
-              <h2 className="text-[1.9rem] leading-none font-black">10月执行时间轴</h2>
-              <span className="text-[1.05rem] font-semibold text-zinc-400">五项工作并行推进</span>
-            </div>
-            <div className="text-[1rem] font-bold text-zinc-400">10.7—10.31</div>
-          </div>
-
-          <div className="mt-4 grid grid-cols-[205px_minmax(0,1fr)] items-center shrink-0">
-            <div className="text-[0.95rem] font-bold text-zinc-400">工作事项</div>
-            <div className="grid" style={{ gridTemplateColumns: PERIOD_WIDTHS }}>
-              {PERIODS.map((period) => (
-                <div key={period} className="text-center text-[1rem] leading-none font-bold text-zinc-400">
-                  {period}
-                </div>
-              ))}
-            </div>
-          </div>
-
-          <div className="mt-3 flex-1 min-h-0 grid grid-rows-5 gap-2">
-            {WORK_ITEMS.map((item) => (
-              <div key={item.index} className="grid grid-cols-[205px_minmax(0,1fr)] items-center min-h-0">
-                <div className="flex items-center gap-3 min-w-0 pr-4">
-                  <span className="shrink-0 text-[1rem] font-black text-[#004CE5] font-['Montserrat',sans-serif]">{item.index}</span>
-                  <span className="truncate text-[1.1rem] font-bold text-zinc-700">{item.shortTitle}</span>
-                </div>
-                <div className="relative h-[40px] overflow-hidden rounded-[9px] bg-white">
-                  <div className="absolute inset-0 grid" style={{ gridTemplateColumns: PERIOD_WIDTHS }} aria-hidden="true">
-                    {PERIODS.map((period, index) => (
-                      <div key={period} className={index < PERIODS.length - 1 ? 'border-r border-[#E6EDF5]' : ''} />
-                    ))}
-                  </div>
-                  <div
-                    className="absolute top-1 bottom-1 rounded-[7px] bg-[#004CE5] flex items-center px-4 min-w-0"
-                    style={{ left: item.barStart, width: item.barWidth }}
-                  >
-                    <span className="truncate text-[1.02rem] font-bold text-white">{item.timeline}</span>
-                  </div>
-                </div>
+              <h2 className="mt-3.5 text-[31px] leading-tight font-black text-zinc-900">
+                {item.title}
+              </h2>
+              <div className="mt-2.5 text-[19px] font-extrabold text-[#004CE5]">
+                {item.status}
               </div>
-            ))}
-          </div>
-        </section>
-      </div>
+            </div>
+
+            <div className="px-9 py-5 flex flex-col justify-center min-w-0">
+              <p className="text-[24px] leading-snug font-black text-zinc-900">
+                {item.summary}
+              </p>
+              <ul className="mt-3.5 flex flex-col gap-2.5">
+                {item.points.map((point) => (
+                  <li key={point} className="flex items-start gap-3">
+                    <span className="mt-2.5 h-2.5 w-2.5 shrink-0 rounded-full bg-[#004CE5]" />
+                    <span className="text-[22px] leading-[1.45] font-medium text-zinc-700">
+                      {point}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="px-8 py-5 flex flex-col justify-center border-l border-[#E6ECF5] bg-[#FAFBFD]">
+              <div className="text-[18px] font-extrabold tracking-wider text-zinc-400">
+                本月重点
+              </div>
+              <div
+                className={`mt-2.5 text-[26px] leading-[1.38] font-black ${
+                  item.featured ? 'text-[#004CE5]' : 'text-zinc-900'
+                }`}
+              >
+                {item.focus}
+              </div>
+            </div>
+          </article>
+        ))}
+      </section>
+
+      <footer className="mt-4 shrink-0 rounded-[14px] border border-[#DCE6F5] bg-[#F5F8FE] px-7 py-4 text-[22px] font-semibold text-zinc-700">
+        <span className="font-black text-[#004CE5]">推进主线：</span>
+        ToB 代工为 12 月核心发力项，ToC 稳住高位波动，年前新品尽早定品建词；已停止的 ToB 商超维持每周采集跟踪。
+      </footer>
     </div>
   );
 }

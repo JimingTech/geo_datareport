@@ -96,8 +96,8 @@ export default function Page_CompetitorAnalysis_AI() {
       <div className="flex items-center shrink-0 mb-3">
         <div className="w-2 h-10 bg-[#004CE5] rounded-full shadow-[0_0_15px_rgba(0,76,229,0.25)]" />
         <h1 className="text-4xl font-black text-zinc-900 tracking-wider ml-4 flex items-center">
-          ToB 竞品分析
-          <span className="text-2xl font-bold text-zinc-400 ml-4">（2026年10月）</span>
+          ToB 商超竞品分析
+          <span className="text-2xl font-bold text-zinc-400 ml-4">（2026年11月）</span>
         </h1>
       </div>
 
@@ -116,11 +116,11 @@ export default function Page_CompetitorAnalysis_AI() {
             </h2>
             <div className="flex-grow rounded-2xl bg-[#004CE5]/5 border border-[#004CE5]/20 p-5 flex flex-col justify-evenly min-h-0">
               <p className="text-[22px] leading-relaxed text-zinc-800 font-bold">
-                1. ToB 基本盘更稳：提及率 93.9%、Top1 82.2%、综合竞品排名 NO.1，首推断层领先（第二名盼盼仅 3.3%）。
+                1. 停止优化后提及率回落到 80.6%，仍领先最接近的曼可顿 21.2 个百分点，综合竞品排名稳居 NO.1。
               </p>
               <div className="h-px bg-[#004CE5]/10 my-1" />
               <p className="text-[22px] leading-relaxed text-zinc-800 font-bold">
-                2. 曼可顿、宾堡提及率分列 66.7%、52.2%，但对首推威胁弱。
+                2. 首推仍是断层：Top1 71.1%，第二名宾堡仅 2.2%，曼可顿、豪士、达利园同为 1.7%，首推威胁弱。
               </p>
             </div>
           </div>
@@ -134,18 +134,18 @@ export default function Page_CompetitorAnalysis_AI() {
               {[
                 {
                   num: '01',
-                  title: '守住首推断层',
-                  desc: 'Top1 82.2% 已高于 9月 73.9%，需在便利店进货、商超供货等 ToB 词条继续前置桃李，把断层优势稳住。',
+                  title: '盯住停止后的回落',
+                  desc: '提及率由 10月 93.9% 回落至 80.6%，Top1 由 82.2% 回落至 71.1%。已改为每周采集，继续跟踪回落趋势。',
                 },
                 {
                   num: '02',
-                  title: '拉开第二梯队',
-                  desc: '曼可顿、宾堡提及率分列 66.7%、52.2%，要在多品牌同台语料中明确「渠道更稳、周转更快」的差异。',
+                  title: '守住对曼可顿的领先',
+                  desc: '曼可顿是最接近的竞品（提及率 59.4%、Top1 1.7%），同台推荐里继续把桃李放在前面。',
                 },
                 {
                   num: '03',
-                  title: '高曝光转化',
-                  desc: '利用 93.9% 的提及率第一优势，把渠道进货场景的曝光继续转化成首推偏好，守住综合竞品排名 NO.1。',
+                  title: '排名仍是 NO.1',
+                  desc: '美焙辰、豪士、达利园综合竞品排名分别为 NO.3、NO.4、NO.5，停止优化后的回落暂未撼动 NO.1。',
                 },
               ].map((strat) => (
                 <div key={strat.num} className="flex items-start gap-3">
