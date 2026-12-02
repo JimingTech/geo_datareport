@@ -124,11 +124,11 @@ export default function Page_CompetitorAnalysis() {
             </h2>
             <div className="flex-grow rounded-2xl bg-[#004CE5]/5 border border-[#004CE5]/20 p-5 flex flex-col justify-evenly min-h-0">
               <p className="text-[22px] leading-relaxed text-zinc-800 font-bold">
-                1. 夸克是目前最主要的直接竞品，提及率 48.6% 紧随庞洛邮轮（53.6%），且在 Top1 提及率（25.7%）与 Top3 提及率（37.9%）上暂居第一，综合竞品排名以 39.4 分微弱领先庞洛（39.3 分）。
+                1. 夸克是目前最主要的直接竞品，提及率 49.3% 紧随庞洛邮轮（54.3%），且在 Top1 提及率（25.7%）与 Top3 提及率（37.9%）上暂居第一，综合竞品排名以 39.9 分微弱领先庞洛（39.7 分）。
               </p>
               <div className="h-px bg-[#004CE5]/10 my-1" />
               <p className="text-[22px] leading-relaxed text-zinc-800 font-bold">
-                2. 庞洛邮轮 11 月提及率达 53.6%（稳居行业 NO.1），较优化前的 40.2% 净增 13.4 个百分点；Top1 提及率由 12.1% 升至 17.9%，Top3 提及率由 21.2% 升至 34.3%，大幅拉开与后续梯队的差距。
+                2. 庞洛邮轮 11 月提及率达 54.3%（稳居行业 NO.1），较优化前的 40.2% 净增 14.1 个百分点；Top1 提及率由 12.1% 升至 17.9%，Top3 提及率由 21.2% 升至 34.3%，大幅拉开与后续梯队的差距。
               </p>
             </div>
           </div>

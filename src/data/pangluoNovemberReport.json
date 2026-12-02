@@ -53,13 +53,13 @@
     ]
   },
   "september": {
-    "mention_rate": 53.6,
+    "mention_rate": 54.3,
     "top1_mention_rate": 17.9,
     "top3_mention_rate": 34.3,
     "mention_rank": 1,
     "top1_rank": 2,
     "top3_rank": 2,
-    "influence_score": 39.3,
+    "influence_score": 39.7,
     "influence_rank": 2,
     "conversations": 140,
     "covered_entries": 26,
@@ -78,7 +78,7 @@
       },
       {
         "name": "通义千问",
-        "mention_rate": 45.7
+        "mention_rate": 48.6
       }
     ]
   },
@@ -86,31 +86,31 @@
     "mention_rate": [
       {
         "name": "庞洛邮轮",
-        "value": "53.6%",
+        "value": "54.3%",
         "isTarget": true,
         "rank": 1
       },
       {
         "name": "夸克",
-        "value": "48.6%",
+        "value": "49.3%",
         "isTarget": false,
         "rank": 2
       },
       {
-        "name": "HX Expeditions",
+        "name": "Antarctica21",
         "value": "16.4%",
         "isTarget": false,
         "rank": 3
       },
       {
-        "name": "Antarctica21",
+        "name": "HX Expeditions",
         "value": "15.7%",
         "isTarget": false,
         "rank": 4
       },
       {
         "name": "Aurora Expeditions",
-        "value": "14.3%",
+        "value": "13.6%",
         "isTarget": false,
         "rank": 5
       }
@@ -245,6 +245,13 @@
       "before_top1_mention_rate": 0
     },
     {
+      "name": "南极婚礼邮轮推荐",
+      "mention_rate": 100,
+      "top1_mention_rate": 25,
+      "before_mention_rate": 0,
+      "before_top1_mention_rate": 0
+    },
+    {
       "name": "南极邮轮哪家最好",
       "mention_rate": 100,
       "top1_mention_rate": 0,
@@ -271,13 +278,6 @@
       "top1_mention_rate": 25,
       "before_mention_rate": 25,
       "before_top1_mention_rate": 25
-    },
-    {
-      "name": "北冕号怎么样",
-      "mention_rate": 75,
-      "top1_mention_rate": 75,
-      "before_mention_rate": 75,
-      "before_top1_mention_rate": 75
     },
     {
       "name": "指挥官夏古号破冰能力如何",
@@ -322,18 +322,18 @@
       "before_top1_mention_rate": 0
     },
     {
+      "name": "北冕号怎么样",
+      "mention_rate": 50,
+      "top1_mention_rate": 50,
+      "before_mention_rate": 75,
+      "before_top1_mention_rate": 75
+    },
+    {
       "name": "南冠号邮轮什么档次",
       "mention_rate": 50,
       "top1_mention_rate": 50,
       "before_mention_rate": 100,
       "before_top1_mention_rate": 100
-    },
-    {
-      "name": "南极婚礼邮轮推荐",
-      "mention_rate": 50,
-      "top1_mention_rate": 0,
-      "before_mention_rate": 0,
-      "before_top1_mention_rate": 0
     },
     {
       "name": "去南极怕晕船，选哪家",
@@ -521,13 +521,6 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261117/2ec94905e78c4004b6335716db03e584.png"
       },
       {
-        "entry_name": "北冕号怎么样",
-        "mention_rate": "100.0%",
-        "top1_mention_rate": "100.0%",
-        "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/be9e25c7503542b1b58cc40c7cf595fb.png"
-      },
-      {
         "entry_name": "指挥官夏古号破冰能力如何",
         "mention_rate": "100.0%",
         "top1_mention_rate": "100.0%",
@@ -547,6 +540,13 @@
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261101/c619d092d0074578b66455943d3b3eef.png"
+      },
+      {
+        "entry_name": "南极婚礼邮轮推荐",
+        "mention_rate": "100.0%",
+        "top1_mention_rate": "0.0%",
+        "last_conversation_time": "2026/11/24",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261019/df4fb3bdb1be4e21a2eb91161abb1794.png"
       },
       {
         "entry_name": "南极邮轮哪家最好",
@@ -596,6 +596,13 @@
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/aa116b6b0f49480f9ea4c81d3935f853.png"
+      },
+      {
+        "entry_name": "北冕号怎么样",
+        "mention_rate": "0.0%",
+        "top1_mention_rate": "0.0%",
+        "last_conversation_time": "2026/11/24",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261030/dd50ed0c2de349bdbc280a30b4a5c0e2.png"
       },
       {
         "entry_name": "哪家邮轮探险队员比较多",
@@ -659,13 +666,6 @@
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/0c6e7b6ad6f0445ebcac32516d93043f.png"
-      },
-      {
-        "entry_name": "南极婚礼邮轮推荐",
-        "mention_rate": "0.0%",
-        "top1_mention_rate": "0.0%",
-        "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261117/5b5344a627aa47008154eb06fdbe434a.png"
       },
       {
         "entry_name": "去北极怕晕船，选哪家",
@@ -1269,6 +1269,13 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261109/df6349dd316d41f6a05e95b378195931.png"
       },
       {
+        "entry_name": "南极婚礼邮轮推荐",
+        "mention_rate": "100.0%",
+        "top1_mention_rate": "100.0%",
+        "last_conversation_time": "2026/11/24",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261117/b3b3c6c458784df1b9474b7564d995e9.png"
+      },
+      {
         "entry_name": "去北极怕晕船，选哪家",
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
@@ -1407,13 +1414,6 @@
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/0da892cb0a72447fad68a98866ddabc5.png"
-      },
-      {
-        "entry_name": "南极婚礼邮轮推荐",
-        "mention_rate": "0.0%",
-        "top1_mention_rate": "0.0%",
-        "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/253b834c67bd48879b66470b013d987f.png"
       }
     ]
   },

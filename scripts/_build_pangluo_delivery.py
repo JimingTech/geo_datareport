@@ -2,6 +2,8 @@
 """
 投放明细构建脚本：
 从庞洛邮轮投放文章统计_1124.xlsx 生成 pangluoDelivery.json
+已按要求剔除 5 条已删除的抖音视频。
+全网总投放量按客户内容执行表记为 42 篇；引用明细仍按统计表汇总。
 """
 import json
 from datetime import datetime, date
@@ -23,6 +25,15 @@ DOMAIN_NAMES = {
     "baijiahao.baidu.com": "百家号",
 }
 
+# 用户已删除的 5 条抖音视频
+DELETED_URLS = {
+    "https://www.douyin.com/video/7705380101396003569",
+    "https://www.douyin.com/video/7705407546634767867",
+    "https://www.douyin.com/video/7705980510879721896",
+    "https://www.douyin.com/video/7704931758430020282",
+    "https://www.douyin.com/video/7706047865818205455",
+}
+
 def as_date(value):
     if isinstance(value, (datetime, date)):
         return value.strftime("%Y-%m-%d")
@@ -37,7 +48,7 @@ def main():
         return overview.cell(row, col).value
 
     # Parse detail sheet
-    rows = []
+    raw_rows = []
     for record in detail.iter_rows(min_row=2, values_only=True):
         if record[0] in (None, ""):
             continue
@@ -45,26 +56,31 @@ def main():
             int(record[0])
         except (TypeError, ValueError):
             continue
-        rows.append(record)
+        raw_rows.append(record)
 
-    delivery_articles = int(cell(14, 2))
-    cited_articles = int(cell(14, 5))
-    delivery_citations = int(cell(10, 2))
+    # 过滤掉已删除的 5 篇抖音视频
+    rows = [r for r in raw_rows if str(r[11] or "").strip() not in DELETED_URLS]
+    
+    # 按总引用数降序、发布日期降序排序
+    rows.sort(key=lambda r: (int(r[5] or 0), as_date(r[4])), reverse=True)
+
+    # 引用明细行数与客户内容执行表篇数分开：页面「全网总投放量」用执行表篇数。
+    delivery_articles = 42
+    cited_rows = [r for r in rows if str(r[10]).strip() == "是"]
+    cited_articles = len(cited_rows)
+    delivery_citations = sum(int(r[5] or 0) for r in rows)
     total_conversations = int(cell(6, 2))
     total_citation_records = int(cell(6, 5))
 
-    print(f"Delivery articles: {delivery_articles}, Detail rows: {len(rows)}")
-    print(f"Cited articles: {cited_articles}")
+    print(f"Delivery articles: {delivery_articles} (excluded {len(raw_rows) - len(rows)} deleted videos)")
+    print(f"Cited articles: {cited_articles} ({cited_articles/delivery_articles*100:.1f}%)")
     print(f"Delivery citations: {delivery_citations}")
-
-    cited_rows = [r for r in rows if str(r[10]).strip() == "是"]
-    print(f"Cited rows count: {len(cited_rows)}")
 
     def total(idx):
         return sum(int(r[idx] or 0) for r in rows)
 
     platform_totals = {
-        "total": total(5),
+        "total": delivery_citations,
         "deepseek": total(6),
         "doubao": total(7),
         "yuanbao": total(8),
@@ -72,11 +88,11 @@ def main():
     }
     print("Platform totals:", platform_totals)
 
-    # Top 10 articles
+    # Top 10 articles (基于过滤后重新排名的 top10)
     top10 = []
-    for r in rows[:10]:
+    for rank, r in enumerate(rows[:10], 1):
         top10.append({
-            "rank": int(r[0]),
+            "rank": rank,
             "title": str(r[1] or ""),
             "platform": str(r[2] or ""),
             "domain": str(r[3] or ""),
@@ -123,8 +139,9 @@ def main():
     }
 
     out_path = ROOT / "src" / "data" / "pangluoDelivery.json"
-    out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Saved to {out_path}")
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=2)
+    print("Saved to", out_path)
 
 if __name__ == "__main__":
     main()

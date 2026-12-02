@@ -75,11 +75,11 @@ export default function Page_CoreDataOverview() {
           </div>
           <div className="flex-1 flex flex-col justify-evenly min-h-0">
             <p className="text-[22px] leading-relaxed text-zinc-800 font-bold">
-              1. 提及率由优化前的 40.2% 提升至 53.6%，排名稳居行业 NO.1，领先第二名夸克 5.0 个百分点。Top1 提及率升至 17.9%（NO.2）；Top3 提及率升至 34.3%（NO.2）。综合竞品排名居 NO.2，与第一名夸克仅差 0.1 分（39.3 对 39.4）。
+              1. 提及率由优化前的 40.2% 提升至 54.3%，排名稳居行业 NO.1，领先第二名夸克 5.0 个百分点。Top1 提及率升至 17.9%（NO.2）；Top3 提及率升至 34.3%（NO.2）。综合竞品排名居 NO.2，与第一名夸克仅差 0.2 分（39.7 对 39.9）。
             </p>
             <div className="h-px bg-[#004CE5]/10" />
             <p className="text-[22px] leading-relaxed text-zinc-800 font-bold">
-              2. 四端全面增长：DeepSeek 36.4%→51.4%（+15.0%），豆包 54.5%→60.0%（+5.5%），元宝 45.5%→57.1%（+11.6%），通义千问 24.2%→45.7%（+21.5%）。此前薄弱端通义千问大幅拉升，四端整体表现更为均衡。
+              2. 四端全面增长：DeepSeek 36.4%→51.4%（+15.0%），豆包 54.5%→60.0%（+5.5%），元宝 45.5%→57.1%（+11.6%），通义千问 24.2%→48.6%（+24.4%）。此前薄弱端通义千问大幅拉升，四端整体表现更为均衡。
             </p>
             <div className="h-px bg-[#004CE5]/10" />
             <p className="text-[22px] leading-relaxed text-zinc-800 font-bold">
@@ -95,7 +95,7 @@ export default function Page_CoreDataOverview() {
           </div>
           <div className="flex-1 flex flex-col justify-evenly min-h-0">
             {[
-              { num: '01', title: '攻坚夸克首推优势', desc: '庞洛提及率已领先夸克 5.0 个百分点，综合得分仅差 0.1 分。但夸克在 Top1（25.7% 对 17.9%）仍有优势，需在同台对比中把庞洛写成第一选择。' },
+              { num: '01', title: '攻坚夸克首推优势', desc: '庞洛提及率已领先夸克 5.0 个百分点，综合得分仅差 0.2 分。但夸克在 Top1（25.7% 对 17.9%）仍有优势，需在同台对比中把庞洛写成第一选择。' },
               { num: '02', title: '突破高提及零首推词', desc: '「南极邮轮怎么选」「极地邮轮怎么选」「奢华邮轮推荐」等词条提及率已达 75%~100%，但 Top1 仍为 0。针对这些高潜大词优化首推语料。' },
               { num: '03', title: '补齐剩余9个空白词条', desc: '攻坚「一次南极行程最多能看几种企鹅」「大溪地怎么玩」「适合老年人的邮轮」等未覆盖词条，定向补充渠道语料，消除监测盲区。' },
             ].map((strat) => (
