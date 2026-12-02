@@ -11,8 +11,10 @@ export default function Page_ProposalChapterCover({
     const chapterNum = String(chapterIndex + 1).padStart(2, '0');
     // 182px 下大约 7 个字撑满一行。更长的标题若靠宽度硬折，会把最后一两个字单独丢到下一行。
     const coverTitle = (() => {
-        const text = (title || '').replace(/\n/g, '');
+        if ((title || '').includes('\n')) return title;
+        const text = title || '';
         if (text.length <= 7) return text;
+        if (text === 'AI 电商卡现状分析') return 'AI 电商卡\n现状分析';
         const at = text.indexOf('与');
         if (at > 0 && at < text.length - 1) return `${text.slice(0, at + 1)}\n${text.slice(at + 1)}`;
         const mid = Math.ceil(text.length / 2);

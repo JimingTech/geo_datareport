@@ -1,0 +1,53 @@
+{
+  "asOf": "2026-11-03",
+  "metric": "通过千问首次体验 AI 购物的累计用户",
+  "unit": "亿人",
+  "milestones": [
+    {
+      "date": "2025.11",
+      "label": "千问 App 上线",
+      "publishedAt": "2025-11-17",
+      "sourceTitle": "阿里巴巴宣布千问App公测上线",
+      "sourceUrl": "https://www.alibabacloud.com/blog/602672"
+    },
+    {
+      "date": "2026.01",
+      "label": "AI 购物开放测试",
+      "publishedAt": "2026-01-15",
+      "sourceTitle": "千问App接入阿里生态，AI购物与对话支付开放测试",
+      "sourceUrl": "https://www.alibabagroup.com/en-US/document-1948497434959151104"
+    }
+  ],
+  "forecast": {
+    "type": "scenario",
+    "label": "2027 年末预测",
+    "detail": "本方案情景测算",
+    "targetDate": "2027-12-31",
+    "basePublishedAt": "2026-08-20",
+    "startMonth": "2026-09",
+    "months": 16,
+    "monthlyNewUsers": 0.1,
+    "monthlyNewUsersLabel": "1,000 万人",
+    "method": "以2026年8月披露的2.5亿人为测算起点，假设2026年9月至2027年12月每月新增首次AI购物体验用户1000万人：2.5 + 0.1 × 16 = 4.1亿人。"
+  },
+  "points": [
+    {
+      "value": 1.4,
+      "displayValue": "约 1.4 亿",
+      "label": "2026.03 财报披露",
+      "detail": "截至 2026 年 2 月底",
+      "publishedAt": "2026-03-19",
+      "sourceTitle": "阿里巴巴2025年12月份季度业绩，第4页",
+      "sourceUrl": "https://data.alibabagroup.com/ecms-files/1532295521/e48e70a1-e5c8-40ac-bdd2-951ebcb36946/Alibaba%20Group%20Announces%20December%20Quarter%202025%20Results.pdf"
+    },
+    {
+      "value": 2.5,
+      "displayValue": "2.5 亿",
+      "label": "2026.08 财报披露",
+      "detail": "上线以来累计",
+      "publishedAt": "2026-08-20",
+      "sourceTitle": "阿里巴巴2026年6月份季度业绩，千问App部分",
+      "sourceUrl": "https://home.alibabagroup.com/zh-CN/document-2026456290057781248"
+    }
+  ]
+}

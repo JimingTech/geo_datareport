@@ -1,0 +1,190 @@
+.ai-commerce-light {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 20px;
+  color: #152b49;
+  font-family: 'MiSans', sans-serif;
+}
+
+.ai-commerce-light .ai-commerce-table-wrap {
+  overflow: clip;
+  border: 1px solid #dce5f0;
+  border-top: 3px solid #004ce5;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 6px 24px rgb(29 56 93 / 4%);
+}
+
+.ai-commerce-light .ai-commerce-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.ai-commerce-light .ai-commerce-category-col {
+  width: 190px;
+}
+
+.ai-commerce-light .ai-commerce-table th,
+.ai-commerce-light .ai-commerce-table td {
+  padding: 11px 14px;
+  vertical-align: middle;
+}
+
+.ai-commerce-light .ai-commerce-table thead {
+  background: #f1f6ff;
+}
+
+.ai-commerce-light .ai-commerce-table thead th:first-child {
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: 700;
+  color: #152b49;
+}
+
+.ai-commerce-light .ai-commerce-table thead th:not(:first-child) {
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 700;
+  color: #152b49;
+}
+
+.ai-commerce-light .ai-commerce-table tbody tr {
+  border-top: 1px solid #dce5f0;
+}
+
+.ai-commerce-light .ai-commerce-table tbody th {
+  background: #f8fafd;
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: 700;
+  color: #152b49;
+}
+
+.ai-commerce-light .ai-commerce-table td,
+.ai-commerce-light .ai-commerce-table th + th {
+  border-left: 1px solid #dce5f0;
+}
+
+.ai-commerce-light .ai-commerce-link-result {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 7px;
+  width: max-content;
+  margin-inline: auto;
+  font-size: 21px;
+  line-height: 29px;
+  white-space: nowrap;
+}
+
+.ai-commerce-light .ai-commerce-status {
+  display: block;
+  width: 25px;
+  height: 25px;
+  flex: 0 0 25px;
+}
+
+.ai-commerce-light .ai-commerce-link-result > strong {
+  font-weight: 700;
+  color: #152b49;
+}
+
+.ai-commerce-light .ai-commerce-link-dest {
+  font-weight: 500;
+  color: #52647d;
+}
+
+.ai-commerce-light .ai-commerce-platform-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  vertical-align: middle;
+}
+
+.ai-commerce-light .ai-commerce-platform-label img {
+  display: block;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.ai-commerce-light .ai-commerce-platforms {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.ai-commerce-light .ai-commerce-otc-platform {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) 38px;
+  gap: 10px;
+  margin: 0;
+}
+
+.ai-commerce-light .ai-commerce-otc-platform figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  color: #152b49;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.ai-commerce-light .ai-commerce-phone {
+  position: relative;
+  height: 100%;
+  max-width: 100%;
+  aspect-ratio: 1934 / 3976;
+  justify-self: center;
+  filter: drop-shadow(0 12px 24px rgb(15 23 42 / 12%));
+}
+
+.ai-commerce-light .ai-commerce-phone-screen {
+  position: absolute;
+  left: 5.38%;
+  top: 2.47%;
+  width: 89.45%;
+  height: 95.05%;
+  overflow: clip;
+  border-radius: 15% / 6.8%;
+  background: #ffffff;
+}
+
+.ai-commerce-light .ai-commerce-phone-frame {
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.ai-commerce-light .ai-commerce-evidence {
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  max-width: 100%;
+  justify-self: center;
+  background: #ffffff;
+}
+
+.ai-commerce-light .ai-commerce-evidence svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

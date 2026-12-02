@@ -1,0 +1,29 @@
+{
+  "asOf": "2026-11-03",
+  "maturityCurve": {
+    "scale2026Yi": 89,
+    "scale2030Yi": 518,
+    "multiple": "5.8×",
+    "categoryCount": 15
+  },
+  "domesticLoops": [
+    {
+      "id": "doubao-douyin",
+      "platform": "豆包 × 抖音商城",
+      "metric": "4.19 亿月活",
+      "detail": "双11已将抖音商品卡、专属补贴券及直播间下单支付直接嵌进对话框"
+    },
+    {
+      "id": "qianwen-taobao",
+      "platform": "千问 × 淘宝 / 闪购",
+      "metric": "6天 1.2 亿单",
+      "detail": "淘宝端内 AI 导购月活破 3 亿，打通 40 亿商品库与同城闪购即时购物"
+    },
+    {
+      "id": "yuanbao-meituan",
+      "platform": "元宝 × 美团闪购 / 微信",
+      "metric": "覆盖 2,800+ 城",
+      "detail": "一句话调用本地生活智能体，联动品牌官旗闪电仓实现 30 分钟即时送达"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "retrievedAt": "2026-11-03",
+  "assets": [
+    {
+      "name": "doubao",
+      "file": "public/brand-logos/doubao.png",
+      "source": "https://www.doubao.com/",
+      "assetUrl": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/favicon/new-doubao/192x192.png",
+      "bytes": 34367
+    },
+    {
+      "name": "qianwen",
+      "file": "public/brand-logos/qianwen.png",
+      "source": "https://www.qianwen.com/",
+      "assetUrl": "https://img.alicdn.com/imgextra/i2/O1CN01taBbMS1CfyJoOt0lB_!!6000000000109-2-tps-80-80.png",
+      "bytes": 1658
+    },
+    {
+      "name": "yuanbao",
+      "file": "public/brand-logos/yuanbao.png",
+      "source": "https://yuanbao.tencent.com/",
+      "assetUrl": "https://static.yuanbao.tencent.com/m/yuanbao-web/logo_with_bg.png",
+      "bytes": 4176
+    },
+    {
+      "name": "wechat",
+      "file": "public/brand-logos/wechat.ico",
+      "source": "https://weixin.qq.com/",
+      "assetUrl": "https://res.wx.qq.com/a/wx_fed/assets/res/NTI4MWU5.ico",
+      "bytes": 827
+    },
+    {
+      "name": "taobao",
+      "file": "public/brand-logos/taobao.png",
+      "source": "https://www.taobao.com/",
+      "assetUrl": "https://img.alicdn.com/tps/i3/T1OjaVFl4dXXa.JOZB-114-114.png",
+      "bytes": 4540
+    },
+    {
+      "name": "meituan-shangou",
+      "file": "public/brand-logos/meituan-shangou.ico",
+      "source": "https://shangou.meituan.com/",
+      "assetUrl": "https://p0.meituan.net/sghomepage/favicon.ico",
+      "bytes": 3137
+    },
+    {
+      "name": "douyin-mall",
+      "file": "public/brand-logos/douyin-mall.jpg",
+      "source": "https://apps.apple.com/cn/app/%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E-%E4%B8%8B%E5%8D%95%E8%BF%94%E7%A7%AF%E5%88%86-%E9%80%80%E8%B4%A7%E5%8C%85%E8%BF%90%E8%B4%B9/id1485191072?uo=4",
+      "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/ba/82/deba82ea-ec23-0747-e98f-a8eb925d0f55/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+      "bytes": 41189
+    },
+    {
+      "name": "taobao-shangou",
+      "file": "public/brand-logos/taobao-shangou.jpg",
+      "source": "https://apps.apple.com/cn/app/%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD-%E7%82%B9%E5%A4%96%E5%8D%96%E6%9B%B4%E4%BC%98%E6%83%A0/id507161324?uo=4",
+      "assetUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/1a/8a/bf1a8ade-77a0-d667-d7d8-c590343de98a/AppIcon_new-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg",
+      "bytes": 54438
+    }
+  ]
+}
