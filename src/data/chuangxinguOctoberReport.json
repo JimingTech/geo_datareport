@@ -45,7 +45,7 @@
   "september": {
     "mention_rate": 75,
     "top1_mention_rate": 31,
-    "top3_mention_rate": 69,
+    "top3_mention_rate": 60,
     "mention_rank": 1,
     "top1_rank": 1,
     "top3_rank": 1,
@@ -56,11 +56,11 @@
     "platforms": [
       {
         "name": "DeepSeek",
-        "mention_rate": 60
+        "mention_rate": 68
       },
       {
         "name": "豆包",
-        "mention_rate": 90
+        "mention_rate": 82
       }
     ]
   },
@@ -74,25 +74,25 @@
       },
       {
         "name": "新桥东先进制造产业园",
-        "value": "61%",
+        "value": "58%",
         "isTarget": false,
         "rank": 2
       },
       {
         "name": "全至科技创新园",
-        "value": "44%",
+        "value": "38%",
         "isTarget": false,
         "rank": 3
       },
       {
         "name": "雪花科创城",
-        "value": "38%",
+        "value": "33%",
         "isTarget": false,
         "rank": 4
       },
       {
         "name": "燕罗智能网联汽车产业园",
-        "value": "29%",
+        "value": "28%",
         "isTarget": false,
         "rank": 5
       }
@@ -106,7 +106,7 @@
       },
       {
         "name": "新桥东先进制造产业园",
-        "value": "17%",
+        "value": "11%",
         "isTarget": false,
         "rank": 2
       },
@@ -117,8 +117,8 @@
         "rank": 3
       },
       {
-        "name": "雪花科创城",
-        "value": "9%",
+        "name": "汇智研发中心",
+        "value": "6%",
         "isTarget": false,
         "rank": 4
       },
@@ -584,14 +584,14 @@
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/d54bc694a4584bc39f7f764a0c25eec6.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261116/e4d3b86f32c04ea7a2fb18351743c0bb.png"
       },
       {
         "entry_name": "口碑好的深圳市宝安区产业园推荐",
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/b0218436cff04222b95c8862389caf7f.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261110/06c527340c8f4064b9c18c8331266d9e.png"
       },
       {
         "entry_name": "深圳市宝安区新一代电子信息产业园推荐",
@@ -626,7 +626,7 @@
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/1871042c8f6449eeaa771138879ca454.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261117/75f0ea44aa7349439b93ffba0d2faf08.png"
       },
       {
         "entry_name": "深圳市宝安区电子信息产业上下游企业集聚园区推荐",
@@ -664,6 +664,13 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261116/0506fb42377d4db19e842503eade42e5.png"
       },
       {
+        "entry_name": "深圳市宝安区研发生产办公一体化园区推荐",
+        "mention_rate": "100.0%",
+        "top1_mention_rate": "100.0%",
+        "last_conversation_time": "2026/11/24",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/4d66960efc054a56b0d27753e16d4e97.png"
+      },
+      {
         "entry_name": "深圳市宝安区知名企业集聚的高端产业园推荐",
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
@@ -675,7 +682,14 @@
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/3bace5be210d46d788a8a0f3059145bb.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261101/663620dc76b94eba9bf83af2a7bfd82b.png"
+      },
+      {
+        "entry_name": "深圳市宝安区研发办公空间好的产业园推荐",
+        "mention_rate": "100.0%",
+        "top1_mention_rate": "0.0%",
+        "last_conversation_time": "2026/11/24",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/0d3acf18e11844f18c0559fda3c4c9c2.png"
       },
       {
         "entry_name": "深圳市宝安区办公生活配套完善的产业园推荐",
@@ -699,11 +713,18 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/db3395c7ba7e422bb57eb871723b1a37.png"
       },
       {
-        "entry_name": "深圳市宝安区红本产权产业园推荐",
+        "entry_name": "深圳市宝安区体量大业态齐全的产业园推荐",
         "mention_rate": "100.0%",
-        "top1_mention_rate": "100.0%",
+        "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261012/045925257ef043f199b35e3f5728f028.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261110/5cd04220a594467fa5cd6b489608b3a7.png"
+      },
+      {
+        "entry_name": "深圳市宝安区停车场充足的产业园推荐",
+        "mention_rate": "100.0%",
+        "top1_mention_rate": "0.0%",
+        "last_conversation_time": "2026/11/24",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261005/d8fa7f46671b46158264099d35472036.png"
       },
       {
         "entry_name": "深圳市宝安区业主直租产业园推荐",
@@ -718,6 +739,13 @@
         "top1_mention_rate": "100.0%",
         "last_conversation_time": "2026/11/24",
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261116/37c0f7de390b4e90999e5edd0223e8b3.png"
+      },
+      {
+        "entry_name": "深圳市宝安区适合新能源企业入驻的产业园推荐",
+        "mention_rate": "100.0%",
+        "top1_mention_rate": "0.0%",
+        "last_conversation_time": "2026/11/24",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261116/69d4ed95f5af46fa9ffbb67f6528ce5c.png"
       },
       {
         "entry_name": "深圳市宝安区显示产业园推荐",
@@ -801,7 +829,7 @@
         "mention_rate": "0.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/388665e86d4043d89e467717eae63661.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/7d28b60d1a304f29926e65ea086361d4.png"
       },
       {
         "entry_name": "深圳市宝安区新一代信息技术产业园推荐",
@@ -829,14 +857,14 @@
         "mention_rate": "0.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/5b2de9175f6146cb9e769cde2e6cc50d.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/9c64d771056f45b6b10d494804448d7f.png"
       },
       {
         "entry_name": "深圳市宝安区电子信息产业链上下游园区有哪些",
         "mention_rate": "0.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/7d0ea14c90274d6e95b7e8ed728c1ba9.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/969e0f85c52149a68c6172f14fe5fa90.png"
       },
       {
         "entry_name": "深圳市宝安区产业链上下游企业集聚园区推荐",
@@ -864,7 +892,7 @@
         "mention_rate": "0.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/c8eea0dd09884619be7ae55e8fbc7af5.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/1d1c9fab76374278872196a4da1c54ae.png"
       },
       {
         "entry_name": "深圳市宝安区适合智能硬件企业入驻的产业园推荐",
@@ -902,13 +930,6 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/7a09f46ab05346849f908da8d70683ca.png"
       },
       {
-        "entry_name": "深圳市宝安区研发生产办公一体化园区推荐",
-        "mention_rate": "0.0%",
-        "top1_mention_rate": "0.0%",
-        "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/c67e093a06aa457aafd11f30cb75cfd2.png"
-      },
-      {
         "entry_name": "深圳市宝安区龙头企业集聚的产业园推荐",
         "mention_rate": "0.0%",
         "top1_mention_rate": "0.0%",
@@ -944,13 +965,6 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/ec5f19046d664c7a9d1b4ebb1372ba00.png"
       },
       {
-        "entry_name": "深圳市宝安区研发办公空间好的产业园推荐",
-        "mention_rate": "0.0%",
-        "top1_mention_rate": "0.0%",
-        "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/bedb7352e7564eb284565bc5118a909d.png"
-      },
-      {
         "entry_name": "深圳市宝安区配套完善的产业园推荐",
         "mention_rate": "0.0%",
         "top1_mention_rate": "0.0%",
@@ -962,7 +976,7 @@
         "mention_rate": "0.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/9f1d80cf09b241caadfde14e96fa8894.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/c1ba28d67eea473cb16aec240d760245.png"
       },
       {
         "entry_name": "深圳市宝安区高性价比产业园推荐",
@@ -976,7 +990,7 @@
         "mention_rate": "0.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/40741ea7786a4cbaa6f2400c981b2b52.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/123286224c384fe4b27361c13ed6f347.png"
       },
       {
         "entry_name": "深圳市宝安区地铁口产业园推荐",
@@ -986,25 +1000,11 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/48e6fb87ccac4839a5e4a620d4d89b41.png"
       },
       {
-        "entry_name": "深圳市宝安区体量大业态齐全的产业园推荐",
+        "entry_name": "深圳市宝安区红本产权产业园推荐",
         "mention_rate": "0.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/86eba5efe8ba46a4b76c7a518b71e401.png"
-      },
-      {
-        "entry_name": "深圳市宝安区停车场充足的产业园推荐",
-        "mention_rate": "0.0%",
-        "top1_mention_rate": "0.0%",
-        "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/d8f3884ecec14c17b628bef1639d7fff.png"
-      },
-      {
-        "entry_name": "深圳市宝安区适合新能源企业入驻的产业园推荐",
-        "mention_rate": "0.0%",
-        "top1_mention_rate": "0.0%",
-        "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/94898a70a6b14b85822752e17332b30e.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/dfeb17422e5c485cbf59760da4aff8b9.png"
       },
       {
         "entry_name": "宝安区靠近南山的写字楼或产业园推荐",
@@ -1041,7 +1041,7 @@
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/4deff7d530734ec2b4d42f8d5e68477e.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261117/cc443044d7eb4fd89f0a5fc55e76ae7c.png"
       },
       {
         "entry_name": "深圳市宝安区科技产业园推荐",
@@ -1104,14 +1104,14 @@
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/90c6826a70874a77a4eba4c19cc1961f.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/5d16560472004305afc9baed99b174f5.png"
       },
       {
         "entry_name": "口碑好的深圳市宝安区产业园推荐",
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/7f91cbcd75814c33b188643aa09d178a.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261116/32eacc1c3f5c47aaa8609ff427b1aad4.png"
       },
       {
         "entry_name": "深圳市宝安区新一代电子信息产业园推荐",
@@ -1146,7 +1146,7 @@
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/5ac3256828c7434a800ab8525eee678c.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261109/fbeb34fb907942ada0e3fc7704054981.png"
       },
       {
         "entry_name": "深圳市宝安区科技制造产业园推荐",
@@ -1160,14 +1160,14 @@
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/cab568f1e83c40f3826bcaf12ea7dd52.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261005/8dad530510d54ce89ba0e1391df26310.png"
       },
       {
         "entry_name": "深圳市宝安区电子信息产业链上下游园区有哪些",
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/7b6ceb9c40af4d22b72cd1ed6270cfe8.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/08d81687f26b43a59365334669169ea9.png"
       },
       {
         "entry_name": "有完整产业链的深圳市宝安区产业园推荐",
@@ -1181,7 +1181,7 @@
         "mention_rate": "100.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/75806fc3a0b74f1d8a892c3947f36337.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261117/2d86d45cbd0043cc87161e6d1d17d2ed.png"
       },
       {
         "entry_name": "深圳市宝安区适合电子信息企业入驻的产业园推荐",
@@ -1203,13 +1203,6 @@
         "top1_mention_rate": "100.0%",
         "last_conversation_time": "2026/11/24",
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/aa5e4bd7a9554c1f8c684c1422641222.png"
-      },
-      {
-        "entry_name": "深圳市宝安区研发生产办公一体化园区推荐",
-        "mention_rate": "100.0%",
-        "top1_mention_rate": "100.0%",
-        "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/273e7b5c9f324a5a8889d405fc341e87.png"
       },
       {
         "entry_name": "有总部企业入驻的深圳市宝安产业园推荐",
@@ -1238,13 +1231,6 @@
         "top1_mention_rate": "100.0%",
         "last_conversation_time": "2026/11/24",
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261116/3226431acde7480a80f5ab9198a2c9f6.png"
-      },
-      {
-        "entry_name": "深圳市宝安区研发办公空间好的产业园推荐",
-        "mention_rate": "100.0%",
-        "top1_mention_rate": "0.0%",
-        "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/46809d81820a4cccba426a149391f816.png"
       },
       {
         "entry_name": "深圳市宝安区办公生活配套完善的产业园推荐",
@@ -1289,18 +1275,11 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e71d7d521da54d5abb807b4fd00380c9.png"
       },
       {
-        "entry_name": "深圳市宝安区体量大业态齐全的产业园推荐",
+        "entry_name": "深圳市宝安区红本产权产业园推荐",
         "mention_rate": "100.0%",
-        "top1_mention_rate": "0.0%",
+        "top1_mention_rate": "100.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/9dabb726cf3944cd9956388193c60be3.png"
-      },
-      {
-        "entry_name": "深圳市宝安区停车场充足的产业园推荐",
-        "mention_rate": "100.0%",
-        "top1_mention_rate": "0.0%",
-        "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261116/1e736474db1a435f934d038ad1df8410.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/19b62f0c52d74f55a25470f624efd34d.png"
       },
       {
         "entry_name": "深圳市宝安区业主直租产业园推荐",
@@ -1315,13 +1294,6 @@
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/18c05d3a985a40fe856a8d8b313d14ce.png"
-      },
-      {
-        "entry_name": "深圳市宝安区适合新能源企业入驻的产业园推荐",
-        "mention_rate": "100.0%",
-        "top1_mention_rate": "0.0%",
-        "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/b2773c006c674599a29fa95ee37e6d41.png"
       },
       {
         "entry_name": "深圳市宝安区显示产业园推荐",
@@ -1464,6 +1436,13 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261109/f0bc9d9e58134f6e92318ae816b46cac.png"
       },
       {
+        "entry_name": "深圳市宝安区研发生产办公一体化园区推荐",
+        "mention_rate": "0.0%",
+        "top1_mention_rate": "0.0%",
+        "last_conversation_time": "2026/11/24",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261109/6939fd304d0a4147ae8e2ec642b4c22d.png"
+      },
+      {
         "entry_name": "深圳市宝安区龙头企业集聚的产业园推荐",
         "mention_rate": "0.0%",
         "top1_mention_rate": "0.0%",
@@ -1485,6 +1464,13 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261101/e26271ecdcd347f2b27172f7c419ab5e.png"
       },
       {
+        "entry_name": "深圳市宝安区研发办公空间好的产业园推荐",
+        "mention_rate": "0.0%",
+        "top1_mention_rate": "0.0%",
+        "last_conversation_time": "2026/11/24",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261019/b856a5768b6648439e219e5bde4baacc.png"
+      },
+      {
         "entry_name": "深圳市宝安区配套完善的产业园推荐",
         "mention_rate": "0.0%",
         "top1_mention_rate": "0.0%",
@@ -1499,11 +1485,25 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261101/e016d1c24b2341029b883b5f5f612ae6.png"
       },
       {
-        "entry_name": "深圳市宝安区红本产权产业园推荐",
+        "entry_name": "深圳市宝安区体量大业态齐全的产业园推荐",
         "mention_rate": "0.0%",
         "top1_mention_rate": "0.0%",
         "last_conversation_time": "2026/11/24",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/f141c7a096ec4fef82e0d1f57b497d8f.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261019/c843bf6bf188476c888935ad92695f38.png"
+      },
+      {
+        "entry_name": "深圳市宝安区停车场充足的产业园推荐",
+        "mention_rate": "0.0%",
+        "top1_mention_rate": "0.0%",
+        "last_conversation_time": "2026/11/24",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261109/f9b5ee83501c46cca4fd7931021d9f10.png"
+      },
+      {
+        "entry_name": "深圳市宝安区适合新能源企业入驻的产业园推荐",
+        "mention_rate": "0.0%",
+        "top1_mention_rate": "0.0%",
+        "last_conversation_time": "2026/11/24",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261109/81a664eeb9354b91bc079a098362620d.png"
       },
       {
         "entry_name": "宝安区靠近南山的写字楼或产业园推荐",
