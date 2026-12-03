@@ -1,4 +1,3 @@
-import React from 'react';
 import report from '../data/awadaOctoberReport.json';
 
 const { scope, before, september, october, november } = report;
@@ -11,11 +10,21 @@ const BEFORE_LABEL = report.meta.before_label || '优化前';
 const SEPT_LABEL = report.meta.september_label || '9月';
 const OCT_LABEL = report.meta.october_label || '10月';
 const NOV_LABEL = report.meta.november_label || '11月';
-const LABELS = [BEFORE_LABEL, SEPT_LABEL, OCT_LABEL, NOV_LABEL];
+const PERIODS = [
+  { key: 'before', label: BEFORE_LABEL, data: before },
+  { key: 'september', label: SEPT_LABEL, data: september },
+  { key: 'october', label: OCT_LABEL, data: october },
+  { key: 'november', label: NOV_LABEL, data: november, highlight: true },
+];
+
+const METRICS = [
+  { key: 'mention', label: '提及率', format: (p) => fmtPct(p.mention_rate) },
+  { key: 'top1', label: 'Top1 提及率', format: (p) => fmtPct(p.top1_mention_rate) },
+  { key: 'top3', label: 'Top3 提及率', format: (p) => fmtPct(p.top3_mention_rate) },
+  { key: 'rank', label: '综合竞品排名', format: (p) => `NO. ${p.influence_rank}` },
+];
 
 export default function Page_CoreDataOverview() {
-  const rows = [{ key: 'all', name: 'Awada', before, september, october, november }];
-
   return (
     <div className="w-full h-full flex flex-col px-12 sm:px-16 pt-[22px] pb-8 text-zinc-800 font-sans overflow-hidden">
       <div className="flex items-center shrink-0 mb-[27px]">
@@ -31,63 +40,39 @@ export default function Page_CoreDataOverview() {
         </p>
       </div>
 
-      <div className="rounded-2xl border border-zinc-300 bg-white shadow-[0_4px_30px_rgba(0,0,0,0.015)] overflow-hidden shrink-0 flex flex-col mb-[30px]">
+      <div className="rounded-2xl border border-zinc-300 bg-white shadow-[0_4px_30px_rgba(0,0,0,0.015)] overflow-hidden shrink-0 flex flex-col mb-5">
         <table className="w-full text-left border-collapse table-fixed">
           <thead>
-            <tr className="text-white">
-              <th rowSpan={2} className="py-5 px-3 text-2xl font-black text-center w-[12%] bg-zinc-800 border-r border-white/10">产品</th>
-              <th colSpan={4} className="py-4 px-2 text-2xl font-black text-center border-l border-white/10 bg-[#004CE5]">提及率</th>
-              <th colSpan={4} className="py-4 px-2 text-2xl font-black text-center border-l border-white/10 bg-[#1A62E5]">Top1 提及率</th>
-              <th colSpan={4} className="py-4 px-2 text-2xl font-black text-center border-l border-white/10 bg-[#2A6CF0]">Top3 提及率</th>
-              <th colSpan={4} className="py-4 px-2 text-2xl font-black text-center border-l border-white/10 bg-[#2E75FF]">综合竞品排名</th>
-            </tr>
-            <tr className="bg-slate-50/80 border-b border-zinc-200 text-[#004CE5] font-black text-base">
-              {[0, 1, 2, 3].map((groupIndex) => (
-                <React.Fragment key={groupIndex}>
-                  {LABELS.map((lbl, idx) => (
-                    <th
-                      key={lbl}
-                      className={`py-2.5 px-1 text-center border-l border-zinc-200 w-[5.5%] whitespace-nowrap ${
-                        idx === 3 ? 'border-r-2 border-[#004CE5]/15' : ''
-                      }`}
-                    >
-                      {lbl}
-                    </th>
-                  ))}
-                </React.Fragment>
+            <tr>
+              <th className="py-4 px-6 text-2xl font-black text-center w-[22%] bg-zinc-800 text-white border-r border-white/10">指标</th>
+              {PERIODS.map((period) => (
+                <th
+                  key={period.key}
+                  className="py-4 px-3 text-2xl font-black text-center tracking-wider border-l border-white/10 bg-[#004CE5] text-white"
+                >
+                  {period.label}
+                </th>
               ))}
             </tr>
           </thead>
           <tbody>
-            {rows.map((row) => (
-              <tr key={row.key} className="border-b border-zinc-200 bg-white hover:bg-slate-50/20 transition-colors">
-                <td className="py-[60px] px-3 border-r border-zinc-200 bg-slate-50/10 text-center font-black text-3xl text-zinc-800">
-                  {row.name}
+            {METRICS.map((metric) => (
+              <tr key={metric.key} className="border-t border-zinc-200">
+                <td className="py-[18px] px-6 border-r border-zinc-200 bg-slate-50/70 text-center font-black text-[26px] text-zinc-900">
+                  {metric.label}
                 </td>
-
-                {/* 提及率 */}
-                <td className="py-[60px] px-1 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">{fmtPct(row.before.mention_rate)}</td>
-                <td className="py-[60px] px-1 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">{fmtPct(row.september.mention_rate)}</td>
-                <td className="py-[60px] px-1 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">{fmtPct(row.october.mention_rate)}</td>
-                <td className="py-[60px] px-1 text-center border-r-2 border-[#004CE5]/15 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">{fmtPct(row.november.mention_rate)}</td>
-
-                {/* Top1 提及率 */}
-                <td className="py-[60px] px-1 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">{fmtPct(row.before.top1_mention_rate)}</td>
-                <td className="py-[60px] px-1 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">{fmtPct(row.september.top1_mention_rate)}</td>
-                <td className="py-[60px] px-1 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">{fmtPct(row.october.top1_mention_rate)}</td>
-                <td className="py-[60px] px-1 text-center border-r-2 border-[#004CE5]/15 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">{fmtPct(row.november.top1_mention_rate)}</td>
-
-                {/* Top3 提及率 */}
-                <td className="py-[60px] px-1 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">{fmtPct(row.before.top3_mention_rate)}</td>
-                <td className="py-[60px] px-1 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">{fmtPct(row.september.top3_mention_rate)}</td>
-                <td className="py-[60px] px-1 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">{fmtPct(row.october.top3_mention_rate)}</td>
-                <td className="py-[60px] px-1 text-center border-r-2 border-[#004CE5]/15 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">{fmtPct(row.november.top3_mention_rate)}</td>
-
-                {/* 综合竞品排名 */}
-                <td className="py-[60px] px-1 text-center border-r border-zinc-200 text-2xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">NO. {row.before.influence_rank}</td>
-                <td className="py-[60px] px-1 text-center border-r border-zinc-200 text-2xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">NO. {row.september.influence_rank}</td>
-                <td className="py-[60px] px-1 text-center border-r border-zinc-200 text-2xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">NO. {row.october.influence_rank}</td>
-                <td className="py-[60px] px-1 text-center border-r-2 border-[#004CE5]/15 text-2xl font-bold text-zinc-900 font-['Montserrat',sans-serif] whitespace-nowrap">NO. {row.november.influence_rank}</td>
+                {PERIODS.map((period) => (
+                  <td
+                    key={period.key}
+                    className={`py-[18px] px-3 text-center font-['Montserrat',sans-serif] whitespace-nowrap border-l border-zinc-200 ${
+                      period.highlight
+                        ? 'text-[#004CE5] text-4xl font-black'
+                        : 'text-zinc-900 text-3xl font-bold'
+                    }`}
+                  >
+                    {metric.format(period.data)}
+                  </td>
+                ))}
               </tr>
             ))}
           </tbody>
