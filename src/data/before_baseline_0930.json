@@ -1,0 +1,26 @@
+{
+  "source": "数据系统①项目 2026-09-29。提及率与《五粮液3个产品线 GEO 数据及 KPI 规划-V4 9.30》总计行一致；Top1、Top3、综合竞品排名以数据系统总览口径为准。",
+  "products": {
+    "jingdian": {
+      "name": "经典五粮液",
+      "mention_rate": 6.7,
+      "top1_mention_rate": 0,
+      "top3_mention_rate": 1.7,
+      "influence_rank": 27
+    },
+    "puwu": {
+      "name": "五粮液普五八代",
+      "mention_rate": 66.7,
+      "top1_mention_rate": 8.3,
+      "top3_mention_rate": 21.7,
+      "influence_rank": 3
+    },
+    "du39": {
+      "name": "39度五粮液",
+      "mention_rate": 16.7,
+      "top1_mention_rate": 2.5,
+      "top3_mention_rate": 9.2,
+      "influence_rank": 8
+    }
+  }
+}

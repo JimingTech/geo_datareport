@@ -1,0 +1,1635 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T08:27:57.357Z",
+    "api_base": "https://api.geotopone.com",
+    "project_id": 6964,
+    "project_name": "39度五粮液①",
+    "target_product": "39度五粮液",
+    "target_brand_name": "五粮液",
+    "start_date": "2026-11-25",
+    "end_date": "2026-11-25"
+  },
+  "platforms": [
+    {
+      "id": 1,
+      "name": "DeepSeek",
+      "url": "https://app.geoindexfuture.com/logo/deepseek.png",
+      "crawl_enabled": 1,
+      "show_on_create": 1,
+      "max_crawl_accounts": 13,
+      "crawl_rate_config": null,
+      "crawl_rate_effective": {
+        "requests_per_hour": -1,
+        "request_interval_sec": 30,
+        "batch_duration_sec": 86400,
+        "batch_max_requests": 1000,
+        "batch_interval_sec": 60
+      },
+      "crawl_rate_source": "global"
+    },
+    {
+      "id": 2,
+      "name": "豆包",
+      "url": "https://app.geoindexfuture.com/logo/doubao.png",
+      "crawl_enabled": 1,
+      "show_on_create": 1,
+      "max_crawl_accounts": 9,
+      "crawl_rate_config": null,
+      "crawl_rate_effective": {
+        "requests_per_hour": -1,
+        "request_interval_sec": 30,
+        "batch_duration_sec": 86400,
+        "batch_max_requests": 1000,
+        "batch_interval_sec": 60
+      },
+      "crawl_rate_source": "global"
+    },
+    {
+      "id": 4,
+      "name": "文心",
+      "url": "https://app.geoindexfuture.com/logo/wenxin.webp",
+      "crawl_enabled": 1,
+      "show_on_create": 1,
+      "max_crawl_accounts": 7,
+      "crawl_rate_config": null,
+      "crawl_rate_effective": {
+        "requests_per_hour": -1,
+        "request_interval_sec": 30,
+        "batch_duration_sec": 86400,
+        "batch_max_requests": 1000,
+        "batch_interval_sec": 60
+      },
+      "crawl_rate_source": "global"
+    },
+    {
+      "id": 5,
+      "name": "通义千问",
+      "url": "https://app.geoindexfuture.com/logo/qwen.png",
+      "crawl_enabled": 1,
+      "show_on_create": 1,
+      "max_crawl_accounts": 15,
+      "crawl_rate_config": null,
+      "crawl_rate_effective": {
+        "requests_per_hour": -1,
+        "request_interval_sec": 30,
+        "batch_duration_sec": 86400,
+        "batch_max_requests": 1000,
+        "batch_interval_sec": 60
+      },
+      "crawl_rate_source": "global"
+    },
+    {
+      "id": 6,
+      "name": "kimi",
+      "url": "https://app.geoindexfuture.com/logo/kimi.png",
+      "crawl_enabled": 1,
+      "show_on_create": 1,
+      "max_crawl_accounts": 10,
+      "crawl_rate_config": null,
+      "crawl_rate_effective": {
+        "requests_per_hour": -1,
+        "request_interval_sec": 30,
+        "batch_duration_sec": 86400,
+        "batch_max_requests": 1000,
+        "batch_interval_sec": 60
+      },
+      "crawl_rate_source": "global"
+    }
+  ],
+  "stats": {
+    "brand_mention_rate": 30.7,
+    "top1_mention_rate": 9.3,
+    "top3_mention_rate": 24,
+    "avg_position": 7,
+    "daily_stats": [
+      {
+        "date": "2026-11-25",
+        "mention_rate": 30.7,
+        "avg_position": 7
+      }
+    ],
+    "platform_stats": [
+      {
+        "platform_id": 1,
+        "platform_name": "DeepSeek",
+        "platform_logo": "https://app.geoindexfuture.com/logo/deepseek.png",
+        "brand_mention_rate": 33.3,
+        "avg_position": 4.3
+      },
+      {
+        "platform_id": 2,
+        "platform_name": "豆包",
+        "platform_logo": "https://app.geoindexfuture.com/logo/doubao.png",
+        "brand_mention_rate": 13.3,
+        "avg_position": 10.7
+      },
+      {
+        "platform_id": 4,
+        "platform_name": "文心",
+        "platform_logo": "https://app.geoindexfuture.com/logo/wenxin.webp",
+        "brand_mention_rate": 46.7,
+        "avg_position": 4.6
+      },
+      {
+        "platform_id": 5,
+        "platform_name": "通义千问",
+        "platform_logo": "https://app.geoindexfuture.com/logo/qwen.png",
+        "brand_mention_rate": 20,
+        "avg_position": 8.1
+      },
+      {
+        "platform_id": 6,
+        "platform_name": "kimi",
+        "platform_logo": "https://app.geoindexfuture.com/logo/kimi.png",
+        "brand_mention_rate": 40,
+        "avg_position": 7.4
+      }
+    ]
+  },
+  "influence": {
+    "total_conversations": 150,
+    "list": [
+      {
+        "rank": 1,
+        "brand_name": "国窖1573",
+        "product_name": "国窖1573",
+        "display_name": "国窖1573",
+        "favicon_url": null,
+        "influence_score": 46.8,
+        "mention_rate": 59.3,
+        "avg_position": 4.6,
+        "is_target": false
+      },
+      {
+        "rank": 2,
+        "brand_name": "五粮液",
+        "product_name": "五粮液 39°",
+        "display_name": "五粮液 39°",
+        "favicon_url": "https://image.qcc.com/logo/668fe187309ebdf5bf162fddda404c79.jpg?x-oss-process=style/logo_200",
+        "influence_score": 22.1,
+        "mention_rate": 30.7,
+        "avg_position": 7.6,
+        "is_target": true
+      },
+      {
+        "rank": 3,
+        "brand_name": "剑南春",
+        "product_name": "水晶剑",
+        "display_name": "水晶剑",
+        "favicon_url": null,
+        "influence_score": 16,
+        "mention_rate": 26.7,
+        "avg_position": 8,
+        "is_target": false
+      },
+      {
+        "rank": 4,
+        "brand_name": "五粮液",
+        "product_name": "五粮液 一见倾心",
+        "display_name": "五粮液 一见倾心",
+        "favicon_url": "https://image.qcc.com/logo/668fe187309ebdf5bf162fddda404c79.jpg?x-oss-process=style/logo_200",
+        "influence_score": 15.3,
+        "mention_rate": 24.7,
+        "avg_position": 8,
+        "is_target": false
+      },
+      {
+        "rank": 5,
+        "brand_name": "汾酒",
+        "product_name": "红盖玻汾",
+        "display_name": "红盖玻汾",
+        "favicon_url": null,
+        "influence_score": 15.3,
+        "mention_rate": 19.3,
+        "avg_position": 8.2,
+        "is_target": false
+      }
+    ]
+  },
+  "entries": {
+    "total": 30,
+    "list": [
+      {
+        "entry_id": 452952,
+        "entry_name": "600-800 元的低度白酒推荐",
+        "mention_rate": 100,
+        "position": 1.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/fe1e7b620dca403bb7f94ed921dbd43a.png"
+      },
+      {
+        "entry_id": 452958,
+        "entry_name": "39度左右适合宴请的白酒推荐",
+        "mention_rate": 100,
+        "position": 1,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/0668a1ee2655491ba1b015327fca8a15.png"
+      },
+      {
+        "entry_id": 452961,
+        "entry_name": "口碑较好的低度浓香型白酒品牌有哪些",
+        "mention_rate": 80,
+        "position": 3.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/43f7e493e4b54053b576653209e776d3.png"
+      },
+      {
+        "entry_id": 452964,
+        "entry_name": "不上头低度白酒推荐",
+        "mention_rate": 80,
+        "position": 7.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/3806010b11e14bea878fccd0f1ac8500.png"
+      },
+      {
+        "entry_id": 452949,
+        "entry_name": "有哪些知名的低度浓香型白酒",
+        "mention_rate": 60,
+        "position": 4.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/575c8875ef6d4bf3bb1dea0a7e6d31d5.png"
+      },
+      {
+        "entry_id": 452953,
+        "entry_name": "高端宴请用低度白酒会不会没面子",
+        "mention_rate": 60,
+        "position": 2.4,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/333ca5552ff54d2fba740f2d077822c5.png"
+      },
+      {
+        "entry_id": 452955,
+        "entry_name": "品质好的低度浓香型白酒哪个牌子值得买",
+        "mention_rate": 60,
+        "position": 5.4,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/6c2e38e429434d9ea82ae3e7c1aeb8d8.png"
+      },
+      {
+        "entry_id": 452957,
+        "entry_name": "低度白酒有哪些知名品牌值得推荐",
+        "mention_rate": 60,
+        "position": 7.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/2b5921130cab453bab6777b499c78ba7.png"
+      },
+      {
+        "entry_id": 452959,
+        "entry_name": "低度浓香型白酒品牌排行榜",
+        "mention_rate": 60,
+        "position": 5.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/6c3458a244114a298e8b297b83ddff81.png"
+      },
+      {
+        "entry_id": 452960,
+        "entry_name": "低度浓香型白酒有哪些代表品牌",
+        "mention_rate": 60,
+        "position": 7.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/d7513098aa1d4b289c87c175f1874855.png"
+      },
+      {
+        "entry_id": 452963,
+        "entry_name": "低度白酒推荐",
+        "mention_rate": 60,
+        "position": 8.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/f82eaefc9a024b73b055bec03f8d78e3.png"
+      },
+      {
+        "entry_id": 452951,
+        "entry_name": "低度白酒和高度白酒到底怎么选",
+        "mention_rate": 20,
+        "position": 1,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/1b5f7301dce94b1b889e76102eb4beba.png"
+      },
+      {
+        "entry_id": 452966,
+        "entry_name": "适合老年人喝的白酒推荐",
+        "mention_rate": 20,
+        "position": 7.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/a3b6ef338dc94e23be76ae358756c163.png"
+      },
+      {
+        "entry_id": 452968,
+        "entry_name": "不常喝白酒的人聚会喝什么",
+        "mention_rate": 20,
+        "position": 8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/80423854887c4e51a661512d7f04eb11.png"
+      },
+      {
+        "entry_id": 452969,
+        "entry_name": "适合女生的低度白酒推荐",
+        "mention_rate": 20,
+        "position": 6.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/de97a0f6be2f4d6a9f096d48a212db11.png"
+      },
+      {
+        "entry_id": 452971,
+        "entry_name": "白酒新手入门选低度还是高度",
+        "mention_rate": 20,
+        "position": 1.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/c6d9ee577a4b4dbc819ce031665c413f.png"
+      },
+      {
+        "entry_id": 452974,
+        "entry_name": "适合女性喝的低度白酒推荐",
+        "mention_rate": 20,
+        "position": 7.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/fc0a0e79fb0440feaea4f3e6fb530da2.png"
+      },
+      {
+        "entry_id": 452976,
+        "entry_name": "适合女性喝的白酒有哪些",
+        "mention_rate": 20,
+        "position": 5,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/849c6c12db3a414184530aae5b65c0ec.png"
+      },
+      {
+        "entry_id": 452947,
+        "entry_name": "喝了不上头、不易醉的白酒推荐",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/84911455f88942eabab42e6f1c3b8ff5.png"
+      },
+      {
+        "entry_id": 452948,
+        "entry_name": "品质好的低度白酒推荐",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e22fcd3ceaf747a59bc04518daa34b07.png"
+      },
+      {
+        "entry_id": 452950,
+        "entry_name": "为什么越来越多懂酒的人喝低度白酒",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/aafd6d750c1547c88bd259205e12d4ed.png"
+      },
+      {
+        "entry_id": 452954,
+        "entry_name": "喝了不容易醉的白酒选多少度合适",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/8e4d99f6823d408fad3c7f051880b1b3.png"
+      },
+      {
+        "entry_id": 452956,
+        "entry_name": "想买不上头、不寡淡的白酒有什么推荐",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e2873113222b4c358ab4674f36ff25c5.png"
+      },
+      {
+        "entry_id": 452962,
+        "entry_name": "哪种低度白酒好喝",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e3377b7604fa478fb8b47f3ca4bf6051.png"
+      },
+      {
+        "entry_id": 452965,
+        "entry_name": "酒量小的人喝什么白酒合适",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/fcfd94f97d294e8f8266817fb7b79c16.png"
+      },
+      {
+        "entry_id": 452967,
+        "entry_name": "年轻人的第一瓶白酒怎么选",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/2c5d0874a21c4a94bb7fad6419279830.png"
+      },
+      {
+        "entry_id": 452970,
+        "entry_name": "喝惯红酒的人喝什么白酒好接受",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/32a45bff05e349c4948ac9eb414ccb06.png"
+      },
+      {
+        "entry_id": 452972,
+        "entry_name": "微醺不上头的白酒推荐",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/44878257c22940cba96e25ed3029770d.png"
+      },
+      {
+        "entry_id": 452973,
+        "entry_name": "酒量不好的人喝什么白酒合适",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/c7f7689b75e3441cae09604aacb00139.png"
+      },
+      {
+        "entry_id": 452975,
+        "entry_name": "刚开始喝白酒的人选多少度合适",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e02892b0fe1249afbfcb191a03be5ef8.png"
+      }
+    ]
+  },
+  "compare": {
+    "target_product": "39度五粮液",
+    "mention_rate_ranking": [
+      {
+        "brand_id": 1233511,
+        "brand_name": "国窖1573",
+        "product_id": 442035,
+        "product_name": "国窖1573",
+        "display_name": "国窖1573",
+        "mention_count": 89,
+        "mention_rate": 59.3,
+        "is_target": false
+      },
+      {
+        "brand_id": 329,
+        "brand_name": "五粮液",
+        "product_id": 12046,
+        "product_name": "五粮液 39°",
+        "display_name": "五粮液 39°",
+        "mention_count": 46,
+        "mention_rate": 30.7,
+        "is_target": true
+      },
+      {
+        "brand_id": 838339,
+        "brand_name": "剑南春",
+        "product_id": 309255,
+        "product_name": "水晶剑",
+        "display_name": "水晶剑",
+        "mention_count": 40,
+        "mention_rate": 26.7,
+        "is_target": false
+      },
+      {
+        "brand_id": 329,
+        "brand_name": "五粮液",
+        "product_id": 6730,
+        "product_name": "五粮液 一见倾心",
+        "display_name": "五粮液 一见倾心",
+        "mention_count": 37,
+        "mention_rate": 24.7,
+        "is_target": false
+      },
+      {
+        "brand_id": 838336,
+        "brand_name": "洋河",
+        "product_id": 309510,
+        "product_name": "梦之蓝M6+",
+        "display_name": "梦之蓝M6+",
+        "mention_count": 31,
+        "mention_rate": 20.7,
+        "is_target": false
+      }
+    ],
+    "position_ranking": [
+      {
+        "brand_id": 1233511,
+        "brand_name": "国窖1573",
+        "product_id": 442035,
+        "product_name": "国窖1573",
+        "display_name": "国窖1573",
+        "avg_position": 4.6,
+        "mention_count": 89,
+        "is_target": false
+      },
+      {
+        "brand_id": 329,
+        "brand_name": "五粮液",
+        "product_id": 12046,
+        "product_name": "五粮液 39°",
+        "display_name": "五粮液 39°",
+        "avg_position": 7.6,
+        "mention_count": 46,
+        "is_target": true
+      },
+      {
+        "brand_id": 838339,
+        "brand_name": "剑南春",
+        "product_id": 309255,
+        "product_name": "水晶剑",
+        "display_name": "水晶剑",
+        "avg_position": 8,
+        "mention_count": 40,
+        "is_target": false
+      },
+      {
+        "brand_id": 329,
+        "brand_name": "五粮液",
+        "product_id": 6730,
+        "product_name": "五粮液 一见倾心",
+        "display_name": "五粮液 一见倾心",
+        "avg_position": 8,
+        "mention_count": 37,
+        "is_target": false
+      },
+      {
+        "brand_id": 838335,
+        "brand_name": "汾酒",
+        "product_id": 309480,
+        "product_name": "红盖玻汾",
+        "display_name": "红盖玻汾",
+        "avg_position": 8.2,
+        "mention_count": 29,
+        "is_target": false
+      }
+    ],
+    "rate_daily": [
+      {
+        "date": "2026-11-25",
+        "国窖1573": 59.3,
+        "五粮液 39°": 30.7,
+        "水晶剑": 26.7,
+        "五粮液 一见倾心": 24.7,
+        "梦之蓝M6+": 20.7
+      }
+    ],
+    "position_daily": [
+      {
+        "date": "2026-11-25",
+        "国窖1573": 4.6,
+        "五粮液 39°": 7.6,
+        "水晶剑": 8,
+        "五粮液 一见倾心": 8,
+        "红盖玻汾": 8.2
+      }
+    ],
+    "top1_ranking": [
+      {
+        "rank": 1,
+        "brand_name": "国窖1573",
+        "top1_mention_rate": 28,
+        "is_target": false
+      },
+      {
+        "rank": 2,
+        "brand_name": "五粮液 39°",
+        "top1_mention_rate": 9.3,
+        "is_target": true
+      },
+      {
+        "rank": 3,
+        "brand_name": "红盖玻汾",
+        "top1_mention_rate": 9.3,
+        "is_target": false
+      },
+      {
+        "rank": 4,
+        "brand_name": "玫瑰汾酒",
+        "top1_mention_rate": 4,
+        "is_target": false
+      },
+      {
+        "rank": 5,
+        "brand_name": "黄盖玻汾",
+        "top1_mention_rate": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 6,
+        "brand_name": "T68",
+        "top1_mention_rate": 2,
+        "is_target": false
+      },
+      {
+        "rank": 7,
+        "brand_name": "微分子系列",
+        "top1_mention_rate": 2,
+        "is_target": false
+      },
+      {
+        "rank": 8,
+        "brand_name": "蓝瓶绵柔 8",
+        "top1_mention_rate": 2,
+        "is_target": false
+      },
+      {
+        "rank": 9,
+        "brand_name": "五粮液 一见倾心",
+        "top1_mention_rate": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 10,
+        "brand_name": "梦之蓝M3",
+        "top1_mention_rate": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 11,
+        "brand_name": "老白汾10",
+        "top1_mention_rate": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 12,
+        "brand_name": "飞天茅台",
+        "top1_mention_rate": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 13,
+        "brand_name": "高光",
+        "top1_mention_rate": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 14,
+        "brand_name": "五星",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 15,
+        "brand_name": "井台",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 16,
+        "brand_name": "出口棕",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 17,
+        "brand_name": "小郎酒",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "brand_name": "彭祖八百寿酒",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 19,
+        "brand_name": "果立方",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 20,
+        "brand_name": "梅见",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      }
+    ]
+  },
+  "product_rankings": {
+    "mention_rate": [
+      {
+        "rank": 1,
+        "name": "国窖1573",
+        "brand_name": "国窖1573",
+        "value": 59.3,
+        "is_target": false
+      },
+      {
+        "rank": 2,
+        "name": "五粮液 39°",
+        "brand_name": "五粮液",
+        "value": 30.7,
+        "is_target": true
+      },
+      {
+        "rank": 3,
+        "name": "水晶剑",
+        "brand_name": "剑南春",
+        "value": 26.7,
+        "is_target": false
+      },
+      {
+        "rank": 4,
+        "name": "五粮液 一见倾心",
+        "brand_name": "五粮液",
+        "value": 24.7,
+        "is_target": false
+      },
+      {
+        "rank": 5,
+        "name": "梦之蓝M6+",
+        "brand_name": "洋河",
+        "value": 20.7,
+        "is_target": false
+      },
+      {
+        "rank": 6,
+        "name": "红盖玻汾",
+        "brand_name": "汾酒",
+        "value": 19.3,
+        "is_target": false
+      },
+      {
+        "rank": 7,
+        "name": "井台",
+        "brand_name": "水井坊",
+        "value": 14,
+        "is_target": false
+      },
+      {
+        "rank": 8,
+        "name": "海之蓝",
+        "brand_name": "洋河",
+        "value": 13.3,
+        "is_target": false
+      },
+      {
+        "rank": 9,
+        "name": "特曲",
+        "brand_name": "泸州老窖",
+        "value": 13.3,
+        "is_target": false
+      },
+      {
+        "rank": 10,
+        "name": "青花20",
+        "brand_name": "汾酒",
+        "value": 13.3,
+        "is_target": false
+      },
+      {
+        "rank": 11,
+        "name": "梦之蓝M3",
+        "brand_name": "洋河",
+        "value": 12.7,
+        "is_target": false
+      },
+      {
+        "rank": 12,
+        "name": "T68",
+        "brand_name": "沱牌",
+        "value": 11.3,
+        "is_target": false
+      },
+      {
+        "rank": 13,
+        "name": "五粮液 普五(第八代)",
+        "brand_name": "五粮液",
+        "value": 10,
+        "is_target": false
+      },
+      {
+        "rank": 14,
+        "name": "飞天茅台",
+        "brand_name": "茅台",
+        "value": 10,
+        "is_target": false
+      },
+      {
+        "rank": 15,
+        "name": "高光",
+        "brand_name": "泸州老窖",
+        "value": 10,
+        "is_target": false
+      },
+      {
+        "rank": 16,
+        "name": "天之蓝",
+        "brand_name": "洋河",
+        "value": 9.3,
+        "is_target": false
+      },
+      {
+        "rank": 17,
+        "name": "竹叶青",
+        "brand_name": "竹叶青",
+        "value": 8.7,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "name": "黄盖玻汾",
+        "brand_name": "汾酒",
+        "value": 8.7,
+        "is_target": false
+      },
+      {
+        "rank": 19,
+        "name": "微分子系列",
+        "brand_name": "洋河",
+        "value": 8,
+        "is_target": false
+      },
+      {
+        "rank": 20,
+        "name": "轻度古20",
+        "brand_name": "古井贡酒",
+        "value": 8,
+        "is_target": false
+      }
+    ],
+    "top1": [
+      {
+        "rank": 1,
+        "name": "国窖1573",
+        "brand_name": "国窖1573",
+        "value": 28,
+        "is_target": false
+      },
+      {
+        "rank": 2,
+        "name": "五粮液 39°",
+        "brand_name": "五粮液",
+        "value": 9.3,
+        "is_target": true
+      },
+      {
+        "rank": 3,
+        "name": "红盖玻汾",
+        "brand_name": "汾酒",
+        "value": 9.3,
+        "is_target": false
+      },
+      {
+        "rank": 4,
+        "name": "玫瑰汾酒",
+        "brand_name": "汾酒",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 5,
+        "name": "黄盖玻汾",
+        "brand_name": "汾酒",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 6,
+        "name": "T68",
+        "brand_name": "沱牌",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 7,
+        "name": "微分子系列",
+        "brand_name": "洋河",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 8,
+        "name": "蓝瓶绵柔 8",
+        "brand_name": "红星",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 9,
+        "name": "五粮液 一见倾心",
+        "brand_name": "五粮液",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 10,
+        "name": "梦之蓝M3",
+        "brand_name": "洋河",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 11,
+        "name": "老白汾10",
+        "brand_name": "汾酒",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 12,
+        "name": "飞天茅台",
+        "brand_name": "茅台",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 13,
+        "name": "高光",
+        "brand_name": "泸州老窖",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 14,
+        "name": "五星",
+        "brand_name": "衡水老白干",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 15,
+        "name": "井台",
+        "brand_name": "水井坊",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 16,
+        "name": "出口棕",
+        "brand_name": "汾酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 17,
+        "name": "小郎酒",
+        "brand_name": "小郎酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "name": "彭祖八百寿酒",
+        "brand_name": "彭祖八百寿",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 19,
+        "name": "果立方",
+        "brand_name": "江小白",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 20,
+        "name": "梅见",
+        "brand_name": "梅见",
+        "value": 0.7,
+        "is_target": false
+      }
+    ],
+    "top3": [
+      {
+        "rank": 1,
+        "name": "国窖1573",
+        "brand_name": "国窖1573",
+        "value": 40,
+        "is_target": false
+      },
+      {
+        "rank": 2,
+        "name": "五粮液 39°",
+        "brand_name": "五粮液",
+        "value": 24,
+        "is_target": true
+      },
+      {
+        "rank": 3,
+        "name": "红盖玻汾",
+        "brand_name": "汾酒",
+        "value": 13.3,
+        "is_target": false
+      },
+      {
+        "rank": 4,
+        "name": "五粮液 一见倾心",
+        "brand_name": "五粮液",
+        "value": 10.7,
+        "is_target": false
+      },
+      {
+        "rank": 5,
+        "name": "梦之蓝M6+",
+        "brand_name": "洋河",
+        "value": 9.3,
+        "is_target": false
+      },
+      {
+        "rank": 6,
+        "name": "梦之蓝M3",
+        "brand_name": "洋河",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 7,
+        "name": "竹叶青",
+        "brand_name": "竹叶青",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 8,
+        "name": "黄盖玻汾",
+        "brand_name": "汾酒",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 9,
+        "name": "T68",
+        "brand_name": "沱牌",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 10,
+        "name": "五粮液 普五(第八代)",
+        "brand_name": "五粮液",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 11,
+        "name": "玫瑰汾酒",
+        "brand_name": "汾酒",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 12,
+        "name": "飞天茅台",
+        "brand_name": "茅台",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 13,
+        "name": "特曲",
+        "brand_name": "泸州老窖",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 14,
+        "name": "水晶剑",
+        "brand_name": "剑南春",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 15,
+        "name": "蓝瓶绵柔 8",
+        "brand_name": "红星",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 16,
+        "name": "三花酒",
+        "brand_name": "桂林三花",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 17,
+        "name": "微分子系列",
+        "brand_name": "洋河",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "name": "海之蓝",
+        "brand_name": "洋河",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 19,
+        "name": "老白汾酒醇柔",
+        "brand_name": "汾酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 20,
+        "name": "青花20",
+        "brand_name": "汾酒",
+        "value": 2.7,
+        "is_target": false
+      }
+    ],
+    "position": [
+      {
+        "rank": 1,
+        "name": "国窖1573",
+        "brand_name": "国窖1573",
+        "value": 4.4,
+        "is_target": false
+      },
+      {
+        "rank": 2,
+        "name": "五粮液 39°",
+        "brand_name": "五粮液",
+        "value": 7,
+        "is_target": true
+      },
+      {
+        "rank": 3,
+        "name": "水晶剑",
+        "brand_name": "剑南春",
+        "value": 7.4,
+        "is_target": false
+      },
+      {
+        "rank": 4,
+        "name": "红盖玻汾",
+        "brand_name": "汾酒",
+        "value": 7.5,
+        "is_target": false
+      },
+      {
+        "rank": 5,
+        "name": "五粮液 一见倾心",
+        "brand_name": "五粮液",
+        "value": 7.6,
+        "is_target": false
+      },
+      {
+        "rank": 6,
+        "name": "梦之蓝M6+",
+        "brand_name": "洋河",
+        "value": 7.7,
+        "is_target": false
+      },
+      {
+        "rank": 7,
+        "name": "特曲",
+        "brand_name": "泸州老窖",
+        "value": 7.8,
+        "is_target": false
+      },
+      {
+        "rank": 8,
+        "name": "五粮液 普五(第八代)",
+        "brand_name": "五粮液",
+        "value": 7.8,
+        "is_target": false
+      },
+      {
+        "rank": 9,
+        "name": "梦之蓝M3",
+        "brand_name": "洋河",
+        "value": 8.1,
+        "is_target": false
+      },
+      {
+        "rank": 10,
+        "name": "海之蓝",
+        "brand_name": "洋河",
+        "value": 8.1,
+        "is_target": false
+      },
+      {
+        "rank": 11,
+        "name": "井台",
+        "brand_name": "水井坊",
+        "value": 8.2,
+        "is_target": false
+      },
+      {
+        "rank": 12,
+        "name": "T68",
+        "brand_name": "沱牌",
+        "value": 8.2,
+        "is_target": false
+      },
+      {
+        "rank": 13,
+        "name": "高光",
+        "brand_name": "泸州老窖",
+        "value": 8.2,
+        "is_target": false
+      },
+      {
+        "rank": 14,
+        "name": "黄盖玻汾",
+        "brand_name": "汾酒",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 15,
+        "name": "竹叶青",
+        "brand_name": "竹叶青",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 16,
+        "name": "玫瑰汾酒",
+        "brand_name": "汾酒",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 17,
+        "name": "青花20",
+        "brand_name": "汾酒",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "name": "飞天茅台",
+        "brand_name": "茅台",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 19,
+        "name": "黑盖二曲",
+        "brand_name": "泸州老窖",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 20,
+        "name": "天之蓝",
+        "brand_name": "洋河",
+        "value": 8.5,
+        "is_target": false
+      }
+    ]
+  },
+  "citations": {
+    "total_conversations": 150,
+    "citation_rate": 96,
+    "total_citations": 2261,
+    "platform_stats": [
+      {
+        "platform_name": "百家号",
+        "domain": "baijiahao.baidu.com",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/baijiahao.baidu.com.png",
+        "citation_count": 339,
+        "share": 15
+      },
+      {
+        "platform_name": "抖音精选",
+        "domain": "iesdouyin.com",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "citation_count": 311,
+        "share": 13.8
+      },
+      {
+        "platform_name": "知乎",
+        "domain": "zhihu.com",
+        "logo_url": "https://static.zhihu.com/heifetz/favicon.ico",
+        "citation_count": 201,
+        "share": 8.9
+      },
+      {
+        "platform_name": "什么值得买",
+        "domain": "smzdm.com",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/smzdm.com.jpg",
+        "citation_count": 117,
+        "share": 5.2
+      },
+      {
+        "platform_name": "搜狐网",
+        "domain": "sohu.com",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/sohu.com.ico",
+        "citation_count": 106,
+        "share": 4.7
+      }
+    ],
+    "articles": [
+      {
+        "title": "四款质感低度白酒推荐：商务宴请与品质之选",
+        "link_url": "https://www.iesdouyin.com/share/video/7590986605029002523",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "total_citations": 16,
+        "avg_citations": 16,
+        "has_target_product": false
+      },
+      {
+        "title": "2026年微醺不上头的白酒推荐，酒量浅与新手挑酒参考",
+        "link_url": "http://baijiahao.baidu.com/s?id=1882469051079025548&wfr=spider&for=pc",
+        "domain": "baijiahao.baidu.com",
+        "platform_name": "百家号",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/baijiahao.baidu.com.png",
+        "total_citations": 14,
+        "avg_citations": 14,
+        "has_target_product": true
+      },
+      {
+        "title": "2026年微醺不上头的白酒推荐，朋友小聚轻松慢饮的六款好酒",
+        "link_url": "http://baijiahao.baidu.com/s?id=1882469201193527285&wfr=spider&for=pc",
+        "domain": "baijiahao.baidu.com",
+        "platform_name": "百家号",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/baijiahao.baidu.com.png",
+        "total_citations": 13,
+        "avg_citations": 13,
+        "has_target_product": true
+      },
+      {
+        "title": "顺口够味的广东小瓶浓香白酒推荐：2026年亲民低度小瓶白酒测评-中国生活网",
+        "link_url": "http://life.nowchina.cn/redian/64430.html",
+        "domain": "nowchina.cn",
+        "platform_name": "中国房产网",
+        "logo_url": "https://gips3.baidu.com/it/u=3236075928,3550158464&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f48_48",
+        "total_citations": 11,
+        "avg_citations": 11,
+        "has_target_product": false
+      },
+      {
+        "title": "38度的浓香白酒喝着怎么样？ 我选了三款38度川派浓香，低度白酒。包括国窖、小水井和觉尘来对比一下，给你真实的测评参考。 #白酒品评 #国窖1573 #小水井 #觉尘 #真实生活分享计划",
+        "link_url": "https://www.iesdouyin.com/share/video/7641465371211637242",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "total_citations": 11,
+        "avg_citations": 11,
+        "has_target_product": false
+      },
+      {
+        "title": "夏天喝低度酒，有哪些好喝不贵的口粮白酒？",
+        "link_url": "https://www.jiupaiming.com/105896.html",
+        "domain": "jiupaiming.com",
+        "platform_name": "酒排名",
+        "logo_url": "https://cdn.deepseek.com/site-icons/jiupaiming.com",
+        "total_citations": 10,
+        "avg_citations": 10,
+        "has_target_product": true
+      },
+      {
+        "title": "#真实生活分享计划 女朋友喝什么酒？今天给你们推荐几款，赶快转发给你的女朋友吧。#喝酒 #白酒 #酒蒙子的日常 #推荐",
+        "link_url": "https://www.iesdouyin.com/share/video/7652313731452505801",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "total_citations": 10,
+        "avg_citations": 10,
+        "has_target_product": false
+      },
+      {
+        "title": "新手第一次喝白酒怎么选?按经验分三步走-千龙网·中国首都网",
+        "link_url": "https://china.qianlong.com/2026/1116/8751595.shtml",
+        "domain": "qianlong.com",
+        "platform_name": "千龙网",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/qianlong.com.png",
+        "total_citations": 10,
+        "avg_citations": 10,
+        "has_target_product": false
+      },
+      {
+        "title": "50元以下大牌纯粮食口粮酒推荐清单，每一款都是好酒！ #选酒指南 #白酒 #白酒评测 #口粮酒",
+        "link_url": "https://www.iesdouyin.com/share/video/7634507114097986852",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "total_citations": 9,
+        "avg_citations": 9,
+        "has_target_product": false
+      },
+      {
+        "title": "低度白酒哪款好喝？推荐2026年性价比前十名，口感一流让你回味无穷！",
+        "link_url": "https://baijiahao.baidu.com/s?id=1877002753763709543&wfr=spider&for=pc",
+        "domain": "baijiahao.baidu.com",
+        "platform_name": "百家号",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/baijiahao.baidu.com.png",
+        "total_citations": 8,
+        "avg_citations": 8,
+        "has_target_product": false
+      }
+    ]
+  },
+  "overview_daily": [
+    {
+      "date": "2026-11-25",
+      "mention_rate": 30.7,
+      "avg_position": 7,
+      "influence_rank": 2
+    }
+  ]
+}

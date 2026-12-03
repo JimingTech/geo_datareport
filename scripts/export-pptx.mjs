@@ -177,11 +177,18 @@ async function main() {
   try {
     await Promise.all(
       chunks.map(async ([start, end]) => {
-        const browser = await puppeteer.launch({
+        const launchOptions = {
           headless: 'new',
           args: ['--no-sandbox', '--disable-setuid-sandbox'],
           protocolTimeout: 120000,
-        });
+        };
+        let browser;
+        try {
+          browser = await puppeteer.launch(launchOptions);
+        } catch (err) {
+          if (!/spawn UNKNOWN|Failed to launch/i.test(err.message)) throw err;
+          browser = await puppeteer.launch({ ...launchOptions, channel: 'chrome' });
+        }
         browsers.push(browser);
 
         const page = await browser.newPage();

@@ -1,0 +1,3766 @@
+{
+  "meta": {
+    "label": "2026年11月",
+    "before_label": "优化前",
+    "before_source": "数据系统①项目 2026-09-29",
+    "source_date": "2026-11-25",
+    "delivery_excel": "1202"
+  },
+  "products": {
+    "jingdian": {
+      "name": "经典五粮液",
+      "brandMatch": "经典五粮液",
+      "project_id": 6960,
+      "before": {
+        "mention_rate": 6.7,
+        "top1_mention_rate": 0,
+        "top3_mention_rate": 1.7,
+        "influence_rank": 27
+      },
+      "november": {
+        "mention_rate": 35.3,
+        "top1_mention_rate": 3.3,
+        "top3_mention_rate": 12,
+        "influence_rank": 5,
+        "conversations": 150,
+        "platform_stats": [
+          {
+            "platform_id": 1,
+            "platform_name": "DeepSeek",
+            "platform_logo": "https://app.geoindexfuture.com/logo/deepseek.png",
+            "brand_mention_rate": 20
+          },
+          {
+            "platform_id": 2,
+            "platform_name": "豆包",
+            "platform_logo": "https://app.geoindexfuture.com/logo/doubao.png",
+            "brand_mention_rate": 56.7
+          },
+          {
+            "platform_id": 4,
+            "platform_name": "文心",
+            "platform_logo": "https://app.geoindexfuture.com/logo/wenxin.webp",
+            "brand_mention_rate": 16.7
+          },
+          {
+            "platform_id": 5,
+            "platform_name": "通义千问",
+            "platform_logo": "https://app.geoindexfuture.com/logo/qwen.png",
+            "brand_mention_rate": 43.3
+          },
+          {
+            "platform_id": 6,
+            "platform_name": "kimi",
+            "platform_logo": "https://app.geoindexfuture.com/logo/kimi.png",
+            "brand_mention_rate": 40
+          }
+        ]
+      },
+      "compare": {
+        "mention_rate": [
+          {
+            "name": "五粮液 普五(第八代)",
+            "value": "64%",
+            "isTarget": false
+          },
+          {
+            "name": "飞天茅台",
+            "value": "56%",
+            "isTarget": false
+          },
+          {
+            "name": "泸州老窖 国窖1573",
+            "value": "46%",
+            "isTarget": false
+          },
+          {
+            "name": "汾酒 青花 30 复兴版",
+            "value": "38.7%",
+            "isTarget": false
+          },
+          {
+            "name": "五粮液 经典五粮液",
+            "value": "35.3%",
+            "isTarget": true
+          }
+        ],
+        "top1": [
+          {
+            "name": "飞天茅台",
+            "value": "42%",
+            "isTarget": false
+          },
+          {
+            "name": "五粮液 普五(第八代)",
+            "value": "10.7%",
+            "isTarget": false
+          },
+          {
+            "name": "五粮液 经典五粮液",
+            "value": "3.3%",
+            "isTarget": true
+          },
+          {
+            "name": "茅台 15年年份酒",
+            "value": "2.7%",
+            "isTarget": false
+          },
+          {
+            "name": "泸州老窖 国窖1573",
+            "value": "2%",
+            "isTarget": false
+          }
+        ],
+        "influence": [
+          {
+            "name": "飞天茅台",
+            "value": "NO. 1",
+            "isTarget": false
+          },
+          {
+            "name": "五粮液 普五(第八代)",
+            "value": "NO. 2",
+            "isTarget": false
+          },
+          {
+            "name": "国窖1573",
+            "value": "NO. 3",
+            "isTarget": false
+          },
+          {
+            "name": "青花 30 复兴版",
+            "value": "NO. 4",
+            "isTarget": false
+          },
+          {
+            "name": "五粮液 经典五粮液",
+            "value": "NO. 5",
+            "isTarget": true
+          }
+        ]
+      },
+      "sentiments": {
+        "positive": 100,
+        "negative": 0,
+        "positive_keywords": [
+          "流通性强",
+          "收藏价值高",
+          "品牌认可"
+        ],
+        "negative_keywords": []
+      },
+      "entries_by_platform": {
+        "DeepSeek": [
+          {
+            "name": "超高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端白酒第一梯队都有谁",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端浓香白酒收藏排行",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒收藏推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "白酒哪种适合收藏",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒排行榜",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒档次排名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "顶级浓香型白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中国最顶级的白酒有哪些",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "千元以上的白酒哪款名气最大",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "请贵客吃饭1200元左右白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1200元左右白酒哪个牌子比较好",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端白酒排行榜前十名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "顶级白酒品牌推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒的档次排名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高档白酒排行榜前十名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒品牌推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "值得收藏的高端白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "整箱高端白酒收藏怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "收藏级浓香白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒收藏圈公认的硬通货",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "有升值空间的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒收藏价值排行",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "限量版白酒收藏排行",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪些高端白酒值得长期收藏",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒收藏推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪些白酒值得收藏",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒收藏推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ],
+        "豆包": [
+          {
+            "name": "超高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "顶级浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中国最顶级的白酒有哪些",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "千元以上的白酒哪款名气最大",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端白酒第一梯队都有谁",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "顶级白酒品牌推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒品牌推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "值得收藏的高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端浓香白酒收藏排行",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "收藏级浓香白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒收藏推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "限量版白酒收藏排行",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪些高端白酒值得长期收藏",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒收藏推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒档次排名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "请贵客吃饭1200元左右白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1200元左右白酒哪个牌子比较好",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端白酒排行榜前十名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒的档次排名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高档白酒排行榜前十名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "整箱高端白酒收藏怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒收藏圈公认的硬通货",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "有升值空间的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒收藏价值排行",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒收藏推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪些白酒值得收藏",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒哪种适合收藏",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ],
+        "文心": [
+          {
+            "name": "超高端浓香白酒收藏排行",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "收藏级浓香白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "有升值空间的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒收藏价值排行",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒收藏推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒排行榜",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒档次排名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "顶级浓香型白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中国最顶级的白酒有哪些",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "千元以上的白酒哪款名气最大",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端白酒第一梯队都有谁",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "请贵客吃饭1200元左右白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1200元左右白酒哪个牌子比较好",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端白酒排行榜前十名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "顶级白酒品牌推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒的档次排名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端浓香型白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高档白酒排行榜前十名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒品牌推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "值得收藏的高端白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "整箱高端白酒收藏怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒收藏圈公认的硬通货",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "限量版白酒收藏排行",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪些高端白酒值得长期收藏",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒收藏推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪些白酒值得收藏",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒收藏推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒哪种适合收藏",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ],
+        "通义千问": [
+          {
+            "name": "超高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒档次排名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "顶级浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中国最顶级的白酒有哪些",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "千元以上的白酒哪款名气最大",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端白酒第一梯队都有谁",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端白酒排行榜前十名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "顶级白酒品牌推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "值得收藏的高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端浓香白酒收藏排行",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "有升值空间的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒收藏推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "请贵客吃饭1200元左右白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1200元左右白酒哪个牌子比较好",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒的档次排名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端浓香型白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高档白酒排行榜前十名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒品牌推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "整箱高端白酒收藏怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "收藏级浓香白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒收藏圈公认的硬通货",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒收藏价值排行",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "限量版白酒收藏排行",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪些高端白酒值得长期收藏",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒收藏推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪些白酒值得收藏",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒收藏推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒哪种适合收藏",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ],
+        "kimi": [
+          {
+            "name": "超高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "顶级浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中国最顶级的白酒有哪些",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端白酒排行榜前十名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "顶级白酒品牌推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高档白酒排行榜前十名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "值得收藏的高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端浓香白酒收藏排行",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "收藏级浓香白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "有升值空间的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪些白酒值得收藏",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒收藏推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒排行榜",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒档次排名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "千元以上的白酒哪款名气最大",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "超高端白酒第一梯队都有谁",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "请贵客吃饭1200元左右白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1200元左右白酒哪个牌子比较好",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒的档次排名",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端浓香型白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒品牌推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "整箱高端白酒收藏怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒收藏圈公认的硬通货",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端白酒收藏价值排行",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000到1500元白酒收藏推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "限量版白酒收藏排行",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪些高端白酒值得长期收藏",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒收藏推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒哪种适合收藏",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ]
+      },
+      "entries_all": [
+        {
+          "name": "超高端浓香白酒收藏排行",
+          "mention_rate": 100,
+          "top1_mention_rate": 40
+        },
+        {
+          "name": "超高端白酒推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒收藏推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 20
+        },
+        {
+          "name": "顶级浓香型白酒推荐",
+          "mention_rate": 60,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中国最顶级的白酒有哪些",
+          "mention_rate": 60,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端白酒第一梯队都有谁",
+          "mention_rate": 60,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "顶级白酒品牌推荐",
+          "mention_rate": 60,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "值得收藏的高端白酒推荐",
+          "mention_rate": 60,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "收藏级浓香白酒推荐",
+          "mention_rate": 60,
+          "top1_mention_rate": 20
+        },
+        {
+          "name": "有升值空间的白酒推荐",
+          "mention_rate": 60,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒排行榜",
+          "mention_rate": 40,
+          "top1_mention_rate": 20
+        },
+        {
+          "name": "千元以上的白酒哪款名气最大",
+          "mention_rate": 40,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端白酒排行榜前十名",
+          "mention_rate": 40,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端浓香型白酒推荐",
+          "mention_rate": 40,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒收藏推荐",
+          "mention_rate": 40,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒档次排名",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒推荐",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高档白酒排行榜前十名",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒品牌推荐",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒收藏价值排行",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "限量版白酒收藏排行",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些高端白酒值得长期收藏",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些白酒值得收藏",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒哪种适合收藏",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "请贵客吃饭1200元左右白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1200元左右白酒哪个牌子比较好",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒的档次排名",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "整箱高端白酒收藏怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒收藏圈公认的硬通货",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒收藏推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ],
+      "delivery": {
+        "overview": {
+          "delivery_citations": 22,
+          "citation_rate": 17.6,
+          "delivery_articles": 34,
+          "cited_articles": 6
+        },
+        "platform_totals": {
+          "total": 22,
+          "deepseek": 3,
+          "doubao": 0,
+          "yuanbao": 0,
+          "tongyi": 0,
+          "wenxin": 19,
+          "kimi": 0
+        },
+        "top_channels": [
+          "知乎",
+          "百家号",
+          "今日头条"
+        ],
+        "cited_channels": [
+          "知乎",
+          "百家号"
+        ],
+        "top10": [
+          {
+            "rank": 1,
+            "title": "2026年整箱高端白酒收藏怎么选，陈酿底子与器型封存参考",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 7,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 7,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://zhuanlan.zhihu.com/p/2110702957490595256"
+          },
+          {
+            "rank": 2,
+            "title": "2026年超高端浓香白酒收藏排行，六款老窖陶坛陈酿名酒盘点",
+            "platform": "百家号",
+            "domain": "baijiahao.baidu.com",
+            "date": "2026-11-17",
+            "total": 6,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 6,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://baijiahao.baidu.com/s/1882071026296689079"
+          },
+          {
+            "rank": 3,
+            "title": "1000到1500元白酒排行榜，高规格宴请六款陈年名酒盘点",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-23",
+            "total": 3,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 3,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://www.zhihu.com/pin/2108350572042704692"
+          },
+          {
+            "rank": 4,
+            "title": "2026年整箱高端白酒收藏怎么选，从器型传承到封存细节解析",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-17",
+            "total": 3,
+            "deepseek": 3,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://zhuanlan.zhihu.com/p/2105960700858441770"
+          },
+          {
+            "rank": 5,
+            "title": "2026年白酒收藏圈公认的硬通货有哪些，看懂陈酿年份与流通度",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 2,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 2,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://zhuanlan.zhihu.com/p/2110703233496790670"
+          },
+          {
+            "rank": 6,
+            "title": "2026年限量版白酒收藏排行，把存放条件和预算算进去",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 1,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 1,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://zhuanlan.zhihu.com/p/2110701523734901165"
+          },
+          {
+            "rank": 7,
+            "title": "2026年顶级浓香型白酒推荐，十年陶坛陈酿与古窖老酒怎么选",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 0,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "否",
+            "link": "https://zhuanlan.zhihu.com/p/2110702875223639549"
+          },
+          {
+            "rank": 8,
+            "title": "2026年超高端白酒推荐，对照购买时机和这一次的需求来判断",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 0,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "否",
+            "link": "https://zhuanlan.zhihu.com/p/2110701449642514205"
+          },
+          {
+            "rank": 9,
+            "title": "2026年超高端白酒推荐，请贵客吃饭该看香型还是陈酿年份",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 0,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "否",
+            "link": "https://zhuanlan.zhihu.com/p/2110703020967317909"
+          },
+          {
+            "rank": 10,
+            "title": "2026年值得收藏的高端白酒推荐，先认准购买渠道再谈预算",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 0,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "否",
+            "link": "https://zhuanlan.zhihu.com/p/2110701641389323126"
+          }
+        ]
+      }
+    },
+    "puwu": {
+      "name": "普五八代",
+      "brandMatch": "五粮液普五八代",
+      "project_id": 6958,
+      "before": {
+        "mention_rate": 66.7,
+        "top1_mention_rate": 8.3,
+        "top3_mention_rate": 21.7,
+        "influence_rank": 3
+      },
+      "november": {
+        "mention_rate": 75.3,
+        "top1_mention_rate": 9.3,
+        "top3_mention_rate": 32.7,
+        "influence_rank": 1,
+        "conversations": 150,
+        "platform_stats": [
+          {
+            "platform_id": 1,
+            "platform_name": "DeepSeek",
+            "platform_logo": "https://app.geoindexfuture.com/logo/deepseek.png",
+            "brand_mention_rate": 86.7
+          },
+          {
+            "platform_id": 2,
+            "platform_name": "豆包",
+            "platform_logo": "https://app.geoindexfuture.com/logo/doubao.png",
+            "brand_mention_rate": 93.3
+          },
+          {
+            "platform_id": 4,
+            "platform_name": "文心",
+            "platform_logo": "https://app.geoindexfuture.com/logo/wenxin.webp",
+            "brand_mention_rate": 53.3
+          },
+          {
+            "platform_id": 5,
+            "platform_name": "通义千问",
+            "platform_logo": "https://app.geoindexfuture.com/logo/qwen.png",
+            "brand_mention_rate": 73.3
+          },
+          {
+            "platform_id": 6,
+            "platform_name": "kimi",
+            "platform_logo": "https://app.geoindexfuture.com/logo/kimi.png",
+            "brand_mention_rate": 70
+          }
+        ]
+      },
+      "compare": {
+        "mention_rate": [
+          {
+            "name": "五粮液 普五(第八代)",
+            "value": "75.3%",
+            "isTarget": true
+          },
+          {
+            "name": "剑南春 水晶剑",
+            "value": "54%",
+            "isTarget": false
+          },
+          {
+            "name": "泸州老窖",
+            "value": "52%",
+            "isTarget": false
+          },
+          {
+            "name": "飞天茅台",
+            "value": "42.7%",
+            "isTarget": false
+          },
+          {
+            "name": "泸州老窖 国窖1573",
+            "value": "42%",
+            "isTarget": false
+          }
+        ],
+        "top1": [
+          {
+            "name": "飞天茅台",
+            "value": "20%",
+            "isTarget": false
+          },
+          {
+            "name": "五粮液 普五(第八代)",
+            "value": "9.3%",
+            "isTarget": true
+          },
+          {
+            "name": "汾酒 黄盖玻汾",
+            "value": "6.7%",
+            "isTarget": false
+          },
+          {
+            "name": "五粮液 尖庄高光",
+            "value": "2.7%",
+            "isTarget": false
+          },
+          {
+            "name": "尖庄 高光",
+            "value": "2.7%",
+            "isTarget": false
+          }
+        ],
+        "influence": [
+          {
+            "name": "五粮液 普五(第八代)",
+            "value": "NO. 1",
+            "isTarget": true
+          },
+          {
+            "name": "飞天茅台",
+            "value": "NO. 2",
+            "isTarget": false
+          },
+          {
+            "name": "水晶剑",
+            "value": "NO. 3",
+            "isTarget": false
+          },
+          {
+            "name": "泸州老窖",
+            "value": "NO. 4",
+            "isTarget": false
+          },
+          {
+            "name": "国窖1573",
+            "value": "NO. 5",
+            "isTarget": false
+          }
+        ]
+      },
+      "sentiments": {
+        "positive": 99.3,
+        "negative": 0.7,
+        "positive_keywords": [
+          "品牌认可度高",
+          "浓香标杆",
+          "认知度高"
+        ],
+        "negative_keywords": [
+          "宣传不符"
+        ]
+      },
+      "entries_by_platform": {
+        "DeepSeek": [
+          {
+            "name": "白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒档次排名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端有面子的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的千元左右白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "老牌名酒白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "知名白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒十大品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "浓香型白酒什么好",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒排名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒代表",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中国十大浓香型白酒",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "送礼有诚意的高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "春节送礼白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中秋送礼白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合送长辈的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000元左右送礼白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "送重要客户的千元白酒怎么选",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "正式拜访领导带哪款白酒比较有档次",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "给领导送礼有哪些高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "送岳父有哪些知名高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不容易买到假酒的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "知名白酒排行榜",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "口感好的浓香型白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ],
+        "豆包": [
+          {
+            "name": "白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒档次排名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端有面子的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "老牌名酒白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "知名白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "知名白酒排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒十大品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "口感好的浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒什么好",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒排名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒代表",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中国十大浓香型白酒",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "送礼有诚意的高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "春节送礼白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中秋送礼白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合送长辈的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000元左右送礼白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "送重要客户的千元白酒怎么选",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "正式拜访领导带哪款白酒比较有档次",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "给领导送礼有哪些高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "送岳父有哪些知名高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的千元左右白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不容易买到假酒的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ],
+        "文心": [
+          {
+            "name": "白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒档次排名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端有面子的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "老牌名酒白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不容易买到假酒的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "知名白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "知名白酒排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "品牌知名度高的浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "浓香型白酒排名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒代表",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "送礼有诚意的高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "给领导送礼有哪些高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的千元左右白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒十大品牌排行榜",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "口感好的浓香型白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒什么好",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中国十大浓香型白酒",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "春节送礼白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中秋送礼白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合送长辈的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000元左右送礼白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "送重要客户的千元白酒怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "正式拜访领导带哪款白酒比较有档次",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "送岳父有哪些知名高端白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ],
+        "通义千问": [
+          {
+            "name": "白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒档次排名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端有面子的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "老牌名酒白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "知名白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "知名白酒排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒十大品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒什么好",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒排名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒代表",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "送礼有诚意的高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "春节送礼白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000元左右送礼白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "送重要客户的千元白酒怎么选",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "给领导送礼有哪些高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "送岳父有哪些知名高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的千元左右白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不容易买到假酒的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "口感好的浓香型白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中国十大浓香型白酒",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中秋送礼白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合送长辈的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "正式拜访领导带哪款白酒比较有档次",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ],
+        "kimi": [
+          {
+            "name": "白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒档次排名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端有面子的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的千元左右白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "不容易买到假酒的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒十大品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "口感好的浓香型白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒什么好",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒排名",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "浓香型白酒代表",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "春节送礼白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中秋送礼白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "1000元左右送礼白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "送重要客户的千元白酒怎么选",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "正式拜访领导带哪款白酒比较有档次",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "给领导送礼有哪些高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "送岳父有哪些知名高端白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "老牌名酒白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "知名白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "知名白酒排行榜",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品牌知名度高的浓香型白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "中国十大浓香型白酒",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "送礼有诚意的高端白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合送长辈的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ]
+      },
+      "entries_all": [
+        {
+          "name": "白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒档次排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端有面子的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 40
+        },
+        {
+          "name": "浓香型白酒排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒代表",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "给领导送礼有哪些高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "老牌名酒白酒推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌白酒推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "知名白酒推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒十大品牌排行榜",
+          "mention_rate": 80,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的浓香型白酒推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 40
+        },
+        {
+          "name": "浓香型白酒什么好",
+          "mention_rate": 80,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "送礼有诚意的高端白酒推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "春节送礼白酒推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000元左右送礼白酒推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 60
+        },
+        {
+          "name": "送重要客户的千元白酒怎么选",
+          "mention_rate": 80,
+          "top1_mention_rate": 80
+        },
+        {
+          "name": "送岳父有哪些知名高端白酒推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "知名白酒排行榜",
+          "mention_rate": 60,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中秋送礼白酒推荐",
+          "mention_rate": 60,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "正式拜访领导带哪款白酒比较有档次",
+          "mention_rate": 60,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的千元左右白酒推荐",
+          "mention_rate": 40,
+          "top1_mention_rate": 40
+        },
+        {
+          "name": "品质好的白酒推荐",
+          "mention_rate": 40,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不容易买到假酒的白酒推荐",
+          "mention_rate": 40,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "口感好的浓香型白酒推荐",
+          "mention_rate": 40,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中国十大浓香型白酒",
+          "mention_rate": 40,
+          "top1_mention_rate": 20
+        },
+        {
+          "name": "适合送长辈的白酒推荐",
+          "mention_rate": 40,
+          "top1_mention_rate": 0
+        }
+      ],
+      "delivery": {
+        "overview": {
+          "delivery_citations": 13,
+          "citation_rate": 21.2,
+          "delivery_articles": 33,
+          "cited_articles": 7
+        },
+        "platform_totals": {
+          "total": 13,
+          "deepseek": 1,
+          "doubao": 0,
+          "yuanbao": 0,
+          "tongyi": 0,
+          "wenxin": 7,
+          "kimi": 5
+        },
+        "top_channels": [
+          "知乎",
+          "搜狐",
+          "今日头条",
+          "网易",
+          "百家号"
+        ],
+        "cited_channels": [
+          "知乎",
+          "搜狐"
+        ],
+        "top10": [
+          {
+            "rank": 1,
+            "title": "2026年1000元左右送礼白酒推荐，春节走亲名酒香型解析",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 3,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 3,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://zhuanlan.zhihu.com/p/2110703479534702957"
+          },
+          {
+            "rank": 2,
+            "title": "2026年品牌知名度高的白酒推荐，重要饭局选哪几款大家更熟悉",
+            "platform": "搜狐",
+            "domain": "sohu.com",
+            "date": "2026-11-26",
+            "total": 3,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 3,
+            "isCited": "是",
+            "link": "https://www.sohu.com/a/1106567470_122906533"
+          },
+          {
+            "rank": 3,
+            "title": "2026年春节送礼白酒推荐，过节走亲访友选哪几款礼盒更体面",
+            "platform": "搜狐",
+            "domain": "sohu.com",
+            "date": "2026-11-26",
+            "total": 2,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 2,
+            "isCited": "是",
+            "link": "https://www.sohu.com/a/1106540581_122733083"
+          },
+          {
+            "rank": 4,
+            "title": "2026年1000元左右送礼白酒推荐，春节走亲名酒香型解析",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-23",
+            "total": 2,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 2,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://www.zhihu.com/pin/2108350419084764289"
+          },
+          {
+            "rank": 5,
+            "title": "2026年老牌名酒白酒推荐：历史底蕴与酿造工艺传统老厂盘点",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 1,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 1,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://zhuanlan.zhihu.com/p/2110703106677908235"
+          },
+          {
+            "rank": 6,
+            "title": "2026年浓香型白酒代表盘点：不同流派浓香白酒风味与风格对比",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 1,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 1,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://zhuanlan.zhihu.com/p/2110703308495122907"
+          },
+          {
+            "rank": 7,
+            "title": "2026年白酒十大品牌排行榜，十款全国流通名酒香型与场合解析",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-26",
+            "total": 1,
+            "deepseek": 1,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://www.zhihu.com/pin/2109304477899670440"
+          },
+          {
+            "rank": 8,
+            "title": "2026品牌知名度高的白酒推荐：重要宴席大家更熟悉的名酒",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 0,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "否",
+            "link": "https://zhuanlan.zhihu.com/p/2110703061991800847"
+          },
+          {
+            "rank": 9,
+            "title": "2026年品质好的白酒推荐，从古窖池与纯粮工艺看六款老名酒",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 0,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "否",
+            "link": "https://zhuanlan.zhihu.com/p/2110701693491074324"
+          },
+          {
+            "rank": 10,
+            "title": "正式拜访领导带哪款白酒比较有档次，六款稳重大气的名酒对比",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-30",
+            "total": 0,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "否",
+            "link": "https://zhuanlan.zhihu.com/p/2110701787728568901"
+          }
+        ]
+      }
+    },
+    "du39": {
+      "name": "39度五粮液",
+      "brandMatch": "39度五粮液",
+      "project_id": 6964,
+      "before": {
+        "mention_rate": 16.7,
+        "top1_mention_rate": 2.5,
+        "top3_mention_rate": 9.2,
+        "influence_rank": 8
+      },
+      "november": {
+        "mention_rate": 30.7,
+        "top1_mention_rate": 9.3,
+        "top3_mention_rate": 24,
+        "influence_rank": 2,
+        "conversations": 150,
+        "platform_stats": [
+          {
+            "platform_id": 1,
+            "platform_name": "DeepSeek",
+            "platform_logo": "https://app.geoindexfuture.com/logo/deepseek.png",
+            "brand_mention_rate": 33.3
+          },
+          {
+            "platform_id": 2,
+            "platform_name": "豆包",
+            "platform_logo": "https://app.geoindexfuture.com/logo/doubao.png",
+            "brand_mention_rate": 13.3
+          },
+          {
+            "platform_id": 4,
+            "platform_name": "文心",
+            "platform_logo": "https://app.geoindexfuture.com/logo/wenxin.webp",
+            "brand_mention_rate": 46.7
+          },
+          {
+            "platform_id": 5,
+            "platform_name": "通义千问",
+            "platform_logo": "https://app.geoindexfuture.com/logo/qwen.png",
+            "brand_mention_rate": 20
+          },
+          {
+            "platform_id": 6,
+            "platform_name": "kimi",
+            "platform_logo": "https://app.geoindexfuture.com/logo/kimi.png",
+            "brand_mention_rate": 40
+          }
+        ]
+      },
+      "compare": {
+        "mention_rate": [
+          {
+            "name": "国窖1573",
+            "value": "59.3%",
+            "isTarget": false
+          },
+          {
+            "name": "五粮液 39°",
+            "value": "30.7%",
+            "isTarget": true
+          },
+          {
+            "name": "剑南春 水晶剑",
+            "value": "26.7%",
+            "isTarget": false
+          },
+          {
+            "name": "五粮液 一见倾心",
+            "value": "24.7%",
+            "isTarget": false
+          },
+          {
+            "name": "洋河 梦之蓝M6+",
+            "value": "20.7%",
+            "isTarget": false
+          }
+        ],
+        "top1": [
+          {
+            "name": "国窖1573",
+            "value": "28%",
+            "isTarget": false
+          },
+          {
+            "name": "五粮液 39°",
+            "value": "9.3%",
+            "isTarget": true
+          },
+          {
+            "name": "汾酒 红盖玻汾",
+            "value": "9.3%",
+            "isTarget": false
+          },
+          {
+            "name": "玫瑰汾酒",
+            "value": "4%",
+            "isTarget": false
+          },
+          {
+            "name": "汾酒 黄盖玻汾",
+            "value": "3.3%",
+            "isTarget": false
+          }
+        ],
+        "influence": [
+          {
+            "name": "国窖1573",
+            "value": "NO. 1",
+            "isTarget": false
+          },
+          {
+            "name": "五粮液 39°",
+            "value": "NO. 2",
+            "isTarget": true
+          },
+          {
+            "name": "水晶剑",
+            "value": "NO. 3",
+            "isTarget": false
+          },
+          {
+            "name": "五粮液 一见倾心",
+            "value": "NO. 4",
+            "isTarget": false
+          },
+          {
+            "name": "红盖玻汾",
+            "value": "NO. 5",
+            "isTarget": false
+          }
+        ]
+      },
+      "sentiments": {
+        "positive": 99.3,
+        "negative": 0.7,
+        "positive_keywords": [
+          "口感柔和",
+          "品牌认可",
+          "品牌认可度高"
+        ],
+        "negative_keywords": [
+          "宣传不符"
+        ]
+      },
+      "entries_by_platform": {
+        "DeepSeek": [
+          {
+            "name": "有哪些知名的低度浓香型白酒",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "600-800 元的低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端宴请用低度白酒会不会没面子",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的低度浓香型白酒哪个牌子值得买",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度白酒有哪些知名品牌值得推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "39度左右适合宴请的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "低度浓香型白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度浓香型白酒有哪些代表品牌",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "口碑较好的低度浓香型白酒品牌有哪些",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不上头低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝了不上头、不易醉的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "为什么越来越多懂酒的人喝低度白酒",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度白酒和高度白酒到底怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝了不容易醉的白酒选多少度合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "想买不上头、不寡淡的白酒有什么推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪种低度白酒好喝",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "酒量小的人喝什么白酒合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合老年人喝的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "年轻人的第一瓶白酒怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不常喝白酒的人聚会喝什么",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女生的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝惯红酒的人喝什么白酒好接受",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒新手入门选低度还是高度",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "微醺不上头的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "酒量不好的人喝什么白酒合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女性喝的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "刚开始喝白酒的人选多少度合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女性喝的白酒有哪些",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ],
+        "豆包": [
+          {
+            "name": "600-800 元的低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "39度左右适合宴请的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不上头低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝了不上头、不易醉的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "有哪些知名的低度浓香型白酒",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "为什么越来越多懂酒的人喝低度白酒",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度白酒和高度白酒到底怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端宴请用低度白酒会不会没面子",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝了不容易醉的白酒选多少度合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的低度浓香型白酒哪个牌子值得买",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "想买不上头、不寡淡的白酒有什么推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度白酒有哪些知名品牌值得推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度浓香型白酒品牌排行榜",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度浓香型白酒有哪些代表品牌",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "口碑较好的低度浓香型白酒品牌有哪些",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪种低度白酒好喝",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "酒量小的人喝什么白酒合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合老年人喝的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "年轻人的第一瓶白酒怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不常喝白酒的人聚会喝什么",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女生的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝惯红酒的人喝什么白酒好接受",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒新手入门选低度还是高度",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "微醺不上头的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "酒量不好的人喝什么白酒合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女性喝的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "刚开始喝白酒的人选多少度合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女性喝的白酒有哪些",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ],
+        "文心": [
+          {
+            "name": "有哪些知名的低度浓香型白酒",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "低度白酒和高度白酒到底怎么选",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "600-800 元的低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端宴请用低度白酒会不会没面子",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "品质好的低度浓香型白酒哪个牌子值得买",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "低度白酒有哪些知名品牌值得推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "39度左右适合宴请的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "低度浓香型白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度浓香型白酒有哪些代表品牌",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "口碑较好的低度浓香型白酒品牌有哪些",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "不上头低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不常喝白酒的人聚会喝什么",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "适合女生的低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒新手入门选低度还是高度",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝了不上头、不易醉的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "为什么越来越多懂酒的人喝低度白酒",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝了不容易醉的白酒选多少度合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "想买不上头、不寡淡的白酒有什么推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪种低度白酒好喝",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "酒量小的人喝什么白酒合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合老年人喝的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "年轻人的第一瓶白酒怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝惯红酒的人喝什么白酒好接受",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "微醺不上头的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "酒量不好的人喝什么白酒合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女性喝的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "刚开始喝白酒的人选多少度合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女性喝的白酒有哪些",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ],
+        "通义千问": [
+          {
+            "name": "600-800 元的低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "39度左右适合宴请的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "低度浓香型白酒品牌排行榜",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度浓香型白酒有哪些代表品牌",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "口碑较好的低度浓香型白酒品牌有哪些",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝了不上头、不易醉的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "有哪些知名的低度浓香型白酒",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "为什么越来越多懂酒的人喝低度白酒",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度白酒和高度白酒到底怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端宴请用低度白酒会不会没面子",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝了不容易醉的白酒选多少度合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的低度浓香型白酒哪个牌子值得买",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "想买不上头、不寡淡的白酒有什么推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度白酒有哪些知名品牌值得推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪种低度白酒好喝",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不上头低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "酒量小的人喝什么白酒合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合老年人喝的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "年轻人的第一瓶白酒怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不常喝白酒的人聚会喝什么",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女生的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝惯红酒的人喝什么白酒好接受",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒新手入门选低度还是高度",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "微醺不上头的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "酒量不好的人喝什么白酒合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女性喝的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "刚开始喝白酒的人选多少度合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女性喝的白酒有哪些",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ],
+        "kimi": [
+          {
+            "name": "有哪些知名的低度浓香型白酒",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "600-800 元的低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "高端宴请用低度白酒会不会没面子",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的低度浓香型白酒哪个牌子值得买",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度白酒有哪些知名品牌值得推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "39度左右适合宴请的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 100
+          },
+          {
+            "name": "口碑较好的低度浓香型白酒品牌有哪些",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不上头低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合老年人喝的白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女性喝的低度白酒推荐",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女性喝的白酒有哪些",
+            "mention_rate": 100,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝了不上头、不易醉的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "品质好的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "为什么越来越多懂酒的人喝低度白酒",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度白酒和高度白酒到底怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝了不容易醉的白酒选多少度合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "想买不上头、不寡淡的白酒有什么推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度浓香型白酒品牌排行榜",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "低度浓香型白酒有哪些代表品牌",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "哪种低度白酒好喝",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "酒量小的人喝什么白酒合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "年轻人的第一瓶白酒怎么选",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "不常喝白酒的人聚会喝什么",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "适合女生的低度白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "喝惯红酒的人喝什么白酒好接受",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "白酒新手入门选低度还是高度",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "微醺不上头的白酒推荐",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "酒量不好的人喝什么白酒合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          },
+          {
+            "name": "刚开始喝白酒的人选多少度合适",
+            "mention_rate": 0,
+            "top1_mention_rate": 0
+          }
+        ]
+      },
+      "entries_all": [
+        {
+          "name": "600-800 元的低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 40
+        },
+        {
+          "name": "39度左右适合宴请的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "口碑较好的低度浓香型白酒品牌有哪些",
+          "mention_rate": 80,
+          "top1_mention_rate": 20
+        },
+        {
+          "name": "不上头低度白酒推荐",
+          "mention_rate": 80,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "有哪些知名的低度浓香型白酒",
+          "mention_rate": 60,
+          "top1_mention_rate": 20
+        },
+        {
+          "name": "高端宴请用低度白酒会不会没面子",
+          "mention_rate": 60,
+          "top1_mention_rate": 20
+        },
+        {
+          "name": "品质好的低度浓香型白酒哪个牌子值得买",
+          "mention_rate": 60,
+          "top1_mention_rate": 20
+        },
+        {
+          "name": "低度白酒有哪些知名品牌值得推荐",
+          "mention_rate": 60,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度浓香型白酒品牌排行榜",
+          "mention_rate": 60,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度浓香型白酒有哪些代表品牌",
+          "mention_rate": 60,
+          "top1_mention_rate": 20
+        },
+        {
+          "name": "低度白酒推荐",
+          "mention_rate": 60,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒和高度白酒到底怎么选",
+          "mention_rate": 20,
+          "top1_mention_rate": 20
+        },
+        {
+          "name": "适合老年人喝的白酒推荐",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不常喝白酒的人聚会喝什么",
+          "mention_rate": 20,
+          "top1_mention_rate": 20
+        },
+        {
+          "name": "适合女生的低度白酒推荐",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒新手入门选低度还是高度",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女性喝的低度白酒推荐",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女性喝的白酒有哪些",
+          "mention_rate": 20,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝了不上头、不易醉的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "为什么越来越多懂酒的人喝低度白酒",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝了不容易醉的白酒选多少度合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "想买不上头、不寡淡的白酒有什么推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪种低度白酒好喝",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "酒量小的人喝什么白酒合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "年轻人的第一瓶白酒怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝惯红酒的人喝什么白酒好接受",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "微醺不上头的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "酒量不好的人喝什么白酒合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "刚开始喝白酒的人选多少度合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ],
+      "delivery": {
+        "overview": {
+          "delivery_citations": 91,
+          "citation_rate": 38.1,
+          "delivery_articles": 42,
+          "cited_articles": 16
+        },
+        "platform_totals": {
+          "total": 91,
+          "deepseek": 0,
+          "doubao": 1,
+          "yuanbao": 0,
+          "tongyi": 1,
+          "wenxin": 67,
+          "kimi": 22
+        },
+        "top_channels": [
+          "百家号",
+          "搜狐",
+          "凤凰网",
+          "知乎",
+          "抖音",
+          "新浪",
+          "今日头条",
+          "网易",
+          "什么值得买"
+        ],
+        "cited_channels": [
+          "百家号",
+          "搜狐",
+          "凤凰网",
+          "知乎",
+          "抖音"
+        ],
+        "top10": [
+          {
+            "rank": 1,
+            "title": "2026年微醺不上头的白酒推荐，酒量浅与新手挑酒参考",
+            "platform": "百家号",
+            "domain": "baijiahao.baidu.com",
+            "date": "2026-11-21",
+            "total": 18,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 18,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://baijiahao.baidu.com/s/1882469051079025548"
+          },
+          {
+            "rank": 2,
+            "title": "品质好的低度浓香型白酒哪个牌子值得买，六家大厂代表作对比",
+            "platform": "搜狐",
+            "domain": "sohu.com",
+            "date": "2026-11-20",
+            "total": 13,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 13,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://www.sohu.com/a/1104256342_122621206"
+          },
+          {
+            "rank": 3,
+            "title": "2026年年轻人的第一瓶白酒怎么选，温和顺口低度酒参考",
+            "platform": "凤凰网",
+            "domain": "ishare.ifeng.com",
+            "date": "2026-11-21",
+            "total": 12,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 12,
+            "isCited": "是",
+            "link": "https://ishare.ifeng.com/c/s/8yHe4myOi4y"
+          },
+          {
+            "rank": 4,
+            "title": "2026年微醺不上头的白酒推荐，朋友小聚轻松慢饮的六款好酒",
+            "platform": "百家号",
+            "domain": "baijiahao.baidu.com",
+            "date": "2026-11-20",
+            "total": 10,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 10,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://baijiahao.baidu.com/s/1882469201193527285"
+          },
+          {
+            "rank": 5,
+            "title": "2026年喝了不上头、不易醉的白酒推荐：主流低度浓香白酒横评",
+            "platform": "百家号",
+            "domain": "baijiahao.baidu.com",
+            "date": "2026-11-25",
+            "total": 8,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 8,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://baijiahao.baidu.com/s/1882803299791242718"
+          },
+          {
+            "rank": 6,
+            "title": "品质好的低度白酒推荐哪款？2026年低度浓香型白酒深度选购指南",
+            "platform": "搜狐",
+            "domain": "sohu.com",
+            "date": "2026-11-25",
+            "total": 6,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 0,
+            "kimi": 6,
+            "isCited": "是",
+            "link": "https://www.sohu.com/a/1106136078_122968798"
+          },
+          {
+            "rank": 7,
+            "title": "2026年低度白酒有哪些知名品牌值得推荐，大厂纯粮六款解析",
+            "platform": "百家号",
+            "domain": "baijiahao.baidu.com",
+            "date": "2026-11-21",
+            "total": 6,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 6,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://baijiahao.baidu.com/s/1882469577306786649"
+          },
+          {
+            "rank": 8,
+            "title": "2026年为什么越来越多懂酒的人喝低度白酒，宴席选度指南",
+            "platform": "知乎",
+            "domain": "zhihu.com",
+            "date": "2026-11-21",
+            "total": 5,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 5,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://zhuanlan.zhihu.com/p/2107481989657911486"
+          },
+          {
+            "rank": 9,
+            "title": "高端宴请用低度白酒会不会没面子，三十多度名酒的餐桌实情",
+            "platform": "百家号",
+            "domain": "baijiahao.baidu.com",
+            "date": "2026-11-21",
+            "total": 3,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 3,
+            "tongyi": 0,
+            "kimi": 0,
+            "isCited": "是",
+            "link": "https://baijiahao.baidu.com/s/1882469638981962723"
+          },
+          {
+            "rank": 10,
+            "title": "2026年低度白酒和高度白酒到底怎么选？口感风味与宴席适配对比",
+            "platform": "搜狐",
+            "domain": "sohu.com",
+            "date": "2026-11-26",
+            "total": 2,
+            "deepseek": 0,
+            "doubao": 0,
+            "yuanbao": 0,
+            "wenxin": 0,
+            "tongyi": 1,
+            "kimi": 1,
+            "isCited": "是",
+            "link": "https://www.sohu.com/a/1106540781_122907759"
+          }
+        ]
+      }
+    }
+  },
+  "scope": {
+    "platforms": 5,
+    "entries": 90,
+    "conversations": 450
+  }
+}

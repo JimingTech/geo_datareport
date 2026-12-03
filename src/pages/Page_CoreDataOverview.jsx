@@ -1,17 +1,23 @@
 import React from 'react';
-import report from '../data/jinjiuNovemberReport.json';
+import report from '../data/wuliangyeNovemberReport.json';
 
 const { products, scope } = report;
 
 function fmtPct(v) {
+  if (v == null || v === '') return '—';
   return `${Number(v)}%`;
+}
+
+function fmtRank(v) {
+  if (v == null || v === '') return '—';
+  return `NO. ${v}`;
 }
 
 export default function Page_CoreDataOverview() {
   const rows = [
-    { key: 'jinjiu', name: '劲酒' },
-    { key: 'maopu', name: '毛铺' },
-    { key: 'yangsheng', name: '养生一号' },
+    { key: 'puwu', name: '五粮液普五八代' },
+    { key: 'jingdian', name: '经典五粮液' },
+    { key: 'du39', name: '39度五粮液' },
   ];
 
   return (
@@ -29,25 +35,25 @@ export default function Page_CoreDataOverview() {
         </p>
       </div>
 
-      <div className="rounded-2xl border border-zinc-300 bg-white shadow-[0_4px_30px_rgba(0,0,0,0.015)] overflow-hidden flex-1 min-h-0 flex flex-col mb-3">
+      <div className="rounded-2xl border border-zinc-300 bg-white shadow-[0_4px_30px_rgba(0,0,0,0.015)] overflow-hidden flex-1 min-h-0 flex flex-col mb-4">
         <table className="w-full h-full text-left border-collapse table-fixed">
           <thead>
             <tr className="text-white">
-              <th rowSpan={2} className="py-3 px-6 text-2xl font-black text-center w-[16%] bg-zinc-800 border-r border-white/10">产品</th>
-              <th colSpan={2} className="py-2.5 px-4 text-2xl font-black text-center border-l border-white/10 bg-[#004CE5]">提及率</th>
-              <th colSpan={2} className="py-2.5 px-4 text-2xl font-black text-center border-l border-white/10 bg-[#1A62E5]">TOP1提及率</th>
-              <th colSpan={2} className="py-2.5 px-4 text-2xl font-black text-center border-l border-white/10 bg-[#2E75FF]">TOP3提及率</th>
-              <th colSpan={2} className="py-2.5 px-4 text-2xl font-black text-center border-l border-white/10 bg-[#4788FF]">综合竞品排名</th>
+              <th rowSpan={2} className="py-5 px-4 text-2xl font-black text-center w-[16%] bg-zinc-800 border-r border-white/10">产品</th>
+              <th colSpan={2} className="py-4 px-2 text-2xl font-black text-center border-l border-white/10 bg-[#004CE5]">提及率</th>
+              <th colSpan={2} className="py-4 px-2 text-2xl font-black text-center border-l border-white/10 bg-[#1A62E5]">TOP1提及率</th>
+              <th colSpan={2} className="py-4 px-2 text-2xl font-black text-center border-l border-white/10 bg-[#2E75FF]">TOP3提及率</th>
+              <th colSpan={2} className="py-4 px-2 text-2xl font-black text-center border-l border-white/10 bg-[#4788FF]">综合竞品排名</th>
             </tr>
-            <tr className="bg-slate-50/80 border-b border-zinc-200 text-[#004CE5] font-black text-2xl">
-              <th className="py-2 px-2 text-center border-l border-zinc-200 w-[10.5%]">10月</th>
-              <th className="py-2 px-2 text-center border-l border-zinc-200 border-r-2 border-[#004CE5]/15 w-[10.5%]">11月</th>
-              <th className="py-2 px-2 text-center border-l border-zinc-200 w-[10.5%]">10月</th>
-              <th className="py-2 px-2 text-center border-l border-zinc-200 border-r-2 border-[#004CE5]/15 w-[10.5%]">11月</th>
-              <th className="py-2 px-2 text-center border-l border-zinc-200 w-[10.5%]">10月</th>
-              <th className="py-2 px-2 text-center border-l border-zinc-200 border-r-2 border-[#004CE5]/15 w-[10.5%]">11月</th>
-              <th className="py-2 px-2 text-center border-l border-zinc-200 w-[10.5%]">10月</th>
-              <th className="py-2 px-2 text-center border-l border-zinc-200 border-r-2 border-[#004CE5]/15 w-[10.5%]">11月</th>
+            <tr className="bg-slate-50/80 border-b border-zinc-200 text-[#004CE5] font-black text-xl">
+              <th className="py-2.5 px-2 text-center border-l border-zinc-200 w-[10.5%]">优化前</th>
+              <th className="py-2.5 px-2 text-center border-l border-zinc-200 border-r-2 border-[#004CE5]/15 w-[10.5%]">11月</th>
+              <th className="py-2.5 px-2 text-center border-l border-zinc-200 w-[10.5%]">优化前</th>
+              <th className="py-2.5 px-2 text-center border-l border-zinc-200 border-r-2 border-[#004CE5]/15 w-[10.5%]">11月</th>
+              <th className="py-2.5 px-2 text-center border-l border-zinc-200 w-[10.5%]">优化前</th>
+              <th className="py-2.5 px-2 text-center border-l border-zinc-200 border-r-2 border-[#004CE5]/15 w-[10.5%]">11月</th>
+              <th className="py-2.5 px-2 text-center border-l border-zinc-200 w-[10.5%]">优化前</th>
+              <th className="py-2.5 px-2 text-center border-l border-zinc-200 border-r-2 border-[#004CE5]/15 w-[10.5%]">11月</th>
             </tr>
           </thead>
           <tbody>
@@ -55,17 +61,17 @@ export default function Page_CoreDataOverview() {
               const p = products[row.key];
               return (
                 <tr key={row.key} className="border-b border-zinc-200 bg-white hover:bg-slate-50/20 transition-colors">
-                  <td className="py-3 px-6 border-r border-zinc-200 bg-slate-50/10 text-center font-black text-2xl text-zinc-800">
+                  <td className="px-4 border-r border-zinc-200 bg-slate-50/10 text-center font-black text-2xl text-zinc-800">
                     {row.name}
                   </td>
-                  <td className="py-3 px-2 text-center border-r border-zinc-200 text-[2rem] font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtPct(p.october.mention_rate)}</td>
-                  <td className="py-3 px-2 text-center border-r-2 border-[#004CE5]/15 text-[2rem] font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtPct(p.november.mention_rate)}</td>
-                  <td className="py-3 px-2 text-center border-r border-zinc-200 text-[2rem] font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtPct(p.october.top1_mention_rate)}</td>
-                  <td className="py-3 px-2 text-center border-r-2 border-[#004CE5]/15 text-[2rem] font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtPct(p.november.top1_mention_rate)}</td>
-                  <td className="py-3 px-2 text-center border-r border-zinc-200 text-[2rem] font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtPct(p.october.top3_mention_rate)}</td>
-                  <td className="py-3 px-2 text-center border-r-2 border-[#004CE5]/15 text-[2rem] font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtPct(p.november.top3_mention_rate)}</td>
-                  <td className="py-3 px-2 text-center border-r border-zinc-200 text-[2rem] font-bold text-zinc-900 font-['Montserrat',sans-serif]">NO. {p.october.influence_rank}</td>
-                  <td className="py-3 px-2 text-center border-r-2 border-[#004CE5]/15 text-[2rem] font-bold text-zinc-900 font-['Montserrat',sans-serif]">NO. {p.november.influence_rank}</td>
+                  <td className="px-2 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtPct(p.before.mention_rate)}</td>
+                  <td className="px-2 text-center border-r-2 border-[#004CE5]/15 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtPct(p.november.mention_rate)}</td>
+                  <td className="px-2 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtPct(p.before.top1_mention_rate)}</td>
+                  <td className="px-2 text-center border-r-2 border-[#004CE5]/15 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtPct(p.november.top1_mention_rate)}</td>
+                  <td className="px-2 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtPct(p.before.top3_mention_rate)}</td>
+                  <td className="px-2 text-center border-r-2 border-[#004CE5]/15 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtPct(p.november.top3_mention_rate)}</td>
+                  <td className="px-2 text-center border-r border-zinc-200 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif]">{fmtRank(p.before.influence_rank)}</td>
+                  <td className="px-2 text-center border-r-2 border-[#004CE5]/15 text-3xl font-bold text-zinc-900 font-['Montserrat',sans-serif]">NO. {p.november.influence_rank}</td>
                 </tr>
               );
             })}
@@ -73,38 +79,27 @@ export default function Page_CoreDataOverview() {
         </table>
       </div>
 
-      <div className="rounded-2xl border border-[#004CE5]/15 bg-[#004CE5]/[0.01] px-6 py-3.5 shrink-0 mb-3 flex flex-col shadow-[0_4px_25px_rgba(0,76,229,0.005)]">
-        <div className="flex items-center gap-2.5 mb-1.5 shrink-0">
-          <span className="w-3 h-3 rounded-full bg-[#004CE5] shadow-[0_0_8px_rgba(0,76,229,0.3)] animate-pulse" />
-          <h3 className="text-2xl font-black text-zinc-900 tracking-wider">数据说明</h3>
-        </div>
-        <p className="text-[22px] leading-snug text-zinc-700 font-bold">
-          <span className="text-zinc-900 font-black">高位波动属正常现象：</span>
-          当前各项指标已接近优化上限，在高位区间内出现约 10% 以内的月度上下波动属于正常现象，并不代表 GEO 优化效果下降，整体优化成效仍保持稳定。
-        </p>
-      </div>
-
-      <div className="grid grid-cols-2 gap-6 shrink-0">
-        <div className="rounded-2xl border border-[#004CE5]/15 bg-[#004CE5]/[0.01] px-6 py-3.5 flex flex-col shadow-[0_4px_25px_rgba(0,76,229,0.005)]">
-          <div className="flex items-center gap-2.5 mb-1.5 shrink-0">
+      <div className="grid grid-cols-2 gap-6 shrink-0 h-[240px]">
+        <div className="rounded-2xl border border-[#004CE5]/15 bg-[#004CE5]/[0.01] px-6 py-5 flex flex-col shadow-[0_4px_25px_rgba(0,76,229,0.005)]">
+          <div className="flex items-center gap-2.5 mb-3 shrink-0">
             <span className="w-3 h-3 rounded-full bg-[#004CE5] shadow-[0_0_8px_rgba(0,76,229,0.3)] animate-pulse" />
             <h3 className="text-2xl font-black text-zinc-900 tracking-wider">现状总结</h3>
           </div>
           <div className="flex-1 flex items-center min-h-0">
-            <p className="text-[22px] leading-snug text-zinc-700 font-bold">
-              劲酒提及率85%、Top1 72.5%，综合排名稳居NO.1；毛铺提及率58.3%、Top1 34.5%，综合排名稳居NO.1；养生一号提及率51.2%、Top1 38.1%，综合排名稳居NO.1，广誉远龟龄集酒提及率53.6%略高，Top1仍由养生一号领先。
+            <p className="text-[22px] leading-relaxed text-zinc-700 font-bold">
+              普五八代提及率由66.7%升至75.3%，综合排名由NO.3升至NO.1。经典五粮液提及率由6.7%升至35.3%，综合排名由NO.27升至NO.5。39度五粮液提及率由16.7%升至30.7%，综合排名由NO.8升至NO.2。
             </p>
           </div>
         </div>
 
-        <div className="rounded-2xl border border-emerald-500/15 bg-emerald-500/[0.01] px-6 py-3.5 flex flex-col shadow-[0_4px_25px_rgba(16,185,129,0.005)]">
-          <div className="flex items-center gap-2.5 mb-1.5 shrink-0">
+        <div className="rounded-2xl border border-emerald-500/15 bg-emerald-500/[0.01] px-6 py-5 flex flex-col shadow-[0_4px_25px_rgba(16,185,129,0.005)]">
+          <div className="flex items-center gap-2.5 mb-3 shrink-0">
             <span className="w-3 h-3 rounded-full bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.3)] animate-pulse" />
             <h3 className="text-2xl font-black text-zinc-900 tracking-wider">重点优化策略</h3>
           </div>
           <div className="flex-1 flex items-center min-h-0">
-            <p className="text-[22px] leading-snug text-zinc-700 font-bold">
-              劲酒守住72.5%的Top1，补齐豆包端65%的缺口；毛铺守住34.5%的Top1，补齐豆包端33.3%和DeepSeek端38.1%；养生一号守住38.1%的Top1，把提及率拉回到广誉远龟龄集酒前面。
+            <p className="text-[22px] leading-relaxed text-zinc-700 font-bold">
+              普五八代守住NO.1，Top1从9.3%向飞天茅台20%靠拢，补齐文心端53.3%。经典五粮液补齐文心16.7%和DeepSeek 20%，Top1向飞天茅台42%靠拢。39度五粮液补齐豆包13.3%，Top1向国窖1573的28%靠拢。
             </p>
           </div>
         </div>

@@ -1,5 +1,5 @@
 import React from 'react';
-import report from '../data/jinjiuNovemberReport.json';
+import report from '../data/wuliangyeNovemberReport.json';
 
 function createContentDetailsPage({ productKey, title }) {
   const data = report.products[productKey];
@@ -7,8 +7,9 @@ function createContentDetailsPage({ productKey, title }) {
   const plat = data.delivery.platform_totals;
   const topArticles = data.delivery.top10;
   const topChannels = data.delivery.top_channels || [];
+  const citedChannels = data.delivery.cited_channels || [];
   const channels = topChannels.slice(0, 6).join('、') || '今日头条、搜狐、新浪、网易、百家号、什么值得买';
-  const leadChannels = topChannels.slice(0, 3).join('、') || '什么值得买、新浪、网易';
+  const leadChannels = citedChannels.slice(0, 3).join('、') || topChannels.slice(0, 3).join('、') || '什么值得买、新浪、网易';
 
   return function ContentDetailsPage() {
     return (
@@ -51,7 +52,9 @@ function createContentDetailsPage({ productKey, title }) {
                 ( {ov.cited_articles} / {ov.delivery_articles} 篇投放已被引用 )
               </div>
               <p className="text-[1rem] font-bold text-zinc-400 leading-relaxed mt-1">
-                投放到{leadChannels}等渠道已顺利通过大模型检索。
+                {ov.cited_articles > 0
+                  ? `投放到${leadChannels}等渠道已顺利通过大模型检索。`
+                  : '当前投放文章尚未被大模型引用。'}
               </p>
             </div>
 
@@ -80,7 +83,7 @@ function createContentDetailsPage({ productKey, title }) {
                 </span>
                 <span className="text-sm font-bold text-zinc-500 flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
-                  元宝：<strong className="text-zinc-800 font-['Montserrat']">{plat.yuanbao}</strong>
+                  通义：<strong className="text-zinc-800 font-['Montserrat']">{plat.tongyi}</strong>
                 </span>
                 <span className="text-sm font-bold text-zinc-500 flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
@@ -106,7 +109,7 @@ function createContentDetailsPage({ productKey, title }) {
                       <th className="py-1.5 px-3 w-[6%] text-center">总引用数</th>
                       <th className="py-1.5 px-3 w-[4%] text-center">DeepSeek</th>
                       <th className="py-1.5 px-3 w-[4%] text-center">豆包</th>
-                      <th className="py-1.5 px-3 w-[4%] text-center">元宝</th>
+                      <th className="py-1.5 px-3 w-[4%] text-center">通义</th>
                       <th className="py-1.5 px-3 w-[4%] text-center">文心</th>
                       <th className="py-1.5 px-3 w-[4%] text-center">Kimi</th>
                       <th className="py-1.5 px-3 w-[5%] text-center">是否被引</th>
@@ -121,7 +124,7 @@ function createContentDetailsPage({ productKey, title }) {
                       <td className="py-1.5 px-3 text-base font-black text-center text-[#004CE5] font-['Montserrat',sans-serif]">{plat.total}</td>
                       <td className="py-1.5 px-3 text-[0.95rem] font-black text-center text-zinc-800 font-['Montserrat',sans-serif]">{plat.deepseek}</td>
                       <td className="py-1.5 px-3 text-[0.95rem] font-black text-center text-zinc-800 font-['Montserrat',sans-serif]">{plat.doubao}</td>
-                      <td className="py-1.5 px-3 text-[0.95rem] font-black text-center text-zinc-800 font-['Montserrat',sans-serif]">{plat.yuanbao}</td>
+                      <td className="py-1.5 px-3 text-[0.95rem] font-black text-center text-zinc-800 font-['Montserrat',sans-serif]">{plat.tongyi}</td>
                       <td className="py-1.5 px-3 text-[0.95rem] font-black text-center text-zinc-800 font-['Montserrat',sans-serif]">{plat.wenxin}</td>
                       <td className="py-1.5 px-3 text-[0.95rem] font-black text-center text-zinc-800 font-['Montserrat',sans-serif]">{plat.kimi}</td>
                       <td className="py-1.5 px-3 text-[0.95rem] font-black text-center text-emerald-600 font-['Montserrat',sans-serif]">{ov.cited_articles}/{ov.delivery_articles}</td>
@@ -135,7 +138,7 @@ function createContentDetailsPage({ productKey, title }) {
                         <td className="py-2 px-3 text-base font-black text-center text-[#004CE5] font-['Montserrat',sans-serif]">{row.total}</td>
                         <td className="py-2 px-3 text-[0.9rem] font-extrabold text-center text-zinc-700 font-['Montserrat',sans-serif]">{row.deepseek}</td>
                         <td className="py-2 px-3 text-[0.9rem] font-extrabold text-center text-zinc-700 font-['Montserrat',sans-serif]">{row.doubao}</td>
-                        <td className="py-2 px-3 text-[0.9rem] font-extrabold text-center text-zinc-700 font-['Montserrat',sans-serif]">{row.yuanbao}</td>
+                        <td className="py-2 px-3 text-[0.9rem] font-extrabold text-center text-zinc-700 font-['Montserrat',sans-serif]">{row.tongyi}</td>
                         <td className="py-2 px-3 text-[0.9rem] font-extrabold text-center text-zinc-700 font-['Montserrat',sans-serif]">{row.wenxin}</td>
                         <td className="py-2 px-3 text-[0.9rem] font-extrabold text-center text-zinc-700 font-['Montserrat',sans-serif]">{row.kimi}</td>
                         <td className="py-2 px-3 text-[0.9rem] font-black text-center text-emerald-600">{row.isCited}</td>
@@ -157,5 +160,5 @@ function createContentDetailsPage({ productKey, title }) {
   };
 }
 
-export default createContentDetailsPage({ productKey: 'jinjiu', title: '劲酒投放明细' });
+export default createContentDetailsPage({ productKey: 'jingdian', title: '经典五粮液投放明细' });
 export { createContentDetailsPage };

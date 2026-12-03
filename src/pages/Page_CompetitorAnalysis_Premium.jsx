@@ -1,119 +1,26 @@
-import React from 'react';
-import report from '../data/jinjiuNovemberReport.json';
+import report from '../data/wuliangyeNovemberReport.json';
+import CompetitorBoard from '../components/CompetitorBoard';
 
-function createPage({ productKey, title, analysis, strategies }) {
-  const data = report.products[productKey];
+const data = report.products.du39;
 
-  const renderTable = (tableTitle, headers, rows) => (
-    <div className="flex flex-col gap-3 h-full min-h-0">
-      <h3 className="text-2xl font-extrabold text-zinc-800 tracking-wide pl-1.5 flex items-center gap-2 shrink-0">
-        <span className="w-1.5 h-4.5 bg-[#004CE5] rounded-full shadow-[0_0_8px_rgba(0,76,229,0.25)]" />
-        {tableTitle}
-      </h3>
-      <div className="flex-grow rounded-2xl border border-zinc-200 bg-white shadow-[0_6px_25px_rgba(0,0,0,0.01)] overflow-hidden flex flex-col p-4">
-        <table className="w-full text-left border-collapse table-fixed flex-grow h-full">
-          <thead>
-            <tr className="border-b border-zinc-200 bg-slate-50/50">
-              <th className="py-3 px-3 w-[18%]"></th>
-              <th className="py-3 px-2 text-lg font-black text-zinc-500 w-[52%]">{headers[0]}</th>
-              <th className="py-3 px-2 text-lg font-black text-zinc-500 w-[30%] text-right pr-5 whitespace-nowrap">{headers[1]}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((item, idx) => {
-              const isBrand = item.isTarget;
-              const rank = idx + 1;
-              let rankElement;
-              if (rank === 1) {
-                rankElement = <div className="w-10 h-10 rounded-full bg-[#FFD100] text-zinc-900 flex items-center justify-center font-black text-xl shadow-sm">1</div>;
-              } else if (rank === 2) {
-                rankElement = <div className="w-10 h-10 rounded-full bg-zinc-200 text-zinc-600 flex items-center justify-center font-black text-xl">2</div>;
-              } else if (rank === 3) {
-                rankElement = <div className="w-10 h-10 rounded-full bg-[#FFC085] text-zinc-800 flex items-center justify-center font-black text-xl shadow-sm">3</div>;
-              } else {
-                rankElement = <div className="text-zinc-400 font-bold text-[22px] text-center w-10">{rank}</div>;
-              }
-              return (
-                <tr key={idx} className={`border-b border-zinc-100 last:border-none hover:bg-slate-50/50 transition-colors ${isBrand ? 'bg-[#004CE5]/[0.03]' : ''}`}>
-                  <td className="py-3 px-3 align-middle"><div className="flex justify-center">{rankElement}</div></td>
-                  <td className="py-3 px-2 align-middle">
-                    <div className="flex items-center flex-wrap gap-2">
-                      <span className={`text-[1.4rem] ${isBrand ? 'font-black text-[#004CE5]' : 'font-bold text-zinc-800'}`}>{item.name}</span>
-                      {isBrand && <span className="px-2 py-0.5 text-[0.8rem] font-bold rounded bg-zinc-100 text-zinc-500 border border-zinc-200/50">目标产品</span>}
-                    </div>
-                  </td>
-                  <td className={`py-3 px-2 text-right pr-5 align-middle text-[32px] font-black font-['Montserrat',sans-serif] whitespace-nowrap ${isBrand ? 'text-[#004CE5]' : 'text-zinc-700'}`}>{item.value}</td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
-    </div>
+export default function Page_CompetitorAnalysis_Premium() {
+  return (
+    <CompetitorBoard
+      title="39度五粮液竞品分析"
+      tables={[
+        { title: '提及率排名', headers: ['产品名称', '提及率'], rows: data.compare.mention_rate },
+        { title: 'Top1提及率排名', headers: ['产品名称', 'Top1提及率'], rows: data.compare.top1 },
+        { title: '综合竞品排名', headers: ['产品名称', '综合排名'], rows: data.compare.influence },
+      ]}
+      analysis={[
+        '1. 39度五粮液提及率30.7%、Top1首推率9.3%，综合竞品排名NO.2。国窖1573提及率59.3%、Top1 28%、综合排名NO.1。',
+        '2. 红盖玻汾Top1 9.3%、综合排名NO.5。豆包端提及率13.3%，是五个平台里最低的，文心端46.7%最高。',
+      ]}
+      strategies={[
+        { num: '01', title: '低度首推', desc: '围绕微醺、低度白酒和酒量浅场景加密内容，把Top1从9.3%向国窖1573的28%靠拢。' },
+        { num: '02', title: '国窖与玻汾', desc: '国窖1573提及率59.3%、综合排名NO.1，红盖玻汾Top1 9.3%，补充39度在口感和饮后舒适上的差异内容。' },
+        { num: '03', title: '豆包补齐', desc: '豆包端13.3%，低于文心46.7%、Kimi 40%和DeepSeek 33.3%，需补齐该端口低度场景语料。' },
+      ]}
+    />
   );
-
-  return function CompetitorPage() {
-    return (
-      <div className="w-full h-full flex flex-col px-12 sm:px-16 pt-[22px] pb-8 text-zinc-800 font-sans justify-between overflow-hidden">
-        <div className="flex items-center shrink-0 mb-3">
-          <div className="w-2 h-10 bg-[#004CE5] rounded-full shadow-[0_0_15px_rgba(0,76,229,0.25)]" />
-          <h1 className="text-4xl font-black text-zinc-900 tracking-wider ml-4 flex items-center">
-            {title}
-            <span className="text-2xl font-bold text-zinc-400 ml-4">（2026年11月）</span>
-          </h1>
-        </div>
-        <div className="flex-grow flex flex-col min-h-0 justify-start">
-          <div className="grid grid-cols-3 gap-6 h-[490px] shrink-0 mt-4">
-            {renderTable('提及率排名', ['产品名称', '提及率'], data.compare.mention_rate)}
-            {renderTable('Top1提及率排名', ['产品名称', 'Top1提及率'], data.compare.top1)}
-            {renderTable('综合竞品排名', ['产品名称', '行业影响力排名'], data.compare.influence)}
-          </div>
-          <div className="grid grid-cols-2 gap-8 h-[340px] shrink-0 mt-[60px]">
-            <div className="flex flex-col gap-3 h-full min-h-0">
-              <h2 className="text-2xl font-black text-zinc-900 flex items-center gap-2 shrink-0">
-                <span className="w-2.5 h-2.5 rounded-full bg-[#004CE5]" />潜在竞争分析：
-              </h2>
-              <div className="flex-grow rounded-2xl bg-[#004CE5]/5 border border-[#004CE5]/20 p-5 flex flex-col justify-evenly min-h-0">
-                {analysis.map((text, idx) => (
-                  <React.Fragment key={idx}>
-                    {idx > 0 && <div className="h-px bg-[#004CE5]/10 my-1" />}
-                    <p className="text-[22px] leading-relaxed text-zinc-800 font-bold">{text}</p>
-                  </React.Fragment>
-                ))}
-              </div>
-            </div>
-            <div className="flex flex-col gap-3 h-full min-h-0">
-              <h2 className="text-2xl font-black text-zinc-900 flex items-center gap-2 shrink-0">
-                <span className="w-2.5 h-2.5 rounded-full bg-[#004CE5]" />重点优化策略：
-              </h2>
-              <div className="flex-grow rounded-2xl bg-[#004CE5]/[0.015] border border-[#004CE5]/15 p-5 flex flex-col justify-evenly min-h-0">
-                {strategies.map((strat, idx) => (
-                  <div key={idx} className="flex items-start gap-3">
-                    <span className="text-[#004CE5] font-black text-2xl shrink-0 mt-0.5">{strat.num}</span>
-                    <p className="text-[22px] leading-relaxed text-zinc-800 font-bold flex-grow min-h-0">
-                      <span className="text-zinc-900 font-black">{strat.title}：</span>{strat.desc}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    );
-  };
 }
-
-export default createPage({
-  productKey: 'yangsheng',
-  title: '养生一号竞品分析',
-  analysis: [
-    '1. 养生一号提及率51.2%、Top1首推率38.1%，综合竞品排名稳居NO.1；广誉远龟龄集酒提及率53.6%略高，劲酒提及率48.8%。',
-    '2. 劲酒Top1 27.4%、综合排名NO.2，送礼首推存在分流；豆包端提及率28.6%，是四个平台里最低的。',
-  ],
-  strategies: [
-    { num: '01', title: '提及率拉回', desc: '广誉远龟龄集酒提及率53.6%已略超本品，针对配方功效、非遗背书和礼盒体验补对比内容。' },
-    { num: '02', title: '送礼心智加厚', desc: '加大“给长辈送礼/千元养生酒礼盒”内容，把38.1%的Top1优势覆盖到更多送礼词条。' },
-    { num: '03', title: '豆包端补齐', desc: '豆包端提及率28.6%，低于Kimi 81%和文心52.4%，需补充能被豆包引用的送礼内容。' },
-  ],
-});

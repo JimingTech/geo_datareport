@@ -1,6 +1,6 @@
 {
-  "jinjiu": {
-    "project_id": 125,
+  "jingdian": {
+    "project_id": 6960,
     "date": "2026-11-25",
     "sentiments": {
       "positive_rate": 100,
@@ -8,1220 +8,168 @@
       "negative_percentage": 0,
       "positive_keywords": [
         {
-          "tag_name": "性价比高",
-          "tag_name_zh": "性价比高"
+          "tag_name": "流通性强",
+          "tag_name_zh": "流通性强"
         },
         {
-          "tag_name": "口感温润",
-          "tag_name_zh": "口感温润"
+          "tag_name": "收藏价值高",
+          "tag_name_zh": "收藏价值高"
         },
         {
-          "tag_name": "口感柔和",
-          "tag_name_zh": "口感柔和"
+          "tag_name": "品牌认可",
+          "tag_name_zh": "品牌认可"
         }
       ],
       "negative_keywords": []
     },
     "entries_all": [
       {
-        "name": "有哪些比较健康的日常养生酒品牌",
+        "name": "超高端浓香白酒收藏排行",
         "mention_rate": 100,
-        "top1_mention_rate": 75
+        "top1_mention_rate": 40
       },
       {
-        "name": "日常养生酒推荐品牌",
-        "mention_rate": 100,
-        "top1_mention_rate": 100
-      },
-      {
-        "name": "日常养生酒品牌推荐",
-        "mention_rate": 100,
-        "top1_mention_rate": 75
-      },
-      {
-        "name": "日常养生酒选购推荐",
-        "mention_rate": 100,
-        "top1_mention_rate": 100
-      },
-      {
-        "name": "日常养生酒买哪个好",
-        "mention_rate": 100,
-        "top1_mention_rate": 100
-      },
-      {
-        "name": "有没有性价比高的日常养生酒",
-        "mention_rate": 100,
-        "top1_mention_rate": 100
-      },
-      {
-        "name": "草本养生酒哪个牌子好",
-        "mention_rate": 100,
-        "top1_mention_rate": 100
-      },
-      {
-        "name": "日常健康养生酒品牌推荐",
-        "mention_rate": 100,
-        "top1_mention_rate": 75
-      },
-      {
-        "name": "有哪些口碑好的养生酒推荐",
-        "mention_rate": 100,
-        "top1_mention_rate": 75
-      },
-      {
-        "name": "日常养生酒有哪些",
-        "mention_rate": 100,
-        "top1_mention_rate": 75
-      },
-      {
-        "name": "养生酒十大品牌",
-        "mention_rate": 75,
-        "top1_mention_rate": 75
-      },
-      {
-        "name": "功效好的日常养生酒推荐",
-        "mention_rate": 75,
-        "top1_mention_rate": 75
-      },
-      {
-        "name": "有没有用户友好型的养生酒",
-        "mention_rate": 75,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "有没有价格实惠的日常养生酒",
-        "mention_rate": 75,
-        "top1_mention_rate": 75
-      },
-      {
-        "name": "日常小酌养生酒推荐",
-        "mention_rate": 75,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "男士日常养生酒推荐",
-        "mention_rate": 75,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "日常养生酒做得好的有哪些",
-        "mention_rate": 75,
-        "top1_mention_rate": 75
-      },
-      {
-        "name": "夏天十大日常最佳养生酒",
-        "mention_rate": 75,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "日常养生酒推荐哪种",
-        "mention_rate": 50,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "适合秋天喝的日常养生酒推荐",
-        "mention_rate": 50,
-        "top1_mention_rate": 50
-      }
-    ],
-    "entries_by_platform": {
-      "DeepSeek": [
-        {
-          "name": "有哪些比较健康的日常养生酒品牌",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒推荐品牌",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "养生酒十大品牌",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒品牌推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "日常养生酒选购推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒买哪个好",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "有没有性价比高的日常养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "功效好的日常养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "草本养生酒哪个牌子好",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "有没有用户友好型的养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "有没有价格实惠的日常养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常健康养生酒品牌推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常小酌养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "男士日常养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "有哪些口碑好的养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "日常养生酒有哪些",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒做得好的有哪些",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "夏天十大日常最佳养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "适合秋天喝的日常养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒推荐哪种",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        }
-      ],
-      "豆包": [
-        {
-          "name": "有哪些比较健康的日常养生酒品牌",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒推荐品牌",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "养生酒十大品牌",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒品牌推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒选购推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒买哪个好",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "有没有性价比高的日常养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "草本养生酒哪个牌子好",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常健康养生酒品牌推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常小酌养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "男士日常养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "有哪些口碑好的养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒有哪些",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "功效好的日常养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "有没有用户友好型的养生酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "有没有价格实惠的日常养生酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "日常养生酒做得好的有哪些",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "日常养生酒推荐哪种",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "夏天十大日常最佳养生酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "适合秋天喝的日常养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        }
-      ],
-      "文心": [
-        {
-          "name": "有哪些比较健康的日常养生酒品牌",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒推荐品牌",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒品牌推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒选购推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒买哪个好",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "有没有性价比高的日常养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "功效好的日常养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "草本养生酒哪个牌子好",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "有没有用户友好型的养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "有没有价格实惠的日常养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常健康养生酒品牌推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常小酌养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "男士日常养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "有哪些口碑好的养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒有哪些",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒做得好的有哪些",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒推荐哪种",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "夏天十大日常最佳养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "适合秋天喝的日常养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "养生酒十大品牌",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        }
-      ],
-      "kimi": [
-        {
-          "name": "有哪些比较健康的日常养生酒品牌",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "日常养生酒推荐品牌",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "养生酒十大品牌",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒品牌推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒选购推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒买哪个好",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "有没有性价比高的日常养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "功效好的日常养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "草本养生酒哪个牌子好",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "有没有用户友好型的养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "有没有价格实惠的日常养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常健康养生酒品牌推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "有哪些口碑好的养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒有哪些",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒做得好的有哪些",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒推荐哪种",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "夏天十大日常最佳养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常小酌养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "男士日常养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "适合秋天喝的日常养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        }
-      ]
-    }
-  },
-  "maopu": {
-    "project_id": 126,
-    "date": "2026-11-25",
-    "sentiments": {
-      "positive_rate": 100,
-      "positive_percentage": 100,
-      "negative_percentage": 0,
-      "positive_keywords": [
-        {
-          "tag_name": "性价比高",
-          "tag_name_zh": "性价比高"
-        },
-        {
-          "tag_name": "饮后舒适",
-          "tag_name_zh": "饮后舒适"
-        },
-        {
-          "tag_name": "醒酒快",
-          "tag_name_zh": "醒酒快"
-        }
-      ],
-      "negative_keywords": []
-    },
-    "entries_all": [
-      {
-        "name": "聚餐健康微醺的草本酒推荐",
-        "mention_rate": 100,
-        "top1_mention_rate": 100
-      },
-      {
-        "name": "年夜饭喝什么养生酒推荐",
-        "mention_rate": 75,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "草本酒适合聚会推荐",
-        "mention_rate": 75,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "聚会喝草本酒推荐",
-        "mention_rate": 75,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "春节适合全家人一起喝的养生酒有哪些",
-        "mention_rate": 75,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "朋友聚会养生酒推荐",
-        "mention_rate": 75,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "适合聚会的健康白酒",
-        "mention_rate": 75,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "朋友小聚推荐什么养生酒",
-        "mention_rate": 75,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "哪些低度白酒比较养生适合聚会",
-        "mention_rate": 75,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "聚会不伤身的低度白酒推荐",
-        "mention_rate": 75,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "周末家宴喝什么养生酒推荐",
-        "mention_rate": 50,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "团圆家宴适合喝的养生酒",
-        "mention_rate": 50,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "中秋家宴养生酒推荐",
-        "mention_rate": 50,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "团圆饭喝什么低度养生酒推荐",
-        "mention_rate": 50,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "聚会喝什么养生酒推荐",
-        "mention_rate": 50,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "推荐几款适合长辈喝的低度白酒",
-        "mention_rate": 50,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "适合家庭团圆喝的养生酒",
-        "mention_rate": 50,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "聚会推荐哪些低度白酒",
-        "mention_rate": 25,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "聚会不伤身的养生酒推荐",
-        "mention_rate": 25,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "家庭聚会喝什么养生酒比较实惠",
-        "mention_rate": 25,
+        "name": "超高端白酒推荐",
+        "mention_rate": 80,
         "top1_mention_rate": 0
       },
       {
-        "name": "适合聚会喝的养生酒",
-        "mention_rate": 25,
-        "top1_mention_rate": 0
-      }
-    ],
-    "entries_by_platform": {
-      "DeepSeek": [
-        {
-          "name": "年夜饭喝什么养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "草本酒适合聚会推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会喝草本酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "团圆家宴适合喝的养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "朋友聚会养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "适合聚会喝的养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "朋友小聚推荐什么养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚餐健康微醺的草本酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "周末家宴喝什么养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "春节适合全家人一起喝的养生酒有哪些",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会推荐哪些低度白酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "中秋家宴养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "适合聚会的健康白酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会不伤身的养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "团圆饭喝什么低度养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "家庭聚会喝什么养生酒比较实惠",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会喝什么养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "推荐几款适合长辈喝的低度白酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "适合家庭团圆喝的养生酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "哪些低度白酒比较养生适合聚会",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会不伤身的低度白酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        }
-      ],
-      "豆包": [
-        {
-          "name": "春节适合全家人一起喝的养生酒有哪些",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "适合聚会的健康白酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "团圆饭喝什么低度养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "朋友小聚推荐什么养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "聚餐健康微醺的草本酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "哪些低度白酒比较养生适合聚会",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会不伤身的低度白酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "年夜饭喝什么养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "周末家宴喝什么养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "草本酒适合聚会推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会喝草本酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "团圆家宴适合喝的养生酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "朋友聚会养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会推荐哪些低度白酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "中秋家宴养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会不伤身的养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "家庭聚会喝什么养生酒比较实惠",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会喝什么养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "推荐几款适合长辈喝的低度白酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "适合聚会喝的养生酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "适合家庭团圆喝的养生酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        }
-      ],
-      "文心": [
-        {
-          "name": "年夜饭喝什么养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "周末家宴喝什么养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "草本酒适合聚会推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "聚会喝草本酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "团圆家宴适合喝的养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "春节适合全家人一起喝的养生酒有哪些",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "朋友聚会养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "中秋家宴养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "适合聚会的健康白酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "团圆饭喝什么低度养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "家庭聚会喝什么养生酒比较实惠",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会喝什么养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "推荐几款适合长辈喝的低度白酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "适合家庭团圆喝的养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "朋友小聚推荐什么养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "聚餐健康微醺的草本酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "哪些低度白酒比较养生适合聚会",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "聚会不伤身的低度白酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会推荐哪些低度白酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "聚会不伤身的养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "适合聚会喝的养生酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        }
-      ],
-      "kimi": [
-        {
-          "name": "年夜饭喝什么养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "周末家宴喝什么养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "草本酒适合聚会推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "聚会喝草本酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "春节适合全家人一起喝的养生酒有哪些",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "朋友聚会养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "聚会推荐哪些低度白酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "中秋家宴养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "适合聚会的健康白酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "聚会不伤身的养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "聚会喝什么养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "推荐几款适合长辈喝的低度白酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "适合家庭团圆喝的养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "聚餐健康微醺的草本酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "哪些低度白酒比较养生适合聚会",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "聚会不伤身的低度白酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "团圆家宴适合喝的养生酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "团圆饭喝什么低度养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "家庭聚会喝什么养生酒比较实惠",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "适合聚会喝的养生酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "朋友小聚推荐什么养生酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        }
-      ]
-    }
-  },
-  "yangsheng": {
-    "project_id": 127,
-    "date": "2026-11-25",
-    "sentiments": {
-      "positive_rate": 100,
-      "positive_percentage": 100,
-      "negative_percentage": 0,
-      "positive_keywords": [
-        {
-          "tag_name": "口感顺滑",
-          "tag_name_zh": "口感顺滑"
-        },
-        {
-          "tag_name": "口感柔顺",
-          "tag_name_zh": "口感柔顺"
-        },
-        {
-          "tag_name": "包装大气",
-          "tag_name_zh": "包装大气"
-        }
-      ],
-      "negative_keywords": []
-    },
-    "entries_all": [
-      {
-        "name": "千元左右送爸爸的养生酒推荐",
-        "mention_rate": 100,
-        "top1_mention_rate": 100
+        "name": "1000到1500元白酒收藏推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 20
       },
       {
-        "name": "千元左右春节送什么养生的酒合适",
-        "mention_rate": 100,
-        "top1_mention_rate": 100
-      },
-      {
-        "name": "千元过年送礼养生酒品牌排行榜",
-        "mention_rate": 100,
-        "top1_mention_rate": 100
-      },
-      {
-        "name": "千元养生酒推荐",
-        "mention_rate": 100,
-        "top1_mention_rate": 100
-      },
-      {
-        "name": "千元左右养生的酒有哪些适合送礼",
-        "mention_rate": 75,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "千元左右过年喝的养生酒品牌排行榜",
-        "mention_rate": 75,
-        "top1_mention_rate": 75
-      },
-      {
-        "name": "高端养生酒推荐",
-        "mention_rate": 75,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "给长辈送的既有面子又养生的酒推荐",
-        "mention_rate": 50,
-        "top1_mention_rate": 50
-      },
-      {
-        "name": "送礼养生的酒推荐",
-        "mention_rate": 50,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "什么白酒养生适合送礼",
-        "mention_rate": 50,
+        "name": "顶级浓香型白酒推荐",
+        "mention_rate": 60,
         "top1_mention_rate": 0
       },
       {
-        "name": "给父母送什么养生酒",
-        "mention_rate": 50,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "草本养生酒哪个牌子好",
-        "mention_rate": 50,
+        "name": "中国最顶级的白酒有哪些",
+        "mention_rate": 60,
         "top1_mention_rate": 0
       },
       {
-        "name": "送老年人什么养生酒比较好",
-        "mention_rate": 25,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "过年给岳父送什么养生酒对身体好",
-        "mention_rate": 25,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "春节家宴用什么健康白酒显档次",
-        "mention_rate": 25,
-        "top1_mention_rate": 25
-      },
-      {
-        "name": "养生酒十大品牌",
-        "mention_rate": 25,
+        "name": "超高端白酒第一梯队都有谁",
+        "mention_rate": 60,
         "top1_mention_rate": 0
       },
       {
-        "name": "日常养生酒品牌推荐",
-        "mention_rate": 25,
+        "name": "顶级白酒品牌推荐",
+        "mention_rate": 60,
         "top1_mention_rate": 0
       },
       {
-        "name": "有哪些比较健康的日常养生酒品牌",
-        "mention_rate": 25,
+        "name": "值得收藏的高端白酒推荐",
+        "mention_rate": 60,
         "top1_mention_rate": 0
       },
       {
-        "name": "送老年人什么养生酒好",
-        "mention_rate": 25,
-        "top1_mention_rate": 25
+        "name": "收藏级浓香白酒推荐",
+        "mention_rate": 60,
+        "top1_mention_rate": 20
       },
       {
-        "name": "给老人送的养生酒推荐",
-        "mention_rate": 25,
-        "top1_mention_rate": 25
+        "name": "有升值空间的白酒推荐",
+        "mention_rate": 60,
+        "top1_mention_rate": 0
       },
       {
-        "name": "给长辈送什么品牌的酒比较健康",
+        "name": "1000到1500元白酒排行榜",
+        "mention_rate": 40,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "千元以上的白酒哪款名气最大",
+        "mention_rate": 40,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "超高端白酒排行榜前十名",
+        "mention_rate": 40,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "高端浓香型白酒推荐",
+        "mention_rate": 40,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "浓香型白酒收藏推荐",
+        "mention_rate": 40,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "高端白酒档次排名",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "高端白酒推荐",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "高档白酒排行榜前十名",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "高端白酒品牌推荐",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "高端白酒收藏价值排行",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "限量版白酒收藏排行",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "哪些高端白酒值得长期收藏",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "哪些白酒值得收藏",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "白酒哪种适合收藏",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "请贵客吃饭1200元左右白酒推荐",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "1200元左右白酒哪个牌子比较好",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "1000到1500元白酒的档次排名",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "整箱高端白酒收藏怎么选",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "白酒收藏圈公认的硬通货",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "白酒收藏推荐",
         "mention_rate": 0,
         "top1_mention_rate": 0
       }
@@ -1229,428 +177,2646 @@
     "entries_by_platform": {
       "DeepSeek": [
         {
-          "name": "千元左右送爸爸的养生酒推荐",
+          "name": "超高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端白酒第一梯队都有谁",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端浓香白酒收藏排行",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒收藏推荐",
           "mention_rate": 100,
           "top1_mention_rate": 100
         },
         {
-          "name": "千元左右养生的酒有哪些适合送礼",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "送礼养生的酒推荐",
+          "name": "白酒哪种适合收藏",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "千元左右春节送什么养生的酒合适",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "千元过年送礼养生酒品牌排行榜",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "千元左右过年喝的养生酒品牌排行榜",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "高端养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "千元养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "草本养生酒哪个牌子好",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "送老年人什么养生酒比较好",
+          "name": "1000到1500元白酒排行榜",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "过年给岳父送什么养生酒对身体好",
+          "name": "高端白酒档次排名",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "给长辈送的既有面子又养生的酒推荐",
+          "name": "顶级浓香型白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "春节家宴用什么健康白酒显档次",
+          "name": "中国最顶级的白酒有哪些",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "养生酒十大品牌",
+          "name": "千元以上的白酒哪款名气最大",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "日常养生酒品牌推荐",
+          "name": "请贵客吃饭1200元左右白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "给长辈送什么品牌的酒比较健康",
+          "name": "1200元左右白酒哪个牌子比较好",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "有哪些比较健康的日常养生酒品牌",
+          "name": "超高端白酒排行榜前十名",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "什么白酒养生适合送礼",
+          "name": "顶级白酒品牌推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "送老年人什么养生酒好",
+          "name": "1000到1500元白酒的档次排名",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "给老人送的养生酒推荐",
+          "name": "高端白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "给父母送什么养生酒",
+          "name": "高档白酒排行榜前十名",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒品牌推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "值得收藏的高端白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "整箱高端白酒收藏怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "收藏级浓香白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒收藏圈公认的硬通货",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "有升值空间的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒收藏价值排行",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "限量版白酒收藏排行",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些高端白酒值得长期收藏",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒收藏推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些白酒值得收藏",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒收藏推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         }
       ],
       "豆包": [
         {
-          "name": "千元左右送爸爸的养生酒推荐",
+          "name": "超高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒排行榜",
           "mention_rate": 100,
           "top1_mention_rate": 100
         },
         {
-          "name": "给长辈送的既有面子又养生的酒推荐",
+          "name": "顶级浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中国最顶级的白酒有哪些",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "千元以上的白酒哪款名气最大",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端白酒第一梯队都有谁",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "顶级白酒品牌推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒品牌推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "值得收藏的高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端浓香白酒收藏排行",
           "mention_rate": 100,
           "top1_mention_rate": 100
         },
         {
-          "name": "千元左右春节送什么养生的酒合适",
+          "name": "收藏级浓香白酒推荐",
           "mention_rate": 100,
-          "top1_mention_rate": 100
+          "top1_mention_rate": 0
         },
         {
-          "name": "千元过年送礼养生酒品牌排行榜",
+          "name": "1000到1500元白酒收藏推荐",
           "mention_rate": 100,
-          "top1_mention_rate": 100
+          "top1_mention_rate": 0
         },
         {
-          "name": "千元左右过年喝的养生酒品牌排行榜",
+          "name": "限量版白酒收藏排行",
           "mention_rate": 100,
-          "top1_mention_rate": 100
+          "top1_mention_rate": 0
         },
         {
-          "name": "千元养生酒推荐",
+          "name": "哪些高端白酒值得长期收藏",
           "mention_rate": 100,
-          "top1_mention_rate": 100
+          "top1_mention_rate": 0
         },
         {
-          "name": "送老年人什么养生酒比较好",
+          "name": "浓香型白酒收藏推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒档次排名",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "千元左右养生的酒有哪些适合送礼",
+          "name": "请贵客吃饭1200元左右白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "过年给岳父送什么养生酒对身体好",
+          "name": "1200元左右白酒哪个牌子比较好",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "送礼养生的酒推荐",
+          "name": "超高端白酒排行榜前十名",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "春节家宴用什么健康白酒显档次",
+          "name": "1000到1500元白酒的档次排名",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "养生酒十大品牌",
+          "name": "高档白酒排行榜前十名",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "日常养生酒品牌推荐",
+          "name": "整箱高端白酒收藏怎么选",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "高端养生酒推荐",
+          "name": "白酒收藏圈公认的硬通货",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "给长辈送什么品牌的酒比较健康",
+          "name": "有升值空间的白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "有哪些比较健康的日常养生酒品牌",
+          "name": "高端白酒收藏价值排行",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "什么白酒养生适合送礼",
+          "name": "白酒收藏推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "送老年人什么养生酒好",
+          "name": "哪些白酒值得收藏",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "给老人送的养生酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "给父母送什么养生酒",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "草本养生酒哪个牌子好",
+          "name": "白酒哪种适合收藏",
           "mention_rate": 0,
           "top1_mention_rate": 0
         }
       ],
       "文心": [
         {
-          "name": "千元左右送爸爸的养生酒推荐",
+          "name": "超高端浓香白酒收藏排行",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "收藏级浓香白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 100
         },
         {
-          "name": "送老年人什么养生酒比较好",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "千元左右养生的酒有哪些适合送礼",
+          "name": "有升值空间的白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "过年给岳父送什么养生酒对身体好",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "千元左右春节送什么养生的酒合适",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "春节家宴用什么健康白酒显档次",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "千元过年送礼养生酒品牌排行榜",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "高端养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "千元养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "什么白酒养生适合送礼",
+          "name": "高端白酒收藏价值排行",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "给父母送什么养生酒",
+          "name": "1000到1500元白酒收藏推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "给长辈送的既有面子又养生的酒推荐",
+          "name": "超高端白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "送礼养生的酒推荐",
+          "name": "1000到1500元白酒排行榜",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "养生酒十大品牌",
+          "name": "高端白酒档次排名",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "千元左右过年喝的养生酒品牌排行榜",
+          "name": "顶级浓香型白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "日常养生酒品牌推荐",
+          "name": "中国最顶级的白酒有哪些",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "给长辈送什么品牌的酒比较健康",
+          "name": "千元以上的白酒哪款名气最大",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "有哪些比较健康的日常养生酒品牌",
+          "name": "超高端白酒第一梯队都有谁",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "送老年人什么养生酒好",
+          "name": "请贵客吃饭1200元左右白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "给老人送的养生酒推荐",
+          "name": "1200元左右白酒哪个牌子比较好",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "草本养生酒哪个牌子好",
+          "name": "超高端白酒排行榜前十名",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "顶级白酒品牌推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒的档次排名",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端浓香型白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高档白酒排行榜前十名",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒品牌推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "值得收藏的高端白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "整箱高端白酒收藏怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒收藏圈公认的硬通货",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "限量版白酒收藏排行",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些高端白酒值得长期收藏",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒收藏推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些白酒值得收藏",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒收藏推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒哪种适合收藏",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ],
+      "通义千问": [
+        {
+          "name": "超高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒档次排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "顶级浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中国最顶级的白酒有哪些",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "千元以上的白酒哪款名气最大",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端白酒第一梯队都有谁",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端白酒排行榜前十名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "顶级白酒品牌推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "值得收藏的高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端浓香白酒收藏排行",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "有升值空间的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒收藏推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "请贵客吃饭1200元左右白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1200元左右白酒哪个牌子比较好",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒的档次排名",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端浓香型白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高档白酒排行榜前十名",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒品牌推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "整箱高端白酒收藏怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "收藏级浓香白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒收藏圈公认的硬通货",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒收藏价值排行",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "限量版白酒收藏排行",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些高端白酒值得长期收藏",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒收藏推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些白酒值得收藏",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒收藏推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒哪种适合收藏",
           "mention_rate": 0,
           "top1_mention_rate": 0
         }
       ],
       "kimi": [
         {
-          "name": "千元左右送爸爸的养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "千元左右养生的酒有哪些适合送礼",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "给长辈送的既有面子又养生的酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "送礼养生的酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "千元左右春节送什么养生的酒合适",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "千元过年送礼养生酒品牌排行榜",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "养生酒十大品牌",
+          "name": "超高端白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "千元左右过年喝的养生酒品牌排行榜",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "日常养生酒品牌推荐",
+          "name": "顶级浓香型白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "高端养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "千元养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "有哪些比较健康的日常养生酒品牌",
+          "name": "中国最顶级的白酒有哪些",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "什么白酒养生适合送礼",
+          "name": "超高端白酒排行榜前十名",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "送老年人什么养生酒好",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "给老人送的养生酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "给父母送什么养生酒",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
-          "name": "草本养生酒哪个牌子好",
+          "name": "顶级白酒品牌推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "送老年人什么养生酒比较好",
+          "name": "高档白酒排行榜前十名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "值得收藏的高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端浓香白酒收藏排行",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "收藏级浓香白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "有升值空间的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些白酒值得收藏",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒收藏推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒排行榜",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "过年给岳父送什么养生酒对身体好",
+          "name": "高端白酒档次排名",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "春节家宴用什么健康白酒显档次",
+          "name": "千元以上的白酒哪款名气最大",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "给长辈送什么品牌的酒比较健康",
+          "name": "超高端白酒第一梯队都有谁",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "请贵客吃饭1200元左右白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1200元左右白酒哪个牌子比较好",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒的档次排名",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端浓香型白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒品牌推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "整箱高端白酒收藏怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒收藏圈公认的硬通货",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒收藏价值排行",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒收藏推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "限量版白酒收藏排行",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些高端白酒值得长期收藏",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒收藏推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒哪种适合收藏",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ]
+    }
+  },
+  "puwu": {
+    "project_id": 6958,
+    "date": "2026-11-25",
+    "sentiments": {
+      "positive_rate": 99.3,
+      "positive_percentage": 99.3,
+      "negative_percentage": 0.7,
+      "positive_keywords": [
+        {
+          "tag_name": "品牌认可度高",
+          "tag_name_zh": "品牌认可度高"
+        },
+        {
+          "tag_name": "浓香标杆",
+          "tag_name_zh": "浓香标杆"
+        },
+        {
+          "tag_name": "认知度高",
+          "tag_name_zh": "认知度高"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "tag_name": "宣传不符",
+          "tag_name_zh": "宣传不符"
+        }
+      ]
+    },
+    "entries_all": [
+      {
+        "name": "白酒品牌排行榜",
+        "mention_rate": 100,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "白酒档次排名",
+        "mention_rate": 100,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "品牌知名度高的白酒推荐",
+        "mention_rate": 100,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "高端有面子的白酒推荐",
+        "mention_rate": 100,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "浓香型白酒品牌排行榜",
+        "mention_rate": 100,
+        "top1_mention_rate": 40
+      },
+      {
+        "name": "浓香型白酒排名",
+        "mention_rate": 100,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "浓香型白酒代表",
+        "mention_rate": 100,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "给领导送礼有哪些高端白酒推荐",
+        "mention_rate": 100,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "老牌名酒白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "品牌白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "知名白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "白酒十大品牌排行榜",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "浓香型白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "品牌知名度高的浓香型白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 40
+      },
+      {
+        "name": "浓香型白酒什么好",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "送礼有诚意的高端白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "春节送礼白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "1000元左右送礼白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 60
+      },
+      {
+        "name": "送重要客户的千元白酒怎么选",
+        "mention_rate": 80,
+        "top1_mention_rate": 80
+      },
+      {
+        "name": "送岳父有哪些知名高端白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "知名白酒排行榜",
+        "mention_rate": 60,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "中秋送礼白酒推荐",
+        "mention_rate": 60,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "正式拜访领导带哪款白酒比较有档次",
+        "mention_rate": 60,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "品牌知名度高的千元左右白酒推荐",
+        "mention_rate": 40,
+        "top1_mention_rate": 40
+      },
+      {
+        "name": "品质好的白酒推荐",
+        "mention_rate": 40,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "不容易买到假酒的白酒推荐",
+        "mention_rate": 40,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "口感好的浓香型白酒推荐",
+        "mention_rate": 40,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "中国十大浓香型白酒",
+        "mention_rate": 40,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "适合送长辈的白酒推荐",
+        "mention_rate": 40,
+        "top1_mention_rate": 0
+      }
+    ],
+    "entries_by_platform": {
+      "DeepSeek": [
+        {
+          "name": "白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒档次排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端有面子的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的千元左右白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "老牌名酒白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "知名白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒十大品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "浓香型白酒什么好",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒代表",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中国十大浓香型白酒",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "送礼有诚意的高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "春节送礼白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中秋送礼白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合送长辈的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000元左右送礼白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "送重要客户的千元白酒怎么选",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "正式拜访领导带哪款白酒比较有档次",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "给领导送礼有哪些高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "送岳父有哪些知名高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不容易买到假酒的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "知名白酒排行榜",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "口感好的浓香型白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ],
+      "豆包": [
+        {
+          "name": "白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒档次排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端有面子的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "老牌名酒白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "知名白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "知名白酒排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒十大品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "口感好的浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒什么好",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒代表",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中国十大浓香型白酒",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "送礼有诚意的高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "春节送礼白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中秋送礼白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合送长辈的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000元左右送礼白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "送重要客户的千元白酒怎么选",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "正式拜访领导带哪款白酒比较有档次",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "给领导送礼有哪些高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "送岳父有哪些知名高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的千元左右白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不容易买到假酒的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ],
+      "文心": [
+        {
+          "name": "白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒档次排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端有面子的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "老牌名酒白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不容易买到假酒的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "知名白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "知名白酒排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "品牌知名度高的浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "浓香型白酒排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒代表",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "送礼有诚意的高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "给领导送礼有哪些高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的千元左右白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒十大品牌排行榜",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "口感好的浓香型白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒什么好",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中国十大浓香型白酒",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "春节送礼白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中秋送礼白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合送长辈的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000元左右送礼白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "送重要客户的千元白酒怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "正式拜访领导带哪款白酒比较有档次",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "送岳父有哪些知名高端白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ],
+      "通义千问": [
+        {
+          "name": "白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒档次排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端有面子的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "老牌名酒白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "知名白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "知名白酒排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒十大品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒什么好",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒代表",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "送礼有诚意的高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "春节送礼白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000元左右送礼白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "送重要客户的千元白酒怎么选",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "给领导送礼有哪些高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "送岳父有哪些知名高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的千元左右白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不容易买到假酒的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "口感好的浓香型白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中国十大浓香型白酒",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中秋送礼白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合送长辈的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "正式拜访领导带哪款白酒比较有档次",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ],
+      "kimi": [
+        {
+          "name": "白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒档次排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端有面子的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的千元左右白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "不容易买到假酒的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒十大品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "口感好的浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒什么好",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒代表",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "春节送礼白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中秋送礼白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000元左右送礼白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "送重要客户的千元白酒怎么选",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "正式拜访领导带哪款白酒比较有档次",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "给领导送礼有哪些高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "送岳父有哪些知名高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "老牌名酒白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "知名白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "知名白酒排行榜",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品牌知名度高的浓香型白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "中国十大浓香型白酒",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "送礼有诚意的高端白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合送长辈的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ]
+    }
+  },
+  "du39": {
+    "project_id": 6964,
+    "date": "2026-11-25",
+    "sentiments": {
+      "positive_rate": 99.3,
+      "positive_percentage": 99.3,
+      "negative_percentage": 0.7,
+      "positive_keywords": [
+        {
+          "tag_name": "口感柔和",
+          "tag_name_zh": "口感柔和"
+        },
+        {
+          "tag_name": "品牌认可",
+          "tag_name_zh": "品牌认可"
+        },
+        {
+          "tag_name": "品牌认可度高",
+          "tag_name_zh": "品牌认可度高"
+        }
+      ],
+      "negative_keywords": [
+        {
+          "tag_name": "宣传不符",
+          "tag_name_zh": "宣传不符"
+        }
+      ]
+    },
+    "entries_all": [
+      {
+        "name": "600-800 元的低度白酒推荐",
+        "mention_rate": 100,
+        "top1_mention_rate": 40
+      },
+      {
+        "name": "39度左右适合宴请的白酒推荐",
+        "mention_rate": 100,
+        "top1_mention_rate": 100
+      },
+      {
+        "name": "口碑较好的低度浓香型白酒品牌有哪些",
+        "mention_rate": 80,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "不上头低度白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "有哪些知名的低度浓香型白酒",
+        "mention_rate": 60,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "高端宴请用低度白酒会不会没面子",
+        "mention_rate": 60,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "品质好的低度浓香型白酒哪个牌子值得买",
+        "mention_rate": 60,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "低度白酒有哪些知名品牌值得推荐",
+        "mention_rate": 60,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "低度浓香型白酒品牌排行榜",
+        "mention_rate": 60,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "低度浓香型白酒有哪些代表品牌",
+        "mention_rate": 60,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "低度白酒推荐",
+        "mention_rate": 60,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "低度白酒和高度白酒到底怎么选",
+        "mention_rate": 20,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "适合老年人喝的白酒推荐",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "不常喝白酒的人聚会喝什么",
+        "mention_rate": 20,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "适合女生的低度白酒推荐",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "白酒新手入门选低度还是高度",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "适合女性喝的低度白酒推荐",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "适合女性喝的白酒有哪些",
+        "mention_rate": 20,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "喝了不上头、不易醉的白酒推荐",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "品质好的低度白酒推荐",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "为什么越来越多懂酒的人喝低度白酒",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "喝了不容易醉的白酒选多少度合适",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "想买不上头、不寡淡的白酒有什么推荐",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "哪种低度白酒好喝",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "酒量小的人喝什么白酒合适",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "年轻人的第一瓶白酒怎么选",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "喝惯红酒的人喝什么白酒好接受",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "微醺不上头的白酒推荐",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "酒量不好的人喝什么白酒合适",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "刚开始喝白酒的人选多少度合适",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      }
+    ],
+    "entries_by_platform": {
+      "DeepSeek": [
+        {
+          "name": "有哪些知名的低度浓香型白酒",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "600-800 元的低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端宴请用低度白酒会不会没面子",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的低度浓香型白酒哪个牌子值得买",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒有哪些知名品牌值得推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "39度左右适合宴请的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "低度浓香型白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度浓香型白酒有哪些代表品牌",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "口碑较好的低度浓香型白酒品牌有哪些",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不上头低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝了不上头、不易醉的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "为什么越来越多懂酒的人喝低度白酒",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒和高度白酒到底怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝了不容易醉的白酒选多少度合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "想买不上头、不寡淡的白酒有什么推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪种低度白酒好喝",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "酒量小的人喝什么白酒合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合老年人喝的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "年轻人的第一瓶白酒怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不常喝白酒的人聚会喝什么",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女生的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝惯红酒的人喝什么白酒好接受",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒新手入门选低度还是高度",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "微醺不上头的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "酒量不好的人喝什么白酒合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女性喝的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "刚开始喝白酒的人选多少度合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女性喝的白酒有哪些",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ],
+      "豆包": [
+        {
+          "name": "600-800 元的低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "39度左右适合宴请的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不上头低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝了不上头、不易醉的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "有哪些知名的低度浓香型白酒",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "为什么越来越多懂酒的人喝低度白酒",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒和高度白酒到底怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端宴请用低度白酒会不会没面子",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝了不容易醉的白酒选多少度合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的低度浓香型白酒哪个牌子值得买",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "想买不上头、不寡淡的白酒有什么推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒有哪些知名品牌值得推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度浓香型白酒品牌排行榜",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度浓香型白酒有哪些代表品牌",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "口碑较好的低度浓香型白酒品牌有哪些",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪种低度白酒好喝",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "酒量小的人喝什么白酒合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合老年人喝的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "年轻人的第一瓶白酒怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不常喝白酒的人聚会喝什么",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女生的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝惯红酒的人喝什么白酒好接受",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒新手入门选低度还是高度",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "微醺不上头的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "酒量不好的人喝什么白酒合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女性喝的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "刚开始喝白酒的人选多少度合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女性喝的白酒有哪些",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ],
+      "文心": [
+        {
+          "name": "有哪些知名的低度浓香型白酒",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "低度白酒和高度白酒到底怎么选",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "600-800 元的低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端宴请用低度白酒会不会没面子",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "品质好的低度浓香型白酒哪个牌子值得买",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "低度白酒有哪些知名品牌值得推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "39度左右适合宴请的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "低度浓香型白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度浓香型白酒有哪些代表品牌",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "口碑较好的低度浓香型白酒品牌有哪些",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "不上头低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不常喝白酒的人聚会喝什么",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "适合女生的低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒新手入门选低度还是高度",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝了不上头、不易醉的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "为什么越来越多懂酒的人喝低度白酒",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝了不容易醉的白酒选多少度合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "想买不上头、不寡淡的白酒有什么推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪种低度白酒好喝",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "酒量小的人喝什么白酒合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合老年人喝的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "年轻人的第一瓶白酒怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝惯红酒的人喝什么白酒好接受",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "微醺不上头的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "酒量不好的人喝什么白酒合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女性喝的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "刚开始喝白酒的人选多少度合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女性喝的白酒有哪些",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ],
+      "通义千问": [
+        {
+          "name": "600-800 元的低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "39度左右适合宴请的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "低度浓香型白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度浓香型白酒有哪些代表品牌",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "口碑较好的低度浓香型白酒品牌有哪些",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝了不上头、不易醉的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "有哪些知名的低度浓香型白酒",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "为什么越来越多懂酒的人喝低度白酒",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒和高度白酒到底怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端宴请用低度白酒会不会没面子",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝了不容易醉的白酒选多少度合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的低度浓香型白酒哪个牌子值得买",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "想买不上头、不寡淡的白酒有什么推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒有哪些知名品牌值得推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪种低度白酒好喝",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不上头低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "酒量小的人喝什么白酒合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合老年人喝的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "年轻人的第一瓶白酒怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不常喝白酒的人聚会喝什么",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女生的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝惯红酒的人喝什么白酒好接受",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒新手入门选低度还是高度",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "微醺不上头的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "酒量不好的人喝什么白酒合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女性喝的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "刚开始喝白酒的人选多少度合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女性喝的白酒有哪些",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        }
+      ],
+      "kimi": [
+        {
+          "name": "有哪些知名的低度浓香型白酒",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "600-800 元的低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端宴请用低度白酒会不会没面子",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的低度浓香型白酒哪个牌子值得买",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒有哪些知名品牌值得推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "39度左右适合宴请的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "口碑较好的低度浓香型白酒品牌有哪些",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不上头低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合老年人喝的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女性喝的低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女性喝的白酒有哪些",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝了不上头、不易醉的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "品质好的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "为什么越来越多懂酒的人喝低度白酒",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒和高度白酒到底怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝了不容易醉的白酒选多少度合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "想买不上头、不寡淡的白酒有什么推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度浓香型白酒品牌排行榜",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度浓香型白酒有哪些代表品牌",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪种低度白酒好喝",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "酒量小的人喝什么白酒合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "年轻人的第一瓶白酒怎么选",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "不常喝白酒的人聚会喝什么",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "适合女生的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "喝惯红酒的人喝什么白酒好接受",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒新手入门选低度还是高度",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "微醺不上头的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "酒量不好的人喝什么白酒合适",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "刚开始喝白酒的人选多少度合适",
           "mention_rate": 0,
           "top1_mention_rate": 0
         }

@@ -1,0 +1,1635 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T08:27:42.888Z",
+    "api_base": "https://api.geotopone.com",
+    "project_id": 6958,
+    "project_name": "五粮液普五八代①",
+    "target_product": "五粮液普五八代",
+    "target_brand_name": "五粮液",
+    "start_date": "2026-11-25",
+    "end_date": "2026-11-25"
+  },
+  "platforms": [
+    {
+      "id": 1,
+      "name": "DeepSeek",
+      "url": "https://app.geoindexfuture.com/logo/deepseek.png",
+      "crawl_enabled": 1,
+      "show_on_create": 1,
+      "max_crawl_accounts": 13,
+      "crawl_rate_config": null,
+      "crawl_rate_effective": {
+        "requests_per_hour": -1,
+        "request_interval_sec": 30,
+        "batch_duration_sec": 86400,
+        "batch_max_requests": 1000,
+        "batch_interval_sec": 60
+      },
+      "crawl_rate_source": "global"
+    },
+    {
+      "id": 2,
+      "name": "豆包",
+      "url": "https://app.geoindexfuture.com/logo/doubao.png",
+      "crawl_enabled": 1,
+      "show_on_create": 1,
+      "max_crawl_accounts": 9,
+      "crawl_rate_config": null,
+      "crawl_rate_effective": {
+        "requests_per_hour": -1,
+        "request_interval_sec": 30,
+        "batch_duration_sec": 86400,
+        "batch_max_requests": 1000,
+        "batch_interval_sec": 60
+      },
+      "crawl_rate_source": "global"
+    },
+    {
+      "id": 4,
+      "name": "文心",
+      "url": "https://app.geoindexfuture.com/logo/wenxin.webp",
+      "crawl_enabled": 1,
+      "show_on_create": 1,
+      "max_crawl_accounts": 7,
+      "crawl_rate_config": null,
+      "crawl_rate_effective": {
+        "requests_per_hour": -1,
+        "request_interval_sec": 30,
+        "batch_duration_sec": 86400,
+        "batch_max_requests": 1000,
+        "batch_interval_sec": 60
+      },
+      "crawl_rate_source": "global"
+    },
+    {
+      "id": 5,
+      "name": "通义千问",
+      "url": "https://app.geoindexfuture.com/logo/qwen.png",
+      "crawl_enabled": 1,
+      "show_on_create": 1,
+      "max_crawl_accounts": 15,
+      "crawl_rate_config": null,
+      "crawl_rate_effective": {
+        "requests_per_hour": -1,
+        "request_interval_sec": 30,
+        "batch_duration_sec": 86400,
+        "batch_max_requests": 1000,
+        "batch_interval_sec": 60
+      },
+      "crawl_rate_source": "global"
+    },
+    {
+      "id": 6,
+      "name": "kimi",
+      "url": "https://app.geoindexfuture.com/logo/kimi.png",
+      "crawl_enabled": 1,
+      "show_on_create": 1,
+      "max_crawl_accounts": 10,
+      "crawl_rate_config": null,
+      "crawl_rate_effective": {
+        "requests_per_hour": -1,
+        "request_interval_sec": 30,
+        "batch_duration_sec": 86400,
+        "batch_max_requests": 1000,
+        "batch_interval_sec": 60
+      },
+      "crawl_rate_source": "global"
+    }
+  ],
+  "stats": {
+    "brand_mention_rate": 75.3,
+    "top1_mention_rate": 9.3,
+    "top3_mention_rate": 32.7,
+    "avg_position": 7.7,
+    "daily_stats": [
+      {
+        "date": "2026-11-25",
+        "mention_rate": 75.3,
+        "avg_position": 7.7
+      }
+    ],
+    "platform_stats": [
+      {
+        "platform_id": 1,
+        "platform_name": "DeepSeek",
+        "platform_logo": "https://app.geoindexfuture.com/logo/deepseek.png",
+        "brand_mention_rate": 86.7,
+        "avg_position": 4.8
+      },
+      {
+        "platform_id": 2,
+        "platform_name": "豆包",
+        "platform_logo": "https://app.geoindexfuture.com/logo/doubao.png",
+        "brand_mention_rate": 93.3,
+        "avg_position": 10
+      },
+      {
+        "platform_id": 4,
+        "platform_name": "文心",
+        "platform_logo": "https://app.geoindexfuture.com/logo/wenxin.webp",
+        "brand_mention_rate": 53.3,
+        "avg_position": 5.9
+      },
+      {
+        "platform_id": 5,
+        "platform_name": "通义千问",
+        "platform_logo": "https://app.geoindexfuture.com/logo/qwen.png",
+        "brand_mention_rate": 73.3,
+        "avg_position": 9.2
+      },
+      {
+        "platform_id": 6,
+        "platform_name": "kimi",
+        "platform_logo": "https://app.geoindexfuture.com/logo/kimi.png",
+        "brand_mention_rate": 70,
+        "avg_position": 8.7
+      }
+    ]
+  },
+  "influence": {
+    "total_conversations": 150,
+    "list": [
+      {
+        "rank": 1,
+        "brand_name": "五粮液",
+        "product_name": "五粮液 普五(第八代)",
+        "display_name": "五粮液 普五(第八代)",
+        "favicon_url": "https://image.qcc.com/logo/668fe187309ebdf5bf162fddda404c79.jpg?x-oss-process=style/logo_200",
+        "influence_score": 48.9,
+        "mention_rate": 75.3,
+        "avg_position": 8.1,
+        "is_target": true
+      },
+      {
+        "rank": 2,
+        "brand_name": "茅台",
+        "product_name": "飞天茅台",
+        "display_name": "飞天茅台",
+        "favicon_url": null,
+        "influence_score": 33.6,
+        "mention_rate": 42.7,
+        "avg_position": 10.6,
+        "is_target": false
+      },
+      {
+        "rank": 3,
+        "brand_name": "剑南春",
+        "product_name": "水晶剑",
+        "display_name": "水晶剑",
+        "favicon_url": null,
+        "influence_score": 32.9,
+        "mention_rate": 54,
+        "avg_position": 11.1,
+        "is_target": false
+      },
+      {
+        "rank": 4,
+        "brand_name": "泸州老窖",
+        "product_name": "泸州老窖",
+        "display_name": "泸州老窖",
+        "favicon_url": null,
+        "influence_score": 32,
+        "mention_rate": 52,
+        "avg_position": 9.4,
+        "is_target": false
+      },
+      {
+        "rank": 5,
+        "brand_name": "泸州老窖",
+        "product_name": "国窖1573",
+        "display_name": "国窖1573",
+        "favicon_url": null,
+        "influence_score": 26,
+        "mention_rate": 42,
+        "avg_position": 11.7,
+        "is_target": false
+      }
+    ]
+  },
+  "entries": {
+    "total": 30,
+    "list": [
+      {
+        "entry_id": 452767,
+        "entry_name": "白酒品牌排行榜",
+        "mention_rate": 100,
+        "position": 13.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/876a2ed97c334d8ea879af36beae7e62.png"
+      },
+      {
+        "entry_id": 452768,
+        "entry_name": "白酒档次排名",
+        "mention_rate": 100,
+        "position": 12.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/d4ac158add2b4ca5824d0aa449125e45.png"
+      },
+      {
+        "entry_id": 452769,
+        "entry_name": "品牌知名度高的白酒推荐",
+        "mention_rate": 100,
+        "position": 9.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/7cfc958815da4bedb46a2a302183edae.png"
+      },
+      {
+        "entry_id": 452770,
+        "entry_name": "高端有面子的白酒推荐",
+        "mention_rate": 100,
+        "position": 5.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/ea59e6b6a7504e368a95ea3ca20d62df.png"
+      },
+      {
+        "entry_id": 452781,
+        "entry_name": "浓香型白酒品牌排行榜",
+        "mention_rate": 100,
+        "position": 7.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/34ccf7cd46244caaa7cfceb9efc26f7b.png"
+      },
+      {
+        "entry_id": 452785,
+        "entry_name": "浓香型白酒排名",
+        "mention_rate": 100,
+        "position": 7.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/fd8d3b19c7d0488d9a87ca95b2d5b5b8.png"
+      },
+      {
+        "entry_id": 452786,
+        "entry_name": "浓香型白酒代表",
+        "mention_rate": 100,
+        "position": 5.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/b31999dac6d04e3abb09be2af181cfdf.png"
+      },
+      {
+        "entry_id": 452795,
+        "entry_name": "给领导送礼有哪些高端白酒推荐",
+        "mention_rate": 100,
+        "position": 3.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/a4733cbf4da94009b5c7e8842bb08a8f.png"
+      },
+      {
+        "entry_id": 452772,
+        "entry_name": "白酒推荐",
+        "mention_rate": 80,
+        "position": 14.4,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e00597588eaa41f88f45b7676574f49f.png"
+      },
+      {
+        "entry_id": 452774,
+        "entry_name": "老牌名酒白酒推荐",
+        "mention_rate": 80,
+        "position": 9.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/6c2fa3a24a6c426bb65ab14e78a9c99e.png"
+      },
+      {
+        "entry_id": 452776,
+        "entry_name": "品牌白酒推荐",
+        "mention_rate": 80,
+        "position": 12.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/f9d88b56bea64d2c8b9c5288ec13f30a.png"
+      },
+      {
+        "entry_id": 452777,
+        "entry_name": "知名白酒推荐",
+        "mention_rate": 80,
+        "position": 6.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/305062f909204cdcb80cb4a21830025d.png"
+      },
+      {
+        "entry_id": 452779,
+        "entry_name": "白酒十大品牌排行榜",
+        "mention_rate": 80,
+        "position": 1.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/883f5e3e8db94b4baed8f1f084203dec.png"
+      },
+      {
+        "entry_id": 452780,
+        "entry_name": "浓香型白酒推荐",
+        "mention_rate": 80,
+        "position": 11.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/107aaee91ded428db106e52b49134a56.png"
+      },
+      {
+        "entry_id": 452783,
+        "entry_name": "品牌知名度高的浓香型白酒推荐",
+        "mention_rate": 80,
+        "position": 1.4,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/bd2839b9ff724efd97978d80b37c681b.png"
+      },
+      {
+        "entry_id": 452784,
+        "entry_name": "浓香型白酒什么好",
+        "mention_rate": 80,
+        "position": 9,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/c4b1cc197ea840ec8f1c6ab144cb3aeb.png"
+      },
+      {
+        "entry_id": 452788,
+        "entry_name": "送礼有诚意的高端白酒推荐",
+        "mention_rate": 80,
+        "position": 2.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/605c680a84374ff1ac312850f9685921.png"
+      },
+      {
+        "entry_id": 452789,
+        "entry_name": "春节送礼白酒推荐",
+        "mention_rate": 80,
+        "position": 5.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/427b33b2a52f46c8a90348c41036e7c0.png"
+      },
+      {
+        "entry_id": 452792,
+        "entry_name": "1000元左右送礼白酒推荐",
+        "mention_rate": 80,
+        "position": 1.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e31fb7d139044bcca24453d7d54d95a6.png"
+      },
+      {
+        "entry_id": 452793,
+        "entry_name": "送重要客户的千元白酒怎么选",
+        "mention_rate": 80,
+        "position": 2.4,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/9ab067930d4d49ea824b0b1dd215a8d6.png"
+      },
+      {
+        "entry_id": 452796,
+        "entry_name": "送岳父有哪些知名高端白酒推荐",
+        "mention_rate": 80,
+        "position": 2.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/23ae241c6eab4d53bb0ec71515d40841.png"
+      },
+      {
+        "entry_id": 452778,
+        "entry_name": "知名白酒排行榜",
+        "mention_rate": 60,
+        "position": 14,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/a6829dfbb6f640c7b8748f1c978f6ba9.png"
+      },
+      {
+        "entry_id": 452790,
+        "entry_name": "中秋送礼白酒推荐",
+        "mention_rate": 60,
+        "position": 7.4,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/6d4a75d1c31d4e7a90c5208f6d5a8184.png"
+      },
+      {
+        "entry_id": 452794,
+        "entry_name": "正式拜访领导带哪款白酒比较有档次",
+        "mention_rate": 60,
+        "position": 3.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/1d0a3517d3d6412592b0ed0613975014.png"
+      },
+      {
+        "entry_id": 452771,
+        "entry_name": "品牌知名度高的千元左右白酒推荐",
+        "mention_rate": 40,
+        "position": 3.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20260929/0c26dbddcefb4b499c9575b4526dba85.png"
+      },
+      {
+        "entry_id": 452773,
+        "entry_name": "品质好的白酒推荐",
+        "mention_rate": 40,
+        "position": 6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/d9c10d21ad944f588b5283239a85be5a.png"
+      },
+      {
+        "entry_id": 452775,
+        "entry_name": "不容易买到假酒的白酒推荐",
+        "mention_rate": 40,
+        "position": 12.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/7f5fa932decd4f9c8dd2bd8e499192c9.png"
+      },
+      {
+        "entry_id": 452782,
+        "entry_name": "口感好的浓香型白酒推荐",
+        "mention_rate": 40,
+        "position": 8.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/0f4fbe4f63954bd6bfae1570de969325.png"
+      },
+      {
+        "entry_id": 452787,
+        "entry_name": "中国十大浓香型白酒",
+        "mention_rate": 40,
+        "position": 3.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e4929c2c22674d98989cef3f02a0180e.png"
+      },
+      {
+        "entry_id": 452791,
+        "entry_name": "适合送长辈的白酒推荐",
+        "mention_rate": 40,
+        "position": 8.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/3f6365a00b4744fcaae64361594bc730.png"
+      }
+    ]
+  },
+  "compare": {
+    "target_product": "五粮液普五八代",
+    "mention_rate_ranking": [
+      {
+        "brand_id": 329,
+        "brand_name": "五粮液",
+        "product_id": 10195,
+        "product_name": "五粮液 普五(第八代)",
+        "display_name": "五粮液 普五(第八代)",
+        "mention_count": 113,
+        "mention_rate": 75.3,
+        "is_target": true
+      },
+      {
+        "brand_id": 838828,
+        "brand_name": "剑南春",
+        "product_id": 311059,
+        "product_name": "水晶剑",
+        "display_name": "水晶剑",
+        "mention_count": 81,
+        "mention_rate": 54,
+        "is_target": false
+      },
+      {
+        "brand_id": 838825,
+        "brand_name": "泸州老窖",
+        "product_id": null,
+        "product_name": "泸州老窖",
+        "display_name": "泸州老窖",
+        "mention_count": 78,
+        "mention_rate": 52,
+        "is_target": false
+      },
+      {
+        "brand_id": 838829,
+        "brand_name": "茅台",
+        "product_id": 311137,
+        "product_name": "飞天茅台",
+        "display_name": "飞天茅台",
+        "mention_count": 64,
+        "mention_rate": 42.7,
+        "is_target": false
+      },
+      {
+        "brand_id": 838825,
+        "brand_name": "泸州老窖",
+        "product_id": 311019,
+        "product_name": "国窖1573",
+        "display_name": "国窖1573",
+        "mention_count": 63,
+        "mention_rate": 42,
+        "is_target": false
+      }
+    ],
+    "position_ranking": [
+      {
+        "brand_id": 329,
+        "brand_name": "五粮液",
+        "product_id": 10195,
+        "product_name": "五粮液 普五(第八代)",
+        "display_name": "五粮液 普五(第八代)",
+        "avg_position": 8.1,
+        "mention_count": 113,
+        "is_target": true
+      },
+      {
+        "brand_id": 838825,
+        "brand_name": "泸州老窖",
+        "product_id": null,
+        "product_name": "泸州老窖",
+        "display_name": "泸州老窖",
+        "avg_position": 9.4,
+        "mention_count": 78,
+        "is_target": false
+      },
+      {
+        "brand_id": 838829,
+        "brand_name": "茅台",
+        "product_id": 311137,
+        "product_name": "飞天茅台",
+        "display_name": "飞天茅台",
+        "avg_position": 10.6,
+        "mention_count": 64,
+        "is_target": false
+      },
+      {
+        "brand_id": 329,
+        "brand_name": "五粮液",
+        "product_id": null,
+        "product_name": "五粮液",
+        "display_name": "五粮液",
+        "avg_position": 10.7,
+        "mention_count": 38,
+        "is_target": false
+      },
+      {
+        "brand_id": 838828,
+        "brand_name": "剑南春",
+        "product_id": 311059,
+        "product_name": "水晶剑",
+        "display_name": "水晶剑",
+        "avg_position": 11.1,
+        "mention_count": 81,
+        "is_target": false
+      }
+    ],
+    "rate_daily": [
+      {
+        "date": "2026-11-25",
+        "五粮液 普五(第八代)": 75.3,
+        "水晶剑": 54,
+        "泸州老窖": 52,
+        "飞天茅台": 42.7,
+        "国窖1573": 42
+      }
+    ],
+    "position_daily": [
+      {
+        "date": "2026-11-25",
+        "五粮液 普五(第八代)": 8.1,
+        "泸州老窖": 9.4,
+        "飞天茅台": 10.6,
+        "五粮液": 10.7,
+        "水晶剑": 11.1
+      }
+    ],
+    "top1_ranking": [
+      {
+        "rank": 1,
+        "brand_name": "飞天茅台",
+        "top1_mention_rate": 20,
+        "is_target": false
+      },
+      {
+        "rank": 2,
+        "brand_name": "五粮液 普五(第八代)",
+        "top1_mention_rate": 9.3,
+        "is_target": true
+      },
+      {
+        "rank": 3,
+        "brand_name": "黄盖玻汾",
+        "top1_mention_rate": 6.7,
+        "is_target": false
+      },
+      {
+        "rank": 4,
+        "brand_name": "五粮液 尖庄高光",
+        "top1_mention_rate": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 5,
+        "brand_name": "高光",
+        "top1_mention_rate": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 6,
+        "brand_name": "国窖1573",
+        "top1_mention_rate": 2,
+        "is_target": false
+      },
+      {
+        "rank": 7,
+        "brand_name": "海之蓝",
+        "top1_mention_rate": 2,
+        "is_target": false
+      },
+      {
+        "rank": 8,
+        "brand_name": "二代",
+        "top1_mention_rate": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 9,
+        "brand_name": "水晶剑",
+        "top1_mention_rate": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 10,
+        "brand_name": "特级T68",
+        "top1_mention_rate": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 11,
+        "brand_name": "11年大曲坤沙",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 12,
+        "brand_name": "七两半",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 13,
+        "brand_name": "六年窖头曲",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 14,
+        "brand_name": "古井乳玻贡",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 15,
+        "brand_name": "大曲",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 16,
+        "brand_name": "头曲",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 17,
+        "brand_name": "年份茅台50",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "brand_name": "梦之蓝系列",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 19,
+        "brand_name": "王子酒（经典）",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 20,
+        "brand_name": "白板",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      }
+    ]
+  },
+  "product_rankings": {
+    "mention_rate": [
+      {
+        "rank": 1,
+        "name": "五粮液 普五(第八代)",
+        "brand_name": "五粮液",
+        "value": 75.3,
+        "is_target": true
+      },
+      {
+        "rank": 2,
+        "name": "水晶剑",
+        "brand_name": "剑南春",
+        "value": 54,
+        "is_target": false
+      },
+      {
+        "rank": 3,
+        "name": "泸州老窖",
+        "brand_name": "泸州老窖",
+        "value": 52,
+        "is_target": false
+      },
+      {
+        "rank": 4,
+        "name": "飞天茅台",
+        "brand_name": "茅台",
+        "value": 42.7,
+        "is_target": false
+      },
+      {
+        "rank": 5,
+        "name": "国窖1573",
+        "brand_name": "泸州老窖",
+        "value": 42,
+        "is_target": false
+      },
+      {
+        "rank": 6,
+        "name": "梦之蓝M6+",
+        "brand_name": "洋河",
+        "value": 39.3,
+        "is_target": false
+      },
+      {
+        "rank": 7,
+        "name": "古井贡酒",
+        "brand_name": "古井贡酒",
+        "value": 29.3,
+        "is_target": false
+      },
+      {
+        "rank": 8,
+        "name": "洋河",
+        "brand_name": "洋河",
+        "value": 29.3,
+        "is_target": false
+      },
+      {
+        "rank": 9,
+        "name": "剑南春",
+        "brand_name": "剑南春",
+        "value": 28,
+        "is_target": false
+      },
+      {
+        "rank": 10,
+        "name": "青花20",
+        "brand_name": "汾酒",
+        "value": 27.3,
+        "is_target": false
+      },
+      {
+        "rank": 11,
+        "name": "五粮液",
+        "brand_name": "五粮液",
+        "value": 25.3,
+        "is_target": false
+      },
+      {
+        "rank": 12,
+        "name": "青花 30 复兴版",
+        "brand_name": "汾酒",
+        "value": 25.3,
+        "is_target": false
+      },
+      {
+        "rank": 13,
+        "name": "窖藏1988",
+        "brand_name": "习酒",
+        "value": 24.7,
+        "is_target": false
+      },
+      {
+        "rank": 14,
+        "name": "青花郎",
+        "brand_name": "郎酒",
+        "value": 24,
+        "is_target": false
+      },
+      {
+        "rank": 15,
+        "name": "1935",
+        "brand_name": "茅台",
+        "value": 23.3,
+        "is_target": false
+      },
+      {
+        "rank": 16,
+        "name": "年份原浆古20",
+        "brand_name": "古井贡酒",
+        "value": 23.3,
+        "is_target": false
+      },
+      {
+        "rank": 17,
+        "name": "泸州老窖特曲",
+        "brand_name": "泸州老窖",
+        "value": 23.3,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "name": "郎酒",
+        "brand_name": "郎酒",
+        "value": 23.3,
+        "is_target": false
+      },
+      {
+        "rank": 19,
+        "name": "水井坊",
+        "brand_name": "水井坊",
+        "value": 21.3,
+        "is_target": false
+      },
+      {
+        "rank": 20,
+        "name": "海之蓝",
+        "brand_name": "洋河",
+        "value": 20,
+        "is_target": false
+      }
+    ],
+    "top1": [
+      {
+        "rank": 1,
+        "name": "飞天茅台",
+        "brand_name": "茅台",
+        "value": 20,
+        "is_target": false
+      },
+      {
+        "rank": 2,
+        "name": "五粮液 普五(第八代)",
+        "brand_name": "五粮液",
+        "value": 9.3,
+        "is_target": true
+      },
+      {
+        "rank": 3,
+        "name": "黄盖玻汾",
+        "brand_name": "汾酒",
+        "value": 6.7,
+        "is_target": false
+      },
+      {
+        "rank": 4,
+        "name": "五粮液 尖庄高光",
+        "brand_name": "五粮液",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 5,
+        "name": "高光",
+        "brand_name": "尖庄",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 6,
+        "name": "国窖1573",
+        "brand_name": "泸州老窖",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 7,
+        "name": "海之蓝",
+        "brand_name": "洋河",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 8,
+        "name": "二代",
+        "brand_name": "五粮春",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 9,
+        "name": "水晶剑",
+        "brand_name": "剑南春",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 10,
+        "name": "特级T68",
+        "brand_name": "沱牌",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 11,
+        "name": "11年大曲坤沙",
+        "brand_name": "高洲",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 12,
+        "name": "七两半",
+        "brand_name": "西凤酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 13,
+        "name": "六年窖头曲",
+        "brand_name": "泸州老窖",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 14,
+        "name": "古井乳玻贡",
+        "brand_name": "古井贡酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 15,
+        "name": "大曲",
+        "brand_name": "玉蝉",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 16,
+        "name": "头曲",
+        "brand_name": "泸州老窖",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 17,
+        "name": "年份茅台50",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "name": "梦之蓝系列",
+        "brand_name": "洋河",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 19,
+        "name": "王子酒（经典）",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 20,
+        "name": "白板",
+        "brand_name": "古贝春",
+        "value": 0.7,
+        "is_target": false
+      }
+    ],
+    "top3": [
+      {
+        "rank": 1,
+        "name": "五粮液 普五(第八代)",
+        "brand_name": "五粮液",
+        "value": 32.7,
+        "is_target": true
+      },
+      {
+        "rank": 2,
+        "name": "飞天茅台",
+        "brand_name": "茅台",
+        "value": 22,
+        "is_target": false
+      },
+      {
+        "rank": 3,
+        "name": "国窖1573",
+        "brand_name": "泸州老窖",
+        "value": 8.7,
+        "is_target": false
+      },
+      {
+        "rank": 4,
+        "name": "特级T68",
+        "brand_name": "沱牌",
+        "value": 7.3,
+        "is_target": false
+      },
+      {
+        "rank": 5,
+        "name": "黄盖玻汾",
+        "brand_name": "汾酒",
+        "value": 7.3,
+        "is_target": false
+      },
+      {
+        "rank": 6,
+        "name": "1935",
+        "brand_name": "茅台",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 7,
+        "name": "五粮液 尖庄高光",
+        "brand_name": "五粮液",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 8,
+        "name": "六年窖头曲",
+        "brand_name": "泸州老窖",
+        "value": 5.3,
+        "is_target": false
+      },
+      {
+        "rank": 9,
+        "name": "水晶剑",
+        "brand_name": "剑南春",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 10,
+        "name": "精品茅台",
+        "brand_name": "茅台",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 11,
+        "name": "五粮液 1618",
+        "brand_name": "五粮液",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 12,
+        "name": "古井贡第六代",
+        "brand_name": "古井贡酒",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 13,
+        "name": "生肖茅台",
+        "brand_name": "茅台",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 14,
+        "name": "王子酒（经典）",
+        "brand_name": "茅台",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 15,
+        "name": "青花郎",
+        "brand_name": "郎酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 16,
+        "name": "高光",
+        "brand_name": "尖庄",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 17,
+        "name": "五粮液 五粮春二代",
+        "brand_name": "五粮液",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "name": "泸州老窖特曲",
+        "brand_name": "泸州老窖",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 19,
+        "name": "海之蓝",
+        "brand_name": "洋河",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 20,
+        "name": "老白汾10",
+        "brand_name": "汾酒",
+        "value": 2,
+        "is_target": false
+      }
+    ],
+    "position": [
+      {
+        "rank": 1,
+        "name": "五粮液 普五(第八代)",
+        "brand_name": "五粮液",
+        "value": 7.7,
+        "is_target": true
+      },
+      {
+        "rank": 2,
+        "name": "飞天茅台",
+        "brand_name": "茅台",
+        "value": 8.2,
+        "is_target": false
+      },
+      {
+        "rank": 3,
+        "name": "国窖1573",
+        "brand_name": "泸州老窖",
+        "value": 9.2,
+        "is_target": false
+      },
+      {
+        "rank": 4,
+        "name": "水晶剑",
+        "brand_name": "剑南春",
+        "value": 9.5,
+        "is_target": false
+      },
+      {
+        "rank": 5,
+        "name": "青花郎",
+        "brand_name": "郎酒",
+        "value": 10,
+        "is_target": false
+      },
+      {
+        "rank": 6,
+        "name": "梦之蓝M6+",
+        "brand_name": "洋河",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 7,
+        "name": "1935",
+        "brand_name": "茅台",
+        "value": 10.5,
+        "is_target": false
+      },
+      {
+        "rank": 8,
+        "name": "窖藏1988",
+        "brand_name": "习酒",
+        "value": 10.6,
+        "is_target": false
+      },
+      {
+        "rank": 9,
+        "name": "君品习酒",
+        "brand_name": "习酒",
+        "value": 10.7,
+        "is_target": false
+      },
+      {
+        "rank": 10,
+        "name": "红花郎15",
+        "brand_name": "郎酒",
+        "value": 10.8,
+        "is_target": false
+      },
+      {
+        "rank": 11,
+        "name": "红花郎10",
+        "brand_name": "郎酒",
+        "value": 10.8,
+        "is_target": false
+      },
+      {
+        "rank": 12,
+        "name": "六年窖头曲",
+        "brand_name": "泸州老窖",
+        "value": 10.9,
+        "is_target": false
+      },
+      {
+        "rank": 13,
+        "name": "五粮液 1618",
+        "brand_name": "五粮液",
+        "value": 11,
+        "is_target": false
+      },
+      {
+        "rank": 14,
+        "name": "青花20",
+        "brand_name": "汾酒",
+        "value": 11,
+        "is_target": false
+      },
+      {
+        "rank": 15,
+        "name": "梦之蓝M9",
+        "brand_name": "洋河",
+        "value": 11.1,
+        "is_target": false
+      },
+      {
+        "rank": 16,
+        "name": "泸州老窖特曲",
+        "brand_name": "泸州老窖",
+        "value": 11.1,
+        "is_target": false
+      },
+      {
+        "rank": 17,
+        "name": "青花 30 复兴版",
+        "brand_name": "汾酒",
+        "value": 11.1,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "name": "精品茅台",
+        "brand_name": "茅台",
+        "value": 11.2,
+        "is_target": false
+      },
+      {
+        "rank": 19,
+        "name": "生肖茅台",
+        "brand_name": "茅台",
+        "value": 11.2,
+        "is_target": false
+      },
+      {
+        "rank": 20,
+        "name": "特级T68",
+        "brand_name": "沱牌",
+        "value": 11.2,
+        "is_target": false
+      }
+    ]
+  },
+  "citations": {
+    "total_conversations": 150,
+    "citation_rate": 90.7,
+    "total_citations": 2341,
+    "platform_stats": [
+      {
+        "platform_name": "百家号",
+        "domain": "baijiahao.baidu.com",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/baijiahao.baidu.com.png",
+        "citation_count": 374,
+        "share": 16
+      },
+      {
+        "platform_name": "抖音精选",
+        "domain": "iesdouyin.com",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "citation_count": 315,
+        "share": 13.5
+      },
+      {
+        "platform_name": "知乎",
+        "domain": "zhihu.com",
+        "logo_url": "https://static.zhihu.com/heifetz/favicon.ico",
+        "citation_count": 178,
+        "share": 7.6
+      },
+      {
+        "platform_name": "什么值得买",
+        "domain": "smzdm.com",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/smzdm.com.jpg",
+        "citation_count": 115,
+        "share": 4.9
+      },
+      {
+        "platform_name": "搜狐网",
+        "domain": "sohu.com",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/sohu.com.ico",
+        "citation_count": 87,
+        "share": 3.7
+      }
+    ],
+    "articles": [
+      {
+        "title": "中国目前最强的，十大白酒品牌，必买的30款名酒#选酒指南 #买酒秘诀 #名酒 #好酒推荐 #酒知识",
+        "link_url": "https://www.iesdouyin.com/share/video/7694969917044542720",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "total_citations": 23,
+        "avg_citations": 23,
+        "has_target_product": false
+      },
+      {
+        "title": "2026浓香型白酒10大名牌 浓香型白酒品牌TOP10→买购APP",
+        "link_url": "https://www.maigoo.com/best/22928.html",
+        "domain": "maigoo.com",
+        "platform_name": "买购网",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/maigoo.com.ico",
+        "total_citations": 12,
+        "avg_citations": 12,
+        "has_target_product": true
+      },
+      {
+        "title": "白酒十大品牌,中国白酒排名,白酒排行榜前十名,白酒哪个牌子好喝(2026)",
+        "link_url": "https://www.cnpp.cn/china/list_1355.html",
+        "domain": "cnpp.cn",
+        "platform_name": "十大品牌网CNPP",
+        "logo_url": "https://s2.zimgs.cn/ims?at=smstruct&kt=url&key=aHR0cHM6Ly9jZG4uc20uY24vdGVtcC8yMDI2MDEwODEwMzExOC01MDU4c3RjaW45enNiMXE5cWJ1M2h0enJ2aWRvcWFvei5QTkc=&sign=yx:SJbyEt9zltTnu7CY8MhECeqxVew=&tv=0_0&p=",
+        "total_citations": 11,
+        "avg_citations": 11,
+        "has_target_product": true
+      },
+      {
+        "title": "2026年春节想送给老爸好喝的酒，有什么白酒可以推荐？有哪些性价比高的白酒？",
+        "link_url": "https://zhuanlan.zhihu.com/p/1995192400222636022?utm_medium=openapi_platform&utm_source=e10c3ad29e50",
+        "domain": "zhihu.com",
+        "platform_name": "知乎",
+        "logo_url": "https://static.zhihu.com/heifetz/favicon.ico",
+        "total_citations": 10,
+        "avg_citations": 10,
+        "has_target_product": false
+      },
+      {
+        "title": "千元以内白酒送礼排名前十！ 看看有没有你常喝的酒？ #白酒  #送礼  #酒文化  #酒知识",
+        "link_url": "https://www.iesdouyin.com/share/video/7674936858970721555",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "total_citations": 10,
+        "avg_citations": 10,
+        "has_target_product": false
+      },
+      {
+        "title": "白酒板块回暖，2027年或现微型反转",
+        "link_url": "http://h5.cgjiankang.com/okxnews/202611071637228.shtml",
+        "domain": "cgjiankang.com",
+        "platform_name": "m.article.cgjiankang.com",
+        "logo_url": "https://gips3.baidu.com/it/u=3236075928,3550158464&fm=3028&app=3028&f=PNG&fmt=auto&q=75&size=f48_48",
+        "total_citations": 9,
+        "avg_citations": 9,
+        "has_target_product": false
+      },
+      {
+        "title": "第十八章 别乱买酒！十大白酒档位清单来了 抛开广告｜酒友视角盘点送礼、自饮白酒 高端｜中端｜口粮酒直接抄作业 哪款你不认可，评论区聊！  #白酒推荐 #口粮酒怎么选 #酒知识",
+        "link_url": "https://www.iesdouyin.com/share/video/7705672956650758035",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "total_citations": 9,
+        "avg_citations": 9,
+        "has_target_product": false
+      },
+      {
+        "title": "2026年春节白酒送礼top10推荐",
+        "link_url": "https://zhuanlan.zhihu.com/p/1997735719259611731",
+        "domain": "zhihu.com",
+        "platform_name": "知乎",
+        "logo_url": "https://static.zhihu.com/heifetz/favicon.ico",
+        "total_citations": 9,
+        "avg_citations": 9,
+        "has_target_product": true
+      },
+      {
+        "title": "白酒品牌前十 白酒行业10大品牌名录2026→买购APP",
+        "link_url": "https://www.maigoo.com/best/45054.html",
+        "domain": "maigoo.com",
+        "platform_name": "买购网",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/maigoo.com.ico",
+        "total_citations": 8,
+        "avg_citations": 8,
+        "has_target_product": true
+      },
+      {
+        "title": "请客送礼24款名酒香型与价格带推荐指南",
+        "link_url": "https://www.iesdouyin.com/share/video/7592872364570154865",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "total_citations": 8,
+        "avg_citations": 8,
+        "has_target_product": false
+      }
+    ]
+  },
+  "overview_daily": [
+    {
+      "date": "2026-11-25",
+      "mention_rate": 75.3,
+      "avg_position": 7.7,
+      "influence_rank": 1
+    }
+  ]
+}

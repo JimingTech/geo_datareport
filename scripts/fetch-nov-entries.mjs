@@ -1,5 +1,5 @@
 /**
- * 11 月词条 / 情感：劲酒、毛铺、养生一号都取 11/25。
+ * 11 月词条 / 情感：经典五粮液、普五八代、39度五粮液都取 11/25。
  * 写入 src/data/nov_entries_sentiments.json 与 src/data/platform_entries.json
  * 词条只保留提及率、top1提及率，不写位次。
  */
@@ -27,9 +27,9 @@ const PASSWORD = process.env.GEO_PASS;
 let cookie = '';
 
 const PRODUCTS = [
-  { id: 125, key: 'jinjiu', name: '劲酒', date: '2026-11-25' },
-  { id: 126, key: 'maopu', name: '毛铺', date: '2026-11-25' },
-  { id: 127, key: 'yangsheng', name: '养生一号', date: '2026-11-25' },
+  { id: 6960, key: 'jingdian', name: '经典五粮液①', date: '2026-11-25' },
+  { id: 6958, key: 'puwu', name: '五粮液普五八代①', date: '2026-11-25' },
+  { id: 6964, key: 'du39', name: '39度五粮液①', date: '2026-11-25' },
 ];
 
 const num = (v) => (v === null || v === undefined || v === '' ? null : Number(v));
@@ -45,18 +45,38 @@ async function api(pathname, params = {}) {
   for (const [k, v] of Object.entries(params)) {
     if (v !== undefined && v !== null && v !== '') url.searchParams.set(k, String(v));
   }
-  const res = await fetch(url, { headers: { cookie } });
-  const json = await res.json();
-  if (!json.ok) throw new Error(`${pathname} 失败: ${json.error || res.status}`);
-  return json;
+  let last;
+  for (let i = 0; i < 3; i++) {
+    try {
+      const res = await fetch(url, { headers: { cookie } });
+      const json = await res.json();
+      if (!json.ok) throw new Error(`${pathname} 失败: ${json.error || res.status}`);
+      return json;
+    } catch (err) {
+      last = err;
+      await new Promise((r) => setTimeout(r, 800));
+    }
+  }
+  throw last;
 }
 
 async function login() {
-  const res = await fetch(new URL('/login', API_BASE), {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ username: USERNAME, password: PASSWORD }),
-  });
+  let res;
+  let last;
+  for (let i = 0; i < 3; i++) {
+    try {
+      res = await fetch(new URL('/login', API_BASE), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ username: USERNAME, password: PASSWORD }),
+      });
+      break;
+    } catch (err) {
+      last = err;
+      await new Promise((r) => setTimeout(r, 800));
+    }
+  }
+  if (!res) throw last;
   const json = await res.json();
   if (!json.ok) throw new Error(`登录失败: ${json.error}`);
   cookie = (res.headers.getSetCookie?.() || [res.headers.get('set-cookie')])
@@ -129,8 +149,7 @@ for (const p of PRODUCTS) {
 const sentPath = path.join(root, 'src/data/nov_entries_sentiments.json');
 const platPath = path.join(root, 'src/data/platform_entries.json');
 mkdirSync(path.dirname(sentPath), { recursive: true });
-const prevPlat = existsSync(platPath) ? JSON.parse(readFileSync(platPath, 'utf8')) : {};
 writeFileSync(sentPath, JSON.stringify(sentimentsOut, null, 2), 'utf8');
-writeFileSync(platPath, JSON.stringify({ ...prevPlat, ...platformOut }, null, 2), 'utf8');
+writeFileSync(platPath, JSON.stringify(platformOut, null, 2), 'utf8');
 console.log('\nwrote', sentPath);
 console.log('wrote', platPath);

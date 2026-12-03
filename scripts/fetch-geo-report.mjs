@@ -76,18 +76,38 @@ async function api(pathname, params = {}) {
   for (const [k, v] of Object.entries(params)) {
     if (v !== undefined && v !== null && v !== '') url.searchParams.set(k, String(v));
   }
-  const res = await fetch(url, { headers: { cookie } });
-  const json = await res.json();
-  if (!json.ok) throw new Error(`${pathname} 请求失败: ${json.error || res.status}`);
-  return json;
+  let last;
+  for (let i = 0; i < 3; i++) {
+    try {
+      const res = await fetch(url, { headers: { cookie } });
+      const json = await res.json();
+      if (!json.ok) throw new Error(`${pathname} 请求失败: ${json.error || res.status}`);
+      return json;
+    } catch (err) {
+      last = err;
+      await new Promise((r) => setTimeout(r, 800));
+    }
+  }
+  throw last;
 }
 
 async function login() {
-  const res = await fetch(new URL('/login', API_BASE), {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ username: USERNAME, password: PASSWORD }),
-  });
+  let res;
+  let last;
+  for (let i = 0; i < 3; i++) {
+    try {
+      res = await fetch(new URL('/login', API_BASE), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ username: USERNAME, password: PASSWORD }),
+      });
+      break;
+    } catch (err) {
+      last = err;
+      await new Promise((r) => setTimeout(r, 800));
+    }
+  }
+  if (!res) throw last;
   const json = await res.json();
   if (!json.ok) throw new Error(`登录失败: ${json.error}`);
   cookie = (res.headers.getSetCookie?.() || [res.headers.get('set-cookie')])
@@ -145,7 +165,7 @@ async function main() {
   // ——— 竞品三张排名表：必须用下面这三个专用接口（match_mode=product）———
   // /api/competitors/compare 的 mention_rate_ranking / position_ranking 是「品牌」口径，
   // 当目标品牌下挂多个产品时（如劲牌养生一号），位次会和数据系统页面对不上（4.8 vs 5.4）。
-  const rankingPages = { page: 1, page_size: 20 };
+  const rankingPages = { page: 1, page_size: 100 };
   const [mentionRank, top1, top3, positionRank] = await Promise.all([
     api('/api/competitors/mention-rate', { ...range, ...rankingPages }).catch((e) => {
       console.warn(`mention-rate 接口不可用（${e.message}）`);

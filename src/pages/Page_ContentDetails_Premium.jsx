@@ -1,3 +1,3 @@
 import { createContentDetailsPage } from './Page_ContentDetails';
 
-export default createContentDetailsPage({ productKey: 'yangsheng', title: '养生一号投放明细' });
+export default createContentDetailsPage({ productKey: 'du39', title: '39度五粮液投放明细' });

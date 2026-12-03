@@ -5,6 +5,7 @@ const PLATFORM_NAMES = {
   1: 'DeepSeek',
   2: '豆包',
   4: '文心',
+  5: '通义千问',
   6: 'Kimi',
 };
 
@@ -12,17 +13,18 @@ const LOGOS = {
   1: 'https://app.geoindexfuture.com/logo/deepseek.png',
   2: 'https://app.geoindexfuture.com/logo/doubao.png',
   4: 'https://app.geoindexfuture.com/logo/wenxin.webp',
+  5: 'https://app.geoindexfuture.com/logo/qwen.png',
   6: 'https://app.geoindexfuture.com/logo/kimi.png',
 };
 
 const PRODUCT_META = {
-  125: { short: '劲酒', full: '劲酒' },
-  126: { short: '毛铺', full: '毛铺系列' },
-  127: { short: '养生一号', full: '劲牌养生一号' },
+  6960: { short: '经典五粮液', full: '经典五粮液' },
+  6958: { short: '普五八代', full: '五粮液普五八代' },
+  6964: { short: '39度五粮液', full: '39度五粮液' },
 };
 
 export default function Page_QueryDataSystemLink({
-  projectId = 125,
+  projectId = 6960,
   platformId = 1,
   pageIndex = 0,
   pageSize = 10,
@@ -34,7 +36,7 @@ export default function Page_QueryDataSystemLink({
   const data = allData.slice(safePage * pageSize, safePage * pageSize + pageSize);
   const startRank = safePage * pageSize;
 
-  const product = PRODUCT_META[projectId] || { short: '劲牌', full: '劲牌' };
+  const product = PRODUCT_META[projectId] || { short: '五粮液', full: '五粮液' };
   const platformName = PLATFORM_NAMES[platformId] || '';
   const slideTitle = `${product.short}词条数据明细（${platformName}）`;
 

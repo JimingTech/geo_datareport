@@ -1,26 +1,23 @@
 # -*- coding: utf-8 -*-
-"""解析【劲牌】三产品的投放文章统计 Excel，按固定单元格位置取数（避免表头文案变动）。
+"""解析五粮液三产品的投放文章统计 Excel。列按表头识别，避免文心/通义千问错位。
 
 用法:
-    python scripts/parse_delivery_excel.py                       # 默认解析 0828 批次
-    python scripts/parse_delivery_excel.py --tag 0828 --base <目录>
+    python scripts/parse_delivery_excel.py
 """
-import argparse
 import json
 from pathlib import Path
 
 import openpyxl
 
-DEFAULT_BASE = Path(r"h:\xwechat_files\wxid_5rplw0vtshy722_0461\msg\file\2026-08")
+BASE = Path(r"h:\xwechat_files\wxid_5rplw0vtshy722_0461\msg\file\2026-12")
 ROOT = Path(__file__).resolve().parent.parent
 
-PRODUCTS = {
-    "jinjiu": "劲酒",
-    "maopu": "毛铺系列",
-    "yangsheng": "养生一号",
+FILES = {
+    "jingdian": "经典五粮液(中位数)_投放文章统计_截止_1202.xlsx",
+    "puwu": "五粮液普五八代(中位数)_投放文章统计_截止_1202.xlsx",
+    "du39": "39度五粮液(中位数)_投放文章统计_截止_1202.xlsx",
 }
 
-# 发布平台列里带账号后缀（如「百家号(星视频长沙广电官方号)」），统一归并到主渠道名
 CHANNEL_PREFIXES = [
     "什么值得买",
     "百家号",
@@ -32,10 +29,9 @@ CHANNEL_PREFIXES = [
     "酒排名",
     "今日头条",
     "抖音",
+    "凤凰网",
 ]
 
-
-# 少数行的「发布平台」列直接填的是域名，回落到域名映射
 DOMAIN_NAMES = {
     "post.smzdm.com": "什么值得买",
     "baijiahao.baidu.com": "百家号",
@@ -47,6 +43,7 @@ DOMAIN_NAMES = {
     "zhihu.com": "知乎",
     "jiupaiming.com": "酒排名",
     "toutiao.com": "今日头条",
+    "ifeng.com": "凤凰网",
 }
 
 
@@ -61,41 +58,67 @@ def short_platform(platform) -> str:
     return platform.split("(")[0].split("（")[0]
 
 
+def header_col(headers, *needles):
+    for i, header in enumerate(headers, start=1):
+        text = str(header or "").lower()
+        if all(n.lower() in text for n in needles):
+            return i
+    return None
+
+
+def cell_int(ws, row, col):
+    if not col:
+        return 0
+    return int(ws.cell(row, col).value or 0)
+
+
 def parse_file(path: Path):
     wb = openpyxl.load_workbook(path, data_only=True)
-    ov = wb.worksheets[0]  # 数据概览
+    ov = wb.worksheets[0]
 
-    # 固定版式：B10=投放文章引用次数，B14=投放文章总数，E14=被引用文章数
-    # E10（引用率）是公式，data_only 读不到缓存值，这里直接算
     total_citations = int(ov["B10"].value or 0)
     total_articles = int(ov["B14"].value or 0)
     cited_articles = int(ov["E14"].value or 0)
     citation_rate = round(cited_articles / total_articles * 100, 1) if total_articles else 0.0
 
-    detail = wb.worksheets[1]  # 文章引用明细
-    # 按链接去重，保留首次出现的行
+    detail = wb.worksheets[1]
+    headers = [detail.cell(1, c).value for c in range(1, detail.max_column + 1)]
+    cols = {
+        "rank": header_col(headers, "排名") or 1,
+        "title": header_col(headers, "文章标题") or 2,
+        "platform": header_col(headers, "发布平台") or 3,
+        "domain": header_col(headers, "域名") or 4,
+        "date": header_col(headers, "发布时间") or 5,
+        "total": header_col(headers, "总引用") or 6,
+        "deepseek": header_col(headers, "deepseek"),
+        "doubao": header_col(headers, "豆包"),
+        "yuanbao": header_col(headers, "元宝"),
+        "wenxin": header_col(headers, "文心"),
+        "tongyi": header_col(headers, "通义"),
+        "kimi": header_col(headers, "kimi"),
+        "cited": header_col(headers, "是否被引用") or 12,
+        "link": header_col(headers, "文章链接") or 13,
+    }
+
     seen = set()
     unique = []
     for r in range(2, detail.max_row + 1):
-        title = detail.cell(r, 2).value
+        title = detail.cell(r, cols["title"]).value
         if not title or "汇总" in str(title):
             continue
-        link = str(detail.cell(r, 13).value or "")
-        key = link or f"{title}|{detail.cell(r, 3).value}"
+        link = str(detail.cell(r, cols["link"]).value or "")
+        key = link or f"{title}|{detail.cell(r, cols['platform']).value}"
         if key in seen:
             continue
         seen.add(key)
         unique.append(r)
 
-    ai = {"deepseek": 0, "doubao": 0, "yuanbao": 0, "wenxin": 0, "kimi": 0}
+    ai_keys = ["deepseek", "doubao", "yuanbao", "wenxin", "tongyi", "kimi"]
+    ai = {k: 0 for k in ai_keys}
     for r in unique:
-        ai["deepseek"] += int(detail.cell(r, 7).value or 0)
-        ai["doubao"] += int(detail.cell(r, 8).value or 0)
-        ai["yuanbao"] += int(detail.cell(r, 9).value or 0)
-        ai["wenxin"] += int(detail.cell(r, 10).value or 0)
-        ai["kimi"] += int(detail.cell(r, 11).value or 0)
+        for k in ai_keys:
+            ai[k] += cell_int(detail, r, cols[k])
 
-    # 明细表逐篇累加的口径与「数据概览」的引用次数存在固定倍数差，按概览总数归一
     ai_sum = sum(ai.values())
     if ai_sum and total_citations and ai_sum != total_citations:
         factor = total_citations / ai_sum
@@ -105,12 +128,11 @@ def parse_file(path: Path):
             top = max(ai, key=ai.get)
             ai[top] += drift
 
-    # 只取排名前 10 的文章
     top10 = []
     seen_rank = set()
     for r in range(2, detail.max_row + 1):
-        rank = detail.cell(r, 1).value
-        title = detail.cell(r, 2).value
+        rank = detail.cell(r, cols["rank"]).value
+        title = detail.cell(r, cols["title"]).value
         if title is None or rank is None or str(rank).strip() == "":
             continue
         try:
@@ -120,7 +142,7 @@ def parse_file(path: Path):
         if rank < 1 or rank > 10 or rank in seen_rank:
             continue
         seen_rank.add(rank)
-        date = detail.cell(r, 5).value
+        date = detail.cell(r, cols["date"]).value
         if hasattr(date, "strftime"):
             date = date.strftime("%Y-%m-%d")
         else:
@@ -128,37 +150,37 @@ def parse_file(path: Path):
         top10.append({
             "rank": rank,
             "title": str(title),
-            "platform": short_platform(detail.cell(r, 3).value),
-            "domain": str(detail.cell(r, 4).value or ""),
+            "platform": short_platform(detail.cell(r, cols["platform"]).value),
+            "domain": str(detail.cell(r, cols["domain"]).value or ""),
             "date": date,
-            "total": int(detail.cell(r, 6).value or 0),
-            "deepseek": int(detail.cell(r, 7).value or 0),
-            "doubao": int(detail.cell(r, 8).value or 0),
-            "yuanbao": int(detail.cell(r, 9).value or 0),
-            "wenxin": int(detail.cell(r, 10).value or 0),
-            "kimi": int(detail.cell(r, 11).value or 0),
-            "isCited": str(detail.cell(r, 12).value or "是"),
-            "link": str(detail.cell(r, 13).value or ""),
+            "total": cell_int(detail, r, cols["total"]),
+            "deepseek": cell_int(detail, r, cols["deepseek"]),
+            "doubao": cell_int(detail, r, cols["doubao"]),
+            "yuanbao": cell_int(detail, r, cols["yuanbao"]),
+            "wenxin": cell_int(detail, r, cols["wenxin"]),
+            "tongyi": cell_int(detail, r, cols["tongyi"]),
+            "kimi": cell_int(detail, r, cols["kimi"]),
+            "isCited": str(detail.cell(r, cols["cited"]).value or "是"),
+            "link": str(detail.cell(r, cols["link"]).value or ""),
         })
     top10.sort(key=lambda x: x["rank"])
 
-    # 平台与渠道分析表已按引用次数降序，取前几个主渠道（归并后去重）
     channels = []
+    cited_channels = []
     if len(wb.worksheets) >= 3:
         ps = wb.worksheets[2]
-        for r in range(2, 14):
+        headers = [ps.cell(1, c).value for c in range(1, ps.max_column + 1)]
+        cite_col = header_col(headers, "引用次数") or 5
+        for r in range(2, ps.max_row + 1):
             name = ps.cell(r, 1).value
             if not name:
                 continue
             short = short_platform(name)
-            if short and short not in channels and short not in {"未标注", "未知"}:
-                channels.append(short)
-
-    insights = []
-    for r in range(19, 23):
-        v = ov.cell(r, 2).value
-        if v:
-            insights.append(str(v).strip())
+            if not short or short in channels or short in {"未标注", "未知"}:
+                continue
+            channels.append(short)
+            if cell_int(ps, r, cite_col) > 0:
+                cited_channels.append(short)
 
     return {
         "total_articles": total_articles,
@@ -167,23 +189,16 @@ def parse_file(path: Path):
         "total_citations": total_citations,
         "ai_citations": ai,
         "top_channels": channels,
-        "insights": insights,
+        "cited_channels": cited_channels,
         "top10": top10,
     }
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--tag", default="0828", help="Excel 批次日期后缀，如 0828")
-    parser.add_argument("--base", default=str(DEFAULT_BASE), help="Excel 所在目录")
-    args = parser.parse_args()
-
-    base = Path(args.base)
-    out_path = ROOT / "src" / "data" / f"delivery_excel_{args.tag}.json"
-
+    out_path = ROOT / "src" / "data" / "delivery_excel_1202.json"
     out = {}
-    for key, name in PRODUCTS.items():
-        path = base / f"{name}_投放文章统计_{args.tag}.xlsx"
+    for key, name in FILES.items():
+        path = BASE / name
         assert path.exists(), path
         print("parsing", key, path.name)
         out[key] = parse_file(path)
@@ -193,7 +208,8 @@ def main():
             f"rate={d['citation_rate']}% cites={d['total_citations']} ai={d['ai_citations']}"
         )
         print(f"  channels={d['top_channels'][:6]}")
-        print("  top1:", d["top10"][0]["title"][:40])
+        if d["top10"]:
+            print("  top1:", d["top10"][0]["title"][:40], d["top10"][0])
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
