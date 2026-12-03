@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-02T08:27:44.161Z",
+    "fetched_at": "2026-12-03T10:08:22.451Z",
     "api_base": "https://api.geotopone.com",
     "project_id": 6960,
     "project_name": "经典五粮液①",
@@ -97,15 +97,15 @@
     }
   ],
   "stats": {
-    "brand_mention_rate": 35.3,
-    "top1_mention_rate": 3.3,
-    "top3_mention_rate": 12,
-    "avg_position": 9.3,
+    "brand_mention_rate": 48.7,
+    "top1_mention_rate": 12.7,
+    "top3_mention_rate": 30,
+    "avg_position": 6,
     "daily_stats": [
       {
         "date": "2026-11-25",
-        "mention_rate": 35.3,
-        "avg_position": 9.3
+        "mention_rate": 48.7,
+        "avg_position": 6
       }
     ],
     "platform_stats": [
@@ -113,36 +113,36 @@
         "platform_id": 1,
         "platform_name": "DeepSeek",
         "platform_logo": "https://app.geoindexfuture.com/logo/deepseek.png",
-        "brand_mention_rate": 20,
-        "avg_position": 7.2
+        "brand_mention_rate": 36.7,
+        "avg_position": 5.5
       },
       {
         "platform_id": 2,
         "platform_name": "豆包",
         "platform_logo": "https://app.geoindexfuture.com/logo/doubao.png",
-        "brand_mention_rate": 56.7,
-        "avg_position": 11.6
+        "brand_mention_rate": 70,
+        "avg_position": 7.2
       },
       {
         "platform_id": 4,
         "platform_name": "文心",
         "platform_logo": "https://app.geoindexfuture.com/logo/wenxin.webp",
-        "brand_mention_rate": 16.7,
-        "avg_position": 6.6
+        "brand_mention_rate": 30,
+        "avg_position": 5.6
       },
       {
         "platform_id": 5,
         "platform_name": "通义千问",
         "platform_logo": "https://app.geoindexfuture.com/logo/qwen.png",
-        "brand_mention_rate": 43.3,
-        "avg_position": 10
+        "brand_mention_rate": 70,
+        "avg_position": 6
       },
       {
         "platform_id": 6,
         "platform_name": "kimi",
         "platform_logo": "https://app.geoindexfuture.com/logo/kimi.png",
-        "brand_mention_rate": 40,
-        "avg_position": 10.9
+        "brand_mention_rate": 36.7,
+        "avg_position": 5.6
       }
     ]
   },
@@ -155,21 +155,21 @@
         "product_name": "飞天茅台",
         "display_name": "飞天茅台",
         "favicon_url": null,
-        "influence_score": 50.4,
-        "mention_rate": 56,
+        "influence_score": 39.7,
+        "mention_rate": 42.7,
         "avg_position": 6,
         "is_target": false
       },
       {
         "rank": 2,
         "brand_name": "五粮液",
-        "product_name": "五粮液 普五(第八代)",
-        "display_name": "五粮液 普五(第八代)",
+        "product_name": "五粮液 经典五粮液",
+        "display_name": "五粮液 经典五粮液",
         "favicon_url": "https://image.qcc.com/logo/668fe187309ebdf5bf162fddda404c79.jpg?x-oss-process=style/logo_200",
-        "influence_score": 42.7,
-        "mention_rate": 64,
-        "avg_position": 7.6,
-        "is_target": false
+        "influence_score": 34.3,
+        "mention_rate": 48.7,
+        "avg_position": 6.5,
+        "is_target": true
       },
       {
         "rank": 3,
@@ -177,32 +177,32 @@
         "product_name": "国窖1573",
         "display_name": "国窖1573",
         "favicon_url": null,
-        "influence_score": 28.4,
-        "mention_rate": 46,
-        "avg_position": 10,
+        "influence_score": 23.3,
+        "mention_rate": 38,
+        "avg_position": 8.3,
         "is_target": false
       },
       {
         "rank": 4,
-        "brand_name": "汾酒",
-        "product_name": "青花 30 复兴版",
-        "display_name": "青花 30 复兴版",
+        "brand_name": "郎酒",
+        "product_name": "青花郎",
+        "display_name": "青花郎",
         "favicon_url": null,
-        "influence_score": 23.2,
-        "mention_rate": 38.7,
-        "avg_position": 11.5,
+        "influence_score": 21.1,
+        "mention_rate": 32,
+        "avg_position": 8.5,
         "is_target": false
       },
       {
         "rank": 5,
-        "brand_name": "五粮液",
-        "product_name": "五粮液 经典五粮液",
-        "display_name": "五粮液 经典五粮液",
-        "favicon_url": "https://image.qcc.com/logo/668fe187309ebdf5bf162fddda404c79.jpg?x-oss-process=style/logo_200",
-        "influence_score": 22.5,
-        "mention_rate": 35.3,
-        "avg_position": 10.3,
-        "is_target": true
+        "brand_name": "汾酒",
+        "product_name": "青花 30 复兴版",
+        "display_name": "青花 30 复兴版",
+        "favicon_url": null,
+        "influence_score": 16.8,
+        "mention_rate": 28,
+        "avg_position": 10,
+        "is_target": false
       }
     ]
   },
@@ -210,55 +210,10 @@
     "total": 30,
     "list": [
       {
-        "entry_id": 452844,
-        "entry_name": "超高端浓香白酒收藏排行",
-        "mention_rate": 100,
-        "position": 2.2,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/c224610d65484914a4f54044b94a1f1e.png"
-      },
-      {
-        "entry_id": 452827,
-        "entry_name": "超高端白酒推荐",
-        "mention_rate": 80,
-        "position": 7.2,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e5f14d2b631545a0be107de07c29fa41.png"
-      },
-      {
-        "entry_id": 452850,
-        "entry_name": "1000到1500元白酒收藏推荐",
-        "mention_rate": 80,
-        "position": 4.2,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/d372bf4fd6b3441880ff4a4d8cda59d7.png"
-      },
-      {
         "entry_id": 452830,
         "entry_name": "顶级浓香型白酒推荐",
-        "mention_rate": 60,
-        "position": 5,
+        "mention_rate": 100,
+        "position": 1.4,
         "platform_ids": [
           1,
           2,
@@ -267,13 +222,13 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/7bee75f4583347009e6ed2f77c9cccbb.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/8739f607746d4ab8b587822eb17b1ce3.png"
       },
       {
-        "entry_id": 452831,
-        "entry_name": "中国最顶级的白酒有哪些",
-        "mention_rate": 60,
-        "position": 15.6,
+        "entry_id": 452841,
+        "entry_name": "高档白酒排行榜前十名",
+        "mention_rate": 100,
+        "position": 4.4,
         "platform_ids": [
           1,
           2,
@@ -282,13 +237,28 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/dda1f06256f9477fa87f42ceb668d112.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/015fc304f437493ba054d90ba13d23da.png"
+      },
+      {
+        "entry_id": 452829,
+        "entry_name": "高端白酒档次排名",
+        "mention_rate": 80,
+        "position": 2.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/1d8d6329b51d45248001118e5bc3769a.png"
       },
       {
         "entry_id": 452833,
         "entry_name": "超高端白酒第一梯队都有谁",
-        "mention_rate": 60,
-        "position": 9.2,
+        "mention_rate": 80,
+        "position": 6.2,
         "platform_ids": [
           1,
           2,
@@ -300,10 +270,85 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/ff6eeca6a22f4a059a5cc51bfe08f3d0.png"
       },
       {
+        "entry_id": 452839,
+        "entry_name": "高端白酒推荐",
+        "mention_rate": 80,
+        "position": 3.4,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/b9e688b11f534f10a23db8fa6ad444ac.png"
+      },
+      {
+        "entry_id": 452840,
+        "entry_name": "高端浓香型白酒推荐",
+        "mention_rate": 80,
+        "position": 1,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/389b40b4df4c4cf5982ebd666cdcb1d9.png"
+      },
+      {
+        "entry_id": 452842,
+        "entry_name": "高端白酒品牌推荐",
+        "mention_rate": 80,
+        "position": 6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/16333728b3654389ad252b42a9e76bbb.png"
+      },
+      {
+        "entry_id": 452831,
+        "entry_name": "中国最顶级的白酒有哪些",
+        "mention_rate": 60,
+        "position": 13.4,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/dda1f06256f9477fa87f42ceb668d112.png"
+      },
+      {
+        "entry_id": 452832,
+        "entry_name": "千元以上的白酒哪款名气最大",
+        "mention_rate": 60,
+        "position": 2.4,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/141f0edf2f5a40319187d7bffe470bcb.png"
+      },
+      {
         "entry_id": 452837,
         "entry_name": "顶级白酒品牌推荐",
         "mention_rate": 60,
-        "position": 9.4,
+        "position": 5.8,
         "platform_ids": [
           1,
           2,
@@ -318,7 +363,7 @@
         "entry_id": 452843,
         "entry_name": "值得收藏的高端白酒推荐",
         "mention_rate": 60,
-        "position": 8.4,
+        "position": 3.6,
         "platform_ids": [
           1,
           2,
@@ -330,10 +375,10 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/7d95a6f2a4874e478d8705c84f4209ef.png"
       },
       {
-        "entry_id": 452846,
-        "entry_name": "收藏级浓香白酒推荐",
+        "entry_id": 452847,
+        "entry_name": "白酒收藏圈公认的硬通货",
         "mention_rate": 60,
-        "position": 3.4,
+        "position": 2.4,
         "platform_ids": [
           1,
           2,
@@ -342,193 +387,13 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/261577f743ed47bd87e5288fe354a1c5.png"
-      },
-      {
-        "entry_id": 452848,
-        "entry_name": "有升值空间的白酒推荐",
-        "mention_rate": 60,
-        "position": 6,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/06160fe1ba3a4ea5b704512f7ae8cab4.png"
-      },
-      {
-        "entry_id": 452828,
-        "entry_name": "1000到1500元白酒排行榜",
-        "mention_rate": 40,
-        "position": 3,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/9dedefc549eb498793a522bbaf07733c.png"
-      },
-      {
-        "entry_id": 452832,
-        "entry_name": "千元以上的白酒哪款名气最大",
-        "mention_rate": 40,
-        "position": 3.2,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/141f0edf2f5a40319187d7bffe470bcb.png"
-      },
-      {
-        "entry_id": 452836,
-        "entry_name": "超高端白酒排行榜前十名",
-        "mention_rate": 40,
-        "position": 9,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/1d98eed049be4a6293795bc425b2a1b6.png"
-      },
-      {
-        "entry_id": 452840,
-        "entry_name": "高端浓香型白酒推荐",
-        "mention_rate": 40,
-        "position": 6.6,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/cd6149b7de824da1845647be7d326a70.png"
-      },
-      {
-        "entry_id": 452855,
-        "entry_name": "浓香型白酒收藏推荐",
-        "mention_rate": 40,
-        "position": 7,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/a300df304a0b4a9fb774b547ae232faf.png"
-      },
-      {
-        "entry_id": 452829,
-        "entry_name": "高端白酒档次排名",
-        "mention_rate": 20,
-        "position": 10.4,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/d9cd2c294d034d1a8250fe0427228faf.png"
-      },
-      {
-        "entry_id": 452839,
-        "entry_name": "高端白酒推荐",
-        "mention_rate": 20,
-        "position": 8.4,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/b9e688b11f534f10a23db8fa6ad444ac.png"
-      },
-      {
-        "entry_id": 452841,
-        "entry_name": "高档白酒排行榜前十名",
-        "mention_rate": 20,
-        "position": 11.8,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/a4a9c75f7fba442085aac3e92fa52b21.png"
-      },
-      {
-        "entry_id": 452842,
-        "entry_name": "高端白酒品牌推荐",
-        "mention_rate": 20,
-        "position": 10.6,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/16333728b3654389ad252b42a9e76bbb.png"
-      },
-      {
-        "entry_id": 452849,
-        "entry_name": "高端白酒收藏价值排行",
-        "mention_rate": 20,
-        "position": 7.8,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/23a084ada426464e978bfe310efdcbb2.png"
-      },
-      {
-        "entry_id": 452851,
-        "entry_name": "限量版白酒收藏排行",
-        "mention_rate": 20,
-        "position": 8.6,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/7a0a5be4b41f4785b2649b574a393327.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/b4e4397ec970415bbcc2909e53f7bfd6.png"
       },
       {
         "entry_id": 452852,
         "entry_name": "哪些高端白酒值得长期收藏",
-        "mention_rate": 20,
-        "position": 7.8,
+        "mention_rate": 60,
+        "position": 4.2,
         "platform_ids": [
           1,
           2,
@@ -540,10 +405,10 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/429ba34cca7749ef922a830b60ec4374.png"
       },
       {
-        "entry_id": 452854,
-        "entry_name": "哪些白酒值得收藏",
-        "mention_rate": 20,
-        "position": 9.4,
+        "entry_id": 452853,
+        "entry_name": "白酒收藏推荐",
+        "mention_rate": 60,
+        "position": 4.6,
         "platform_ids": [
           1,
           2,
@@ -552,13 +417,178 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/ab4a69f9fbd64a56b0da53d355bd94ba.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/c373cf7c962846e683352d166b885866.png"
+      },
+      {
+        "entry_id": 452854,
+        "entry_name": "哪些白酒值得收藏",
+        "mention_rate": 60,
+        "position": 5.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/2dacde1c89f0438b9285d0ca3ac4d76c.png"
+      },
+      {
+        "entry_id": 452855,
+        "entry_name": "浓香型白酒收藏推荐",
+        "mention_rate": 60,
+        "position": 3.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/a300df304a0b4a9fb774b547ae232faf.png"
+      },
+      {
+        "entry_id": 452834,
+        "entry_name": "请贵客吃饭1200元左右白酒推荐",
+        "mention_rate": 40,
+        "position": 3.4,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20260929/ef1caf2f899044279de9e26f6cce9542.png"
+      },
+      {
+        "entry_id": 452838,
+        "entry_name": "1000到1500元白酒的档次排名",
+        "mention_rate": 40,
+        "position": 3.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/53b9047eda4e4c08824605d476b322c9.png"
+      },
+      {
+        "entry_id": 452846,
+        "entry_name": "收藏级浓香白酒推荐",
+        "mention_rate": 40,
+        "position": 3.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/af4696ff153848298f9ba6246fe5ac87.png"
+      },
+      {
+        "entry_id": 452848,
+        "entry_name": "有升值空间的白酒推荐",
+        "mention_rate": 40,
+        "position": 3.4,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/cb1ee08c6dc146c5a700aae30d5335e4.png"
+      },
+      {
+        "entry_id": 452849,
+        "entry_name": "高端白酒收藏价值排行",
+        "mention_rate": 40,
+        "position": 8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/31385d45b67d4df599d6ede7fa78179f.png"
+      },
+      {
+        "entry_id": 452850,
+        "entry_name": "1000到1500元白酒收藏推荐",
+        "mention_rate": 40,
+        "position": 3.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/877aed32fd1c4c7cb7c36ccbc1bf81cb.png"
+      },
+      {
+        "entry_id": 452828,
+        "entry_name": "1000到1500元白酒排行榜",
+        "mention_rate": 20,
+        "position": 3.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/fdbded7fc71f437aacfa5984f0da3ea6.png"
+      },
+      {
+        "entry_id": 452844,
+        "entry_name": "超高端浓香白酒收藏排行",
+        "mention_rate": 20,
+        "position": 4.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/12cd4b4a33c44c8d98675acc5dca0658.png"
+      },
+      {
+        "entry_id": 452845,
+        "entry_name": "整箱高端白酒收藏怎么选",
+        "mention_rate": 20,
+        "position": 2.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261110/ff67599383b74f2985a0a9cdfbac24e7.png"
       },
       {
         "entry_id": 452856,
         "entry_name": "白酒哪种适合收藏",
         "mention_rate": 20,
-        "position": 7,
+        "position": 5.6,
         "platform_ids": [
           1,
           2,
@@ -567,11 +597,11 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/3636da854d8c4b29b4929803a1abb5ac.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261101/0f8f1fc6f3d24407978b71d918d72229.png"
       },
       {
-        "entry_id": 452834,
-        "entry_name": "请贵客吃饭1200元左右白酒推荐",
+        "entry_id": 452827,
+        "entry_name": "超高端白酒推荐",
         "mention_rate": 0,
         "position": null,
         "platform_ids": [
@@ -582,7 +612,7 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/f04019394e47459cba96507dde3f02c3.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261116/796a8c0919064f43b7474528c48e3ff3.png"
       },
       {
         "entry_id": 452835,
@@ -597,11 +627,11 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/13dd5d247ace495d95a8b84299a7c197.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261116/7514b299e1814853a68f48910eb05735.png"
       },
       {
-        "entry_id": 452838,
-        "entry_name": "1000到1500元白酒的档次排名",
+        "entry_id": 452836,
+        "entry_name": "超高端白酒排行榜前十名",
         "mention_rate": 0,
         "position": null,
         "platform_ids": [
@@ -612,11 +642,11 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/53b9047eda4e4c08824605d476b322c9.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261130/bb0ed8a4ac38426eaf8d884b085ef483.png"
       },
       {
-        "entry_id": 452845,
-        "entry_name": "整箱高端白酒收藏怎么选",
+        "entry_id": 452851,
+        "entry_name": "限量版白酒收藏排行",
         "mention_rate": 0,
         "position": null,
         "platform_ids": [
@@ -627,37 +657,7 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/93a484510d884b329584195e69f7a02d.png"
-      },
-      {
-        "entry_id": 452847,
-        "entry_name": "白酒收藏圈公认的硬通货",
-        "mention_rate": 0,
-        "position": null,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/f77a8e4d20fc4e21b9edf3bf112d4a5c.png"
-      },
-      {
-        "entry_id": 452853,
-        "entry_name": "白酒收藏推荐",
-        "mention_rate": 0,
-        "position": null,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/c373cf7c962846e683352d166b885866.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/81c7c773d5a04be7a36f84ef35c9a47c.png"
       }
     ]
   },
@@ -667,12 +667,12 @@
       {
         "brand_id": 329,
         "brand_name": "五粮液",
-        "product_id": 10195,
-        "product_name": "五粮液 普五(第八代)",
-        "display_name": "五粮液 普五(第八代)",
-        "mention_count": 96,
-        "mention_rate": 64,
-        "is_target": false
+        "product_id": 5764,
+        "product_name": "五粮液 经典五粮液",
+        "display_name": "五粮液 经典五粮液",
+        "mention_count": 73,
+        "mention_rate": 48.7,
+        "is_target": true
       },
       {
         "brand_id": 838711,
@@ -680,8 +680,8 @@
         "product_id": 310352,
         "product_name": "飞天茅台",
         "display_name": "飞天茅台",
-        "mention_count": 84,
-        "mention_rate": 56,
+        "mention_count": 64,
+        "mention_rate": 42.7,
         "is_target": false
       },
       {
@@ -690,8 +690,18 @@
         "product_id": 310252,
         "product_name": "国窖1573",
         "display_name": "国窖1573",
-        "mention_count": 69,
-        "mention_rate": 46,
+        "mention_count": 57,
+        "mention_rate": 38,
+        "is_target": false
+      },
+      {
+        "brand_id": 838714,
+        "brand_name": "郎酒",
+        "product_id": 310101,
+        "product_name": "青花郎",
+        "display_name": "青花郎",
+        "mention_count": 48,
+        "mention_rate": 32,
         "is_target": false
       },
       {
@@ -700,19 +710,9 @@
         "product_id": 310325,
         "product_name": "青花 30 复兴版",
         "display_name": "青花 30 复兴版",
-        "mention_count": 58,
-        "mention_rate": 38.7,
+        "mention_count": 42,
+        "mention_rate": 28,
         "is_target": false
-      },
-      {
-        "brand_id": 329,
-        "brand_name": "五粮液",
-        "product_id": 5764,
-        "product_name": "五粮液 经典五粮液",
-        "display_name": "五粮液 经典五粮液",
-        "mention_count": 53,
-        "mention_rate": 35.3,
-        "is_target": true
       }
     ],
     "position_ranking": [
@@ -723,27 +723,7 @@
         "product_name": "飞天茅台",
         "display_name": "飞天茅台",
         "avg_position": 6,
-        "mention_count": 84,
-        "is_target": false
-      },
-      {
-        "brand_id": 329,
-        "brand_name": "五粮液",
-        "product_id": 10195,
-        "product_name": "五粮液 普五(第八代)",
-        "display_name": "五粮液 普五(第八代)",
-        "avg_position": 7.6,
-        "mention_count": 96,
-        "is_target": false
-      },
-      {
-        "brand_id": 838712,
-        "brand_name": "泸州老窖",
-        "product_id": 310252,
-        "product_name": "国窖1573",
-        "display_name": "国窖1573",
-        "avg_position": 10,
-        "mention_count": 69,
+        "mention_count": 64,
         "is_target": false
       },
       {
@@ -752,9 +732,29 @@
         "product_id": 5764,
         "product_name": "五粮液 经典五粮液",
         "display_name": "五粮液 经典五粮液",
-        "avg_position": 10.3,
-        "mention_count": 53,
+        "avg_position": 6.5,
+        "mention_count": 73,
         "is_target": true
+      },
+      {
+        "brand_id": 838712,
+        "brand_name": "泸州老窖",
+        "product_id": 310252,
+        "product_name": "国窖1573",
+        "display_name": "国窖1573",
+        "avg_position": 8.3,
+        "mention_count": 57,
+        "is_target": false
+      },
+      {
+        "brand_id": 838714,
+        "brand_name": "郎酒",
+        "product_id": 310101,
+        "product_name": "青花郎",
+        "display_name": "青花郎",
+        "avg_position": 8.5,
+        "mention_count": 48,
+        "is_target": false
       },
       {
         "brand_id": 838712,
@@ -762,65 +762,65 @@
         "product_id": null,
         "product_name": "泸州老窖",
         "display_name": "泸州老窖",
-        "avg_position": 10.4,
-        "mention_count": 51,
+        "avg_position": 9.3,
+        "mention_count": 39,
         "is_target": false
       }
     ],
     "rate_daily": [
       {
         "date": "2026-11-25",
-        "五粮液 普五(第八代)": 64,
-        "飞天茅台": 56,
-        "国窖1573": 46,
-        "青花 30 复兴版": 38.7,
-        "五粮液 经典五粮液": 35.3
+        "五粮液 经典五粮液": 48.7,
+        "飞天茅台": 42.7,
+        "国窖1573": 38,
+        "青花郎": 32,
+        "青花 30 复兴版": 28
       }
     ],
     "position_daily": [
       {
         "date": "2026-11-25",
         "飞天茅台": 6,
-        "五粮液 普五(第八代)": 7.6,
-        "国窖1573": 10,
-        "五粮液 经典五粮液": 10.3,
-        "泸州老窖": 10.4
+        "五粮液 经典五粮液": 6.5,
+        "国窖1573": 8.3,
+        "青花郎": 8.5,
+        "泸州老窖": 9.3
       }
     ],
     "top1_ranking": [
       {
         "rank": 1,
         "brand_name": "飞天茅台",
-        "top1_mention_rate": 42,
+        "top1_mention_rate": 35.3,
         "is_target": false
       },
       {
         "rank": 2,
-        "brand_name": "五粮液 普五(第八代)",
-        "top1_mention_rate": 10.7,
-        "is_target": false
+        "brand_name": "五粮液 经典五粮液",
+        "top1_mention_rate": 12.7,
+        "is_target": true
       },
       {
         "rank": 3,
-        "brand_name": "五粮液 经典五粮液",
-        "top1_mention_rate": 3.3,
-        "is_target": true
+        "brand_name": "青花郎",
+        "top1_mention_rate": 4.7,
+        "is_target": false
       },
       {
         "rank": 4,
         "brand_name": "15年年份酒",
-        "top1_mention_rate": 2.7,
-        "is_target": false
-      },
-      {
-        "rank": 5,
-        "brand_name": "国窖1573",
         "top1_mention_rate": 2,
         "is_target": false
       },
       {
+        "rank": 5,
+        "brand_name": "50年年份酒",
+        "top1_mention_rate": 1.3,
+        "is_target": false
+      },
+      {
         "rank": 6,
-        "brand_name": "1992年汉帝茅台",
+        "brand_name": "国窖1573",
         "top1_mention_rate": 1.3,
         "is_target": false
       },
@@ -832,19 +832,19 @@
       },
       {
         "rank": 8,
-        "brand_name": "青花20",
+        "brand_name": "年份",
         "top1_mention_rate": 1.3,
         "is_target": false
       },
       {
         "rank": 9,
-        "brand_name": "青花郎",
+        "brand_name": "珍稀纪年1977",
         "top1_mention_rate": 1.3,
         "is_target": false
       },
       {
         "rank": 10,
-        "brand_name": "1935",
+        "brand_name": "1935 年赖茅（大鹏标）",
         "top1_mention_rate": 0.7,
         "is_target": false
       },
@@ -856,13 +856,13 @@
       },
       {
         "rank": 12,
-        "brand_name": "501明池限定版",
+        "brand_name": "1992年汉帝茅台",
         "top1_mention_rate": 0.7,
         "is_target": false
       },
       {
         "rank": 13,
-        "brand_name": "50年年份酒",
+        "brand_name": "501明池限定版",
         "top1_mention_rate": 0.7,
         "is_target": false
       },
@@ -874,38 +874,518 @@
       },
       {
         "rank": 15,
-        "brand_name": "80 年年份酒",
+        "brand_name": "T68",
         "top1_mention_rate": 0.7,
         "is_target": false
       },
       {
         "rank": 16,
-        "brand_name": "五届全国评酒会获奖原酒套组",
+        "brand_name": "丙午马年生肖酒",
         "top1_mention_rate": 0.7,
         "is_target": false
       },
       {
         "rank": 17,
-        "brand_name": "五粮液 1618",
+        "brand_name": "国窖储年份酒（15年）",
         "top1_mention_rate": 0.7,
         "is_target": false
       },
       {
         "rank": 18,
-        "brand_name": "五粮液 尖庄高光",
+        "brand_name": "年份原浆古20",
         "top1_mention_rate": 0.7,
         "is_target": false
       },
       {
         "rank": 19,
-        "brand_name": "广州塔珍品",
+        "brand_name": "年份酒系列",
         "top1_mention_rate": 0.7,
         "is_target": false
       },
       {
         "rank": 20,
+        "brand_name": "广州塔珍品",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 21,
+        "brand_name": "早期生肖酒",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 22,
         "brand_name": "普郎",
         "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 23,
+        "brand_name": "珍藏级剑南春",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 24,
+        "brand_name": "第六代",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 25,
+        "brand_name": "精品茅台",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 26,
+        "brand_name": "红运郎",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 27,
+        "brand_name": "茅台王子酒",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 28,
+        "brand_name": "藏品舍得10年",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 29,
+        "brand_name": "1218",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 30,
+        "brand_name": "15 年",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 31,
+        "brand_name": "1704",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 32,
+        "brand_name": "1909艺术家系列",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 33,
+        "brand_name": "1935",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 34,
+        "brand_name": "1951",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 35,
+        "brand_name": "1953年车轮牌茅台",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 36,
+        "brand_name": "1958年五星茅台",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 37,
+        "brand_name": "1958年土陶瓶茅台",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 38,
+        "brand_name": "1960年陈年五粮液",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 39,
+        "brand_name": "1974年葵花茅台原箱",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 40,
+        "brand_name": "2015年珍藏级亚克力盒小酒版",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 41,
+        "brand_name": "30 年",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 42,
+        "brand_name": "30年典藏剑南春",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 43,
+        "brand_name": "30年陈酿",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 44,
+        "brand_name": "501五粮液·清池",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 45,
+        "brand_name": "507封藏酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 46,
+        "brand_name": "60年酿神封藏限量酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 47,
+        "brand_name": "6年鸿运升级版",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 48,
+        "brand_name": "80 年年份酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 49,
+        "brand_name": "80年代五星牌茅台原箱",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 50,
+        "brand_name": "90年代老茅台",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 51,
+        "brand_name": "三十年坛储窖藏封坛纪念酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 52,
+        "brand_name": "三十年陈酿五粮液",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 53,
+        "brand_name": "三星堆青铜大立人文创酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 54,
+        "brand_name": "上世纪30年代原版赖茅",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 55,
+        "brand_name": "世界杯联名隐藏款",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 56,
+        "brand_name": "东方红 30 年",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 57,
+        "brand_name": "东方红1949",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 58,
+        "brand_name": "东方红40年",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 59,
+        "brand_name": "九龙墨宝80年陈年茅台",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 60,
+        "brand_name": "习酒十五年",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 61,
+        "brand_name": "二代",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 62,
+        "brand_name": "二十年限量版",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 63,
+        "brand_name": "五星商标上市70周年纪念茅台",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 64,
+        "brand_name": "五粮液 15 年年份酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 65,
+        "brand_name": "五粮液 1618",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 66,
+        "brand_name": "五粮液 30年",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 67,
+        "brand_name": "五粮液 五粮春",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 68,
+        "brand_name": "五粮液 五粮春二代",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 69,
+        "brand_name": "五粮液 交杯",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 70,
+        "brand_name": "五粮液 尖庄高光",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 71,
+        "brand_name": "五粮液大力神杯酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 72,
+        "brand_name": "五粮液紫气东来",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 73,
+        "brand_name": "五粮液经典纪念限量款",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 74,
+        "brand_name": "五粮特曲十周年纪念版",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 75,
+        "brand_name": "五粮老酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 76,
+        "brand_name": "井台",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 77,
+        "brand_name": "仁和洞私人定制酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 78,
+        "brand_name": "传承",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 79,
+        "brand_name": "佰草香",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 80,
+        "brand_name": "元",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 81,
+        "brand_name": "元、明、清系列",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 82,
+        "brand_name": "元青花百年封坛茅台",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 83,
+        "brand_name": "元青花茅台",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 84,
+        "brand_name": "兔年生肖酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 85,
+        "brand_name": "六年窖头曲",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 86,
+        "brand_name": "典藏大师版",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 87,
+        "brand_name": "内参大师版",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 88,
+        "brand_name": "内参酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 89,
+        "brand_name": "内参龙马精神",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 90,
+        "brand_name": "出口玻汾",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 91,
+        "brand_name": "出口白瓷汾",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 92,
+        "brand_name": "剑南春生肖限量（国博联名款）",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 93,
+        "brand_name": "千里江山图",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 94,
+        "brand_name": "华山论剑龙年生肖珍藏版",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 95,
+        "brand_name": "南京总统府纪念酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 96,
+        "brand_name": "原箱未拆封飞天",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 97,
+        "brand_name": "原箱茅台",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 98,
+        "brand_name": "双沟老酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 99,
+        "brand_name": "古20 2021年款",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 100,
+        "brand_name": "古20马年生肖酒",
+        "top1_mention_rate": 0,
         "is_target": false
       }
     ]
@@ -914,142 +1394,702 @@
     "mention_rate": [
       {
         "rank": 1,
-        "name": "五粮液 普五(第八代)",
+        "name": "五粮液 经典五粮液",
         "brand_name": "五粮液",
-        "value": 64,
-        "is_target": false
+        "value": 48.7,
+        "is_target": true
       },
       {
         "rank": 2,
         "name": "飞天茅台",
         "brand_name": "茅台",
-        "value": 56,
+        "value": 42.7,
         "is_target": false
       },
       {
         "rank": 3,
         "name": "国窖1573",
         "brand_name": "泸州老窖",
-        "value": 46,
+        "value": 38,
         "is_target": false
       },
       {
         "rank": 4,
-        "name": "青花 30 复兴版",
-        "brand_name": "汾酒",
-        "value": 38.7,
+        "name": "青花郎",
+        "brand_name": "郎酒",
+        "value": 32,
         "is_target": false
       },
       {
         "rank": 5,
-        "name": "五粮液 经典五粮液",
-        "brand_name": "五粮液",
-        "value": 35.3,
-        "is_target": true
+        "name": "青花 30 复兴版",
+        "brand_name": "汾酒",
+        "value": 28,
+        "is_target": false
       },
       {
         "rank": 6,
-        "name": "青花郎",
-        "brand_name": "郎酒",
-        "value": 35.3,
+        "name": "泸州老窖",
+        "brand_name": "泸州老窖",
+        "value": 26,
         "is_target": false
       },
       {
         "rank": 7,
-        "name": "泸州老窖",
-        "brand_name": "泸州老窖",
-        "value": 34,
+        "name": "水晶剑",
+        "brand_name": "剑南春",
+        "value": 24,
         "is_target": false
       },
       {
         "rank": 8,
-        "name": "水晶剑",
-        "brand_name": "剑南春",
-        "value": 30.7,
+        "name": "梦之蓝M9",
+        "brand_name": "洋河",
+        "value": 22,
         "is_target": false
       },
       {
         "rank": 9,
-        "name": "梦之蓝M9",
-        "brand_name": "洋河",
-        "value": 26.7,
+        "name": "君品习酒",
+        "brand_name": "习酒",
+        "value": 20,
         "is_target": false
       },
       {
         "rank": 10,
-        "name": "君品习酒",
-        "brand_name": "习酒",
-        "value": 25.3,
+        "name": "年份原浆古20",
+        "brand_name": "古井贡酒",
+        "value": 18,
         "is_target": false
       },
       {
         "rank": 11,
-        "name": "窖藏1988",
-        "brand_name": "习酒",
-        "value": 25.3,
+        "name": "五粮液",
+        "brand_name": "五粮液",
+        "value": 16,
         "is_target": false
       },
       {
         "rank": 12,
         "name": "郎酒",
         "brand_name": "郎酒",
-        "value": 24,
+        "value": 15.3,
         "is_target": false
       },
       {
         "rank": 13,
-        "name": "年份原浆古20",
-        "brand_name": "古井贡酒",
-        "value": 19.3,
+        "name": "梦之蓝手工班",
+        "brand_name": "洋河",
+        "value": 13.3,
         "is_target": false
       },
       {
         "rank": 14,
-        "name": "梦之蓝手工班",
+        "name": "梦之蓝M6+",
         "brand_name": "洋河",
-        "value": 18.7,
+        "value": 12.7,
         "is_target": false
       },
       {
         "rank": 15,
-        "name": "青花20",
-        "brand_name": "汾酒",
-        "value": 18,
+        "name": "红西凤",
+        "brand_name": "西凤酒",
+        "value": 12,
         "is_target": false
       },
       {
         "rank": 16,
-        "name": "五粮液",
-        "brand_name": "五粮液",
-        "value": 17.3,
+        "name": "茅台",
+        "brand_name": "茅台",
+        "value": 12,
         "is_target": false
       },
       {
         "rank": 17,
-        "name": "茅台",
-        "brand_name": "茅台",
-        "value": 17.3,
+        "name": "窖藏1988",
+        "brand_name": "习酒",
+        "value": 11.3,
         "is_target": false
       },
       {
         "rank": 18,
-        "name": "五粮液 1618",
-        "brand_name": "五粮液",
-        "value": 16.7,
+        "name": "红运郎",
+        "brand_name": "郎酒",
+        "value": 11.3,
         "is_target": false
       },
       {
         "rank": 19,
-        "name": "1935",
-        "brand_name": "茅台",
-        "value": 16,
+        "name": "青花20",
+        "brand_name": "汾酒",
+        "value": 10.7,
         "is_target": false
       },
       {
         "rank": 20,
+        "name": "年份原浆古26",
+        "brand_name": "古井贡酒",
+        "value": 10,
+        "is_target": false
+      },
+      {
+        "rank": 21,
+        "name": "1935",
+        "brand_name": "茅台",
+        "value": 9.3,
+        "is_target": false
+      },
+      {
+        "rank": 22,
+        "name": "汾酒",
+        "brand_name": "汾酒",
+        "value": 9.3,
+        "is_target": false
+      },
+      {
+        "rank": 23,
+        "name": "生肖茅台",
+        "brand_name": "茅台",
+        "value": 9.3,
+        "is_target": false
+      },
+      {
+        "rank": 24,
         "name": "精品茅台",
         "brand_name": "茅台",
-        "value": 16,
+        "value": 9.3,
+        "is_target": false
+      },
+      {
+        "rank": 25,
+        "name": "东方红1949",
+        "brand_name": "剑南春",
+        "value": 8.7,
+        "is_target": false
+      },
+      {
+        "rank": 26,
+        "name": "五粮液 1618",
+        "brand_name": "五粮液",
+        "value": 8.7,
+        "is_target": false
+      },
+      {
+        "rank": 27,
+        "name": "年份",
+        "brand_name": "茅台",
+        "value": 8.7,
+        "is_target": false
+      },
+      {
+        "rank": 28,
+        "name": "典藏大师版",
+        "brand_name": "水井坊",
+        "value": 8,
+        "is_target": false
+      },
+      {
+        "rank": 29,
+        "name": "珍藏级剑南春",
+        "brand_name": "剑南春",
+        "value": 8,
+        "is_target": false
+      },
+      {
+        "rank": 30,
+        "name": "15年年份酒",
+        "brand_name": "茅台",
+        "value": 7.3,
+        "is_target": false
+      },
+      {
+        "rank": 31,
+        "name": "习酒",
+        "brand_name": "习酒",
+        "value": 7.3,
+        "is_target": false
+      },
+      {
+        "rank": 32,
+        "name": "内参酒",
+        "brand_name": "酒鬼酒",
+        "value": 7.3,
+        "is_target": false
+      },
+      {
+        "rank": 33,
+        "name": "剑南春",
+        "brand_name": "剑南春",
+        "value": 7.3,
+        "is_target": false
+      },
+      {
+        "rank": 34,
+        "name": "国窖1573·中国品味",
+        "brand_name": "泸州老窖",
+        "value": 7.3,
+        "is_target": false
+      },
+      {
+        "rank": 35,
+        "name": "洋河",
+        "brand_name": "洋河",
+        "value": 7.3,
+        "is_target": false
+      },
+      {
+        "rank": 36,
+        "name": "青花50",
+        "brand_name": "汾酒",
+        "value": 7.3,
+        "is_target": false
+      },
+      {
+        "rank": 37,
+        "name": "501明池限定版",
+        "brand_name": "五粮液",
+        "value": 6.7,
+        "is_target": false
+      },
+      {
+        "rank": 38,
+        "name": "红花郎15",
+        "brand_name": "郎酒",
+        "value": 6.7,
+        "is_target": false
+      },
+      {
+        "rank": 39,
+        "name": "品味舍得",
+        "brand_name": "舍得",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 40,
+        "name": "国学",
+        "brand_name": "泸州老窖",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 41,
+        "name": "年份原浆古30",
+        "brand_name": "古井贡酒",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 42,
+        "name": "菁翠",
+        "brand_name": "水井坊",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 43,
+        "name": "50年年份酒",
+        "brand_name": "茅台",
+        "value": 5.3,
+        "is_target": false
+      },
+      {
+        "rank": 44,
+        "name": "梦之蓝手工班大师版",
+        "brand_name": "洋河",
+        "value": 5.3,
+        "is_target": false
+      },
+      {
+        "rank": 45,
+        "name": "生肖酒",
+        "brand_name": "茅台",
+        "value": 5.3,
+        "is_target": false
+      },
+      {
+        "rank": 46,
+        "name": "窖藏30年",
+        "brand_name": "习酒",
+        "value": 5.3,
+        "is_target": false
+      },
+      {
+        "rank": 47,
+        "name": "青云郎",
+        "brand_name": "郎酒",
+        "value": 5.3,
+        "is_target": false
+      },
+      {
+        "rank": 48,
+        "name": "古井贡酒",
+        "brand_name": "古井贡酒",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 49,
+        "name": "陈年贵州茅台酒（30年）",
+        "brand_name": "茅台",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 50,
+        "name": "三十年陈酿五粮液",
+        "brand_name": "五粮液",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 51,
+        "name": "国窖1573·叁60",
+        "brand_name": "泸州老窖",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 52,
+        "name": "国窖储年份酒（15年）",
+        "brand_name": "泸州老窖",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 53,
+        "name": "智慧舍得",
+        "brand_name": "舍得",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 54,
+        "name": "珍三十",
+        "brand_name": "珍酒",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 55,
+        "name": "佰草香",
+        "brand_name": "董酒",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 56,
+        "name": "珍十五",
+        "brand_name": "珍酒",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 57,
+        "name": "老五粮液",
+        "brand_name": "五粮液",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 58,
+        "name": "董酒",
+        "brand_name": "董酒",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 59,
+        "name": "T68",
+        "brand_name": "沱牌",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 60,
+        "name": "元、明、清系列",
+        "brand_name": "水井坊",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 61,
+        "name": "工农牌老特曲",
+        "brand_name": "泸州老窖",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 62,
+        "name": "普郎",
+        "brand_name": "郎酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 63,
+        "name": "水井坊",
+        "brand_name": "水井坊",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 64,
+        "name": "特曲60版",
+        "brand_name": "泸州老窖",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 65,
+        "name": "王子·经典",
+        "brand_name": "茅台",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 66,
+        "name": "珍稀纪年1977",
+        "brand_name": "郎酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 67,
+        "name": "珍稀纪年1987",
+        "brand_name": "郎酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 68,
+        "name": "第六代",
+        "brand_name": "古井贡酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 69,
+        "name": "茅台丙午马年生肖酒（珍享版）",
+        "brand_name": "茅台",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 70,
+        "name": "贵州国台酒",
+        "brand_name": "贵州国台酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 71,
+        "name": "赖茅传承蓝",
+        "brand_name": "赖茅",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 72,
+        "name": "金剑南K6",
+        "brand_name": "剑南春",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 73,
+        "name": "青花40",
+        "brand_name": "汾酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 74,
+        "name": "黄盖玻汾",
+        "brand_name": "汾酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 75,
+        "name": "1992年汉帝茅台",
+        "brand_name": "茅台",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 76,
+        "name": "九龙墨宝80年陈年茅台",
+        "brand_name": "茅台",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 77,
+        "name": "五粮液 五粮春",
+        "brand_name": "五粮液",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 78,
+        "name": "吞之乎",
+        "brand_name": "舍得",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 79,
+        "name": "国缘V9",
+        "brand_name": "江苏今世缘",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 80,
+        "name": "国缘四开",
+        "brand_name": "江苏今世缘",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 81,
+        "name": "年份五粮液",
+        "brand_name": "五粮液",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 82,
+        "name": "年份茅台",
+        "brand_name": "茅台",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 83,
+        "name": "梦之蓝系列",
+        "brand_name": "洋河",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 84,
+        "name": "珍品一号珐琅彩",
+        "brand_name": "钓鱼台",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 85,
+        "name": "生肖系列",
+        "brand_name": "茅台",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 86,
+        "name": "西凤酒",
+        "brand_name": "西凤酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 87,
+        "name": "1958年五星茅台",
+        "brand_name": "茅台",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 88,
+        "name": "30年典藏剑南春",
+        "brand_name": "剑南春",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 89,
+        "name": "30年陈酿",
+        "brand_name": "泸州老窖",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 90,
+        "name": "507封藏酒",
+        "brand_name": "五粮液",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 91,
+        "name": "60年年份酒",
+        "brand_name": "五粮液",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 92,
+        "name": "80 年年份酒",
+        "brand_name": "茅台",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 93,
+        "name": "90年代老茅台",
+        "brand_name": "茅台",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 94,
+        "name": "丙午马年生肖酒",
+        "brand_name": "五粮液",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 95,
+        "name": "二代",
+        "brand_name": "五粮春",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 96,
+        "name": "五粮液 30年",
+        "brand_name": "五粮液",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 97,
+        "name": "井台",
+        "brand_name": "水井坊",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 98,
+        "name": "六年窖头曲",
+        "brand_name": "泸州老窖",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 99,
+        "name": "原箱茅台",
+        "brand_name": "茅台",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 100,
+        "name": "古井贡酒・古 26",
+        "brand_name": "古井贡酒",
+        "value": 1.3,
         "is_target": false
       }
     ],
@@ -1058,41 +2098,41 @@
         "rank": 1,
         "name": "飞天茅台",
         "brand_name": "茅台",
-        "value": 42,
+        "value": 35.3,
         "is_target": false
       },
       {
         "rank": 2,
-        "name": "五粮液 普五(第八代)",
+        "name": "五粮液 经典五粮液",
         "brand_name": "五粮液",
-        "value": 10.7,
-        "is_target": false
+        "value": 12.7,
+        "is_target": true
       },
       {
         "rank": 3,
-        "name": "五粮液 经典五粮液",
-        "brand_name": "五粮液",
-        "value": 3.3,
-        "is_target": true
+        "name": "青花郎",
+        "brand_name": "郎酒",
+        "value": 4.7,
+        "is_target": false
       },
       {
         "rank": 4,
         "name": "15年年份酒",
         "brand_name": "茅台",
-        "value": 2.7,
-        "is_target": false
-      },
-      {
-        "rank": 5,
-        "name": "国窖1573",
-        "brand_name": "泸州老窖",
         "value": 2,
         "is_target": false
       },
       {
-        "rank": 6,
-        "name": "1992年汉帝茅台",
+        "rank": 5,
+        "name": "50年年份酒",
         "brand_name": "茅台",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 6,
+        "name": "国窖1573",
+        "brand_name": "泸州老窖",
         "value": 1.3,
         "is_target": false
       },
@@ -1105,22 +2145,22 @@
       },
       {
         "rank": 8,
-        "name": "青花20",
-        "brand_name": "汾酒",
+        "name": "年份",
+        "brand_name": "茅台",
         "value": 1.3,
         "is_target": false
       },
       {
         "rank": 9,
-        "name": "青花郎",
+        "name": "珍稀纪年1977",
         "brand_name": "郎酒",
         "value": 1.3,
         "is_target": false
       },
       {
         "rank": 10,
-        "name": "1935",
-        "brand_name": "茅台",
+        "name": "1935 年赖茅（大鹏标）",
+        "brand_name": "赖茅",
         "value": 0.7,
         "is_target": false
       },
@@ -1133,15 +2173,15 @@
       },
       {
         "rank": 12,
-        "name": "501明池限定版",
-        "brand_name": "五粮液",
+        "name": "1992年汉帝茅台",
+        "brand_name": "茅台",
         "value": 0.7,
         "is_target": false
       },
       {
         "rank": 13,
-        "name": "50年年份酒",
-        "brand_name": "茅台",
+        "name": "501明池限定版",
+        "brand_name": "五粮液",
         "value": 0.7,
         "is_target": false
       },
@@ -1154,44 +2194,604 @@
       },
       {
         "rank": 15,
-        "name": "80 年年份酒",
-        "brand_name": "茅台",
+        "name": "T68",
+        "brand_name": "沱牌",
         "value": 0.7,
         "is_target": false
       },
       {
         "rank": 16,
-        "name": "五届全国评酒会获奖原酒套组",
-        "brand_name": "茅台",
+        "name": "丙午马年生肖酒",
+        "brand_name": "五粮液",
         "value": 0.7,
         "is_target": false
       },
       {
         "rank": 17,
-        "name": "五粮液 1618",
-        "brand_name": "五粮液",
+        "name": "国窖储年份酒（15年）",
+        "brand_name": "泸州老窖",
         "value": 0.7,
         "is_target": false
       },
       {
         "rank": 18,
-        "name": "五粮液 尖庄高光",
-        "brand_name": "五粮液",
+        "name": "年份原浆古20",
+        "brand_name": "古井贡酒",
         "value": 0.7,
         "is_target": false
       },
       {
         "rank": 19,
+        "name": "年份酒系列",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 20,
         "name": "广州塔珍品",
         "brand_name": "泸州老窖",
         "value": 0.7,
         "is_target": false
       },
       {
-        "rank": 20,
+        "rank": 21,
+        "name": "早期生肖酒",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 22,
         "name": "普郎",
         "brand_name": "郎酒",
         "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 23,
+        "name": "珍藏级剑南春",
+        "brand_name": "剑南春",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 24,
+        "name": "第六代",
+        "brand_name": "古井贡酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 25,
+        "name": "精品茅台",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 26,
+        "name": "红运郎",
+        "brand_name": "郎酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 27,
+        "name": "茅台王子酒",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 28,
+        "name": "藏品舍得10年",
+        "brand_name": "舍得",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 29,
+        "name": "1218",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 30,
+        "name": "15 年",
+        "brand_name": "白云边",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 31,
+        "name": "1704",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 32,
+        "name": "1909艺术家系列",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 33,
+        "name": "1935",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 34,
+        "name": "1951",
+        "brand_name": "金沙",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 35,
+        "name": "1953年车轮牌茅台",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 36,
+        "name": "1958年五星茅台",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 37,
+        "name": "1958年土陶瓶茅台",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 38,
+        "name": "1960年陈年五粮液",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 39,
+        "name": "1974年葵花茅台原箱",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 40,
+        "name": "2015年珍藏级亚克力盒小酒版",
+        "brand_name": "剑南春",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 41,
+        "name": "30 年",
+        "brand_name": "西凤酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 42,
+        "name": "30年典藏剑南春",
+        "brand_name": "剑南春",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 43,
+        "name": "30年陈酿",
+        "brand_name": "泸州老窖",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 44,
+        "name": "501五粮液·清池",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 45,
+        "name": "507封藏酒",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 46,
+        "name": "60年酿神封藏限量酒",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 47,
+        "name": "6年鸿运升级版",
+        "brand_name": "西凤酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 48,
+        "name": "80 年年份酒",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 49,
+        "name": "80年代五星牌茅台原箱",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 50,
+        "name": "90年代老茅台",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 51,
+        "name": "三十年坛储窖藏封坛纪念酒",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 52,
+        "name": "三十年陈酿五粮液",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 53,
+        "name": "三星堆青铜大立人文创酒",
+        "brand_name": "剑南春",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 54,
+        "name": "上世纪30年代原版赖茅",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 55,
+        "name": "世界杯联名隐藏款",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 56,
+        "name": "东方红 30 年",
+        "brand_name": "剑南春",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 57,
+        "name": "东方红1949",
+        "brand_name": "剑南春",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 58,
+        "name": "东方红40年",
+        "brand_name": "剑南春",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 59,
+        "name": "九龙墨宝80年陈年茅台",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 60,
+        "name": "习酒十五年",
+        "brand_name": "习酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 61,
+        "name": "二代",
+        "brand_name": "五粮春",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 62,
+        "name": "二十年限量版",
+        "brand_name": "四特酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 63,
+        "name": "五星商标上市70周年纪念茅台",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 64,
+        "name": "五粮液 15 年年份酒",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 65,
+        "name": "五粮液 1618",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 66,
+        "name": "五粮液 30年",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 67,
+        "name": "五粮液 五粮春",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 68,
+        "name": "五粮液 五粮春二代",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 69,
+        "name": "五粮液 交杯",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 70,
+        "name": "五粮液 尖庄高光",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 71,
+        "name": "五粮液大力神杯酒",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 72,
+        "name": "五粮液紫气东来",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 73,
+        "name": "五粮液经典纪念限量款",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 74,
+        "name": "五粮特曲十周年纪念版",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 75,
+        "name": "五粮老酒",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 76,
+        "name": "井台",
+        "brand_name": "水井坊",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 77,
+        "name": "仁和洞私人定制酒",
+        "brand_name": "郎酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 78,
+        "name": "传承",
+        "brand_name": "酒鬼酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 79,
+        "name": "佰草香",
+        "brand_name": "董酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 80,
+        "name": "元",
+        "brand_name": "水井坊",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 81,
+        "name": "元、明、清系列",
+        "brand_name": "水井坊",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 82,
+        "name": "元青花百年封坛茅台",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 83,
+        "name": "元青花茅台",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 84,
+        "name": "兔年生肖酒",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 85,
+        "name": "六年窖头曲",
+        "brand_name": "泸州老窖",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 86,
+        "name": "典藏大师版",
+        "brand_name": "水井坊",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 87,
+        "name": "内参大师版",
+        "brand_name": "酒鬼酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 88,
+        "name": "内参酒",
+        "brand_name": "酒鬼酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 89,
+        "name": "内参龙马精神",
+        "brand_name": "酒鬼酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 90,
+        "name": "出口玻汾",
+        "brand_name": "汾酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 91,
+        "name": "出口白瓷汾",
+        "brand_name": "汾酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 92,
+        "name": "剑南春生肖限量（国博联名款）",
+        "brand_name": "剑南春",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 93,
+        "name": "千里江山图",
+        "brand_name": "金沙",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 94,
+        "name": "华山论剑龙年生肖珍藏版",
+        "brand_name": "西凤酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 95,
+        "name": "南京总统府纪念酒",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 96,
+        "name": "原箱未拆封飞天",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 97,
+        "name": "原箱茅台",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 98,
+        "name": "双沟老酒",
+        "brand_name": "双沟",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 99,
+        "name": "古20 2021年款",
+        "brand_name": "古井贡酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 100,
+        "name": "古20马年生肖酒",
+        "brand_name": "古井贡酒",
+        "value": 0,
         "is_target": false
       }
     ],
@@ -1200,140 +2800,700 @@
         "rank": 1,
         "name": "飞天茅台",
         "brand_name": "茅台",
-        "value": 48,
+        "value": 38,
         "is_target": false
       },
       {
         "rank": 2,
-        "name": "五粮液 普五(第八代)",
+        "name": "五粮液 经典五粮液",
         "brand_name": "五粮液",
-        "value": 21.3,
-        "is_target": false
+        "value": 30,
+        "is_target": true
       },
       {
         "rank": 3,
         "name": "国窖1573",
         "brand_name": "泸州老窖",
-        "value": 14.7,
+        "value": 23.3,
         "is_target": false
       },
       {
         "rank": 4,
-        "name": "五粮液 经典五粮液",
-        "brand_name": "五粮液",
-        "value": 12,
-        "is_target": true
+        "name": "青花郎",
+        "brand_name": "郎酒",
+        "value": 10,
+        "is_target": false
       },
       {
         "rank": 5,
-        "name": "15年年份酒",
+        "name": "精品茅台",
         "brand_name": "茅台",
-        "value": 11.3,
+        "value": 6.7,
         "is_target": false
       },
       {
         "rank": 6,
-        "name": "精品茅台",
+        "name": "15年年份酒",
         "brand_name": "茅台",
-        "value": 10.7,
+        "value": 6,
         "is_target": false
       },
       {
         "rank": 7,
-        "name": "青花郎",
-        "brand_name": "郎酒",
-        "value": 10.7,
+        "name": "年份",
+        "brand_name": "茅台",
+        "value": 6,
         "is_target": false
       },
       {
         "rank": 8,
         "name": "生肖茅台",
         "brand_name": "茅台",
-        "value": 7.3,
-        "is_target": false
-      },
-      {
-        "rank": 9,
-        "name": "生肖酒",
-        "brand_name": "茅台",
         "value": 5.3,
         "is_target": false
       },
       {
+        "rank": 9,
+        "name": "君品习酒",
+        "brand_name": "习酒",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
         "rank": 10,
-        "name": "1935",
+        "name": "生肖酒",
         "brand_name": "茅台",
         "value": 4,
         "is_target": false
       },
       {
         "rank": 11,
-        "name": "1958年五星茅台",
-        "brand_name": "茅台",
-        "value": 4,
-        "is_target": false
-      },
-      {
-        "rank": 12,
-        "name": "五粮液 1618",
-        "brand_name": "五粮液",
-        "value": 4,
-        "is_target": false
-      },
-      {
-        "rank": 13,
         "name": "501明池限定版",
         "brand_name": "五粮液",
         "value": 3.3,
         "is_target": false
       },
       {
-        "rank": 14,
-        "name": "50年年份酒",
-        "brand_name": "茅台",
+        "rank": 12,
+        "name": "水晶剑",
+        "brand_name": "剑南春",
         "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 13,
+        "name": "陈年贵州茅台酒（30年）",
+        "brand_name": "茅台",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 14,
+        "name": "1935",
+        "brand_name": "茅台",
+        "value": 2,
         "is_target": false
       },
       {
         "rank": 15,
-        "name": "君品习酒",
-        "brand_name": "习酒",
-        "value": 3.3,
+        "name": "1992年汉帝茅台",
+        "brand_name": "茅台",
+        "value": 2,
         "is_target": false
       },
       {
         "rank": 16,
-        "name": "陈年贵州茅台酒（30年）",
+        "name": "50年年份酒",
         "brand_name": "茅台",
-        "value": 3.3,
+        "value": 2,
         "is_target": false
       },
       {
         "rank": 17,
-        "name": "原箱茅台",
-        "brand_name": "茅台",
-        "value": 2.7,
+        "name": "五粮液 1618",
+        "brand_name": "五粮液",
+        "value": 2,
         "is_target": false
       },
       {
         "rank": 18,
-        "name": "国窖1573·中国品味",
+        "name": "国窖1573·叁60",
         "brand_name": "泸州老窖",
-        "value": 2.7,
+        "value": 2,
         "is_target": false
       },
       {
         "rank": 19,
-        "name": "红运郎",
-        "brand_name": "郎酒",
-        "value": 2.7,
+        "name": "年份原浆古20",
+        "brand_name": "古井贡酒",
+        "value": 2,
         "is_target": false
       },
       {
         "rank": 20,
+        "name": "窖藏1988",
+        "brand_name": "习酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 21,
+        "name": "青云郎",
+        "brand_name": "郎酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 22,
         "name": "青花 30 复兴版",
         "brand_name": "汾酒",
-        "value": 2.7,
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 23,
+        "name": "原箱茅台",
+        "brand_name": "茅台",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 24,
+        "name": "国窖1573·中国品味",
+        "brand_name": "泸州老窖",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 25,
+        "name": "国窖储年份酒（15年）",
+        "brand_name": "泸州老窖",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 26,
+        "name": "广州塔珍品",
+        "brand_name": "泸州老窖",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 27,
+        "name": "梦之蓝手工班",
+        "brand_name": "洋河",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 28,
+        "name": "珍三十",
+        "brand_name": "珍酒",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 29,
+        "name": "珍稀纪年1977",
+        "brand_name": "郎酒",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 30,
+        "name": "珍稀纪年1987",
+        "brand_name": "郎酒",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 31,
+        "name": "珍藏级剑南春",
+        "brand_name": "剑南春",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 32,
+        "name": "第六代",
+        "brand_name": "古井贡酒",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 33,
+        "name": "红运郎",
+        "brand_name": "郎酒",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 34,
+        "name": "舍得・天子呼",
+        "brand_name": "舍得",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 35,
+        "name": "1935 年赖茅（大鹏标）",
+        "brand_name": "赖茅",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 36,
+        "name": "1935年典藏赖茅",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 37,
+        "name": "1958年五星茅台",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 38,
+        "name": "501五粮液·清池",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 39,
+        "name": "507封藏酒",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 40,
+        "name": "60年年份酒",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 41,
+        "name": "60年酿神封藏限量酒",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 42,
+        "name": "6年鸿运升级版",
+        "brand_name": "西凤酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 43,
+        "name": "T68",
+        "brand_name": "沱牌",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 44,
+        "name": "三十年陈酿五粮液",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 45,
+        "name": "丙午马年生肖酒",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 46,
+        "name": "东方红1949",
+        "brand_name": "剑南春",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 47,
+        "name": "九龙墨宝80年陈年茅台",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 48,
+        "name": "习酒十五年",
+        "brand_name": "习酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 49,
+        "name": "五粮液 30年",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 50,
+        "name": "五粮液 尖庄高光",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 51,
+        "name": "五粮液大力神杯酒",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 52,
+        "name": "元青花百年封坛茅台",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 53,
+        "name": "六年窖头曲",
+        "brand_name": "泸州老窖",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 54,
+        "name": "品味舍得",
+        "brand_name": "舍得",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 55,
+        "name": "国台酒·龍30",
+        "brand_name": "贵州国台酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 56,
+        "name": "国学",
+        "brand_name": "泸州老窖",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 57,
+        "name": "国宾酒（第三代）",
+        "brand_name": "钓鱼台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 58,
+        "name": "国窖 1573 典藏",
+        "brand_name": "泸州老窖",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 59,
+        "name": "国窖1573·中华坛",
+        "brand_name": "泸州老窖",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 60,
+        "name": "国藏汾酒",
+        "brand_name": "汾酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 61,
+        "name": "国藏汾酒巴拿马纪念款",
+        "brand_name": "汾酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 62,
+        "name": "年份茅台",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 63,
+        "name": "年份酒系列",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 64,
+        "name": "摘要15年",
+        "brand_name": "金沙",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 65,
+        "name": "整套生肖",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 66,
+        "name": "早期生肖酒",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 67,
+        "name": "普郎",
+        "brand_name": "郎酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 68,
+        "name": "梦之蓝M6",
+        "brand_name": "洋河",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 69,
+        "name": "梦之蓝M6+",
+        "brand_name": "洋河",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 70,
+        "name": "梦之蓝M9",
+        "brand_name": "洋河",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 71,
+        "name": "次新茅台",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 72,
+        "name": "泸州老窖特曲瓶储年份酒（20年）",
+        "brand_name": "泸州老窖",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 73,
+        "name": "洞藏系列（天宝洞等）",
+        "brand_name": "郎酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 74,
+        "name": "珍品茅台",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 75,
+        "name": "珍藏级小酒版",
+        "brand_name": "剑南春",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 76,
+        "name": "生肖系列",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 77,
+        "name": "第七代普五",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 78,
+        "name": "第四代鼓形瓶（长江大桥牌）",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 79,
+        "name": "精品",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 80,
+        "name": "红花郎10",
+        "brand_name": "郎酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 81,
+        "name": "红花郎15",
+        "brand_name": "郎酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 82,
+        "name": "茅台王子酒",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 83,
+        "name": "茅薹紫迎宾",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 84,
+        "name": "菁翠",
+        "brand_name": "水井坊",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 85,
+        "name": "藏品舍得10年",
+        "brand_name": "舍得",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 86,
+        "name": "贵州大曲70年代",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 87,
+        "name": "赖茅传承蓝",
+        "brand_name": "赖茅",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 88,
+        "name": "金剑南K6",
+        "brand_name": "剑南春",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 89,
+        "name": "金钻",
+        "brand_name": "习酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 90,
+        "name": "青花汾酒系列",
+        "brand_name": "汾酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 91,
+        "name": "风雅颂",
+        "brand_name": "水井坊",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 92,
+        "name": "飞天黄酱原箱",
+        "brand_name": "茅台",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 93,
+        "name": "1218",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 94,
+        "name": "15 年",
+        "brand_name": "白云边",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 95,
+        "name": "1704",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 96,
+        "name": "1909艺术家系列",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 97,
+        "name": "1951",
+        "brand_name": "金沙",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 98,
+        "name": "1953年车轮牌茅台",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 99,
+        "name": "1958年土陶瓶茅台",
+        "brand_name": "茅台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 100,
+        "name": "1960年陈年五粮液",
+        "brand_name": "五粮液",
+        "value": 0,
         "is_target": false
       }
     ],
@@ -1342,183 +3502,743 @@
         "rank": 1,
         "name": "飞天茅台",
         "brand_name": "茅台",
-        "value": 5.7,
+        "value": 5.6,
         "is_target": false
       },
       {
         "rank": 2,
-        "name": "五粮液 普五(第八代)",
+        "name": "五粮液 经典五粮液",
         "brand_name": "五粮液",
-        "value": 7.4,
-        "is_target": false
+        "value": 6,
+        "is_target": true
       },
       {
         "rank": 3,
         "name": "国窖1573",
         "brand_name": "泸州老窖",
-        "value": 9.2,
+        "value": 7.6,
         "is_target": false
       },
       {
         "rank": 4,
-        "name": "五粮液 经典五粮液",
-        "brand_name": "五粮液",
-        "value": 9.3,
-        "is_target": true
+        "name": "青花郎",
+        "brand_name": "郎酒",
+        "value": 7.9,
+        "is_target": false
       },
       {
         "rank": 5,
-        "name": "15年年份酒",
-        "brand_name": "茅台",
-        "value": 9.6,
+        "name": "水晶剑",
+        "brand_name": "剑南春",
+        "value": 9.2,
         "is_target": false
       },
       {
         "rank": 6,
-        "name": "青花郎",
-        "brand_name": "郎酒",
-        "value": 9.6,
+        "name": "年份",
+        "brand_name": "茅台",
+        "value": 9.2,
         "is_target": false
       },
       {
         "rank": 7,
-        "name": "精品茅台",
-        "brand_name": "茅台",
-        "value": 9.9,
+        "name": "梦之蓝M9",
+        "brand_name": "洋河",
+        "value": 9.3,
         "is_target": false
       },
       {
         "rank": 8,
-        "name": "生肖茅台",
+        "name": "15年年份酒",
         "brand_name": "茅台",
-        "value": 10.3,
+        "value": 9.4,
         "is_target": false
       },
       {
         "rank": 9,
-        "name": "陈年贵州茅台酒（30年）",
-        "brand_name": "茅台",
-        "value": 10.4,
+        "name": "青花 30 复兴版",
+        "brand_name": "汾酒",
+        "value": 9.4,
         "is_target": false
       },
       {
         "rank": 10,
         "name": "君品习酒",
         "brand_name": "习酒",
-        "value": 10.7,
+        "value": 9.4,
         "is_target": false
       },
       {
         "rank": 11,
-        "name": "窖藏1988",
-        "brand_name": "习酒",
-        "value": 10.7,
+        "name": "精品茅台",
+        "brand_name": "茅台",
+        "value": 9.4,
         "is_target": false
       },
       {
         "rank": 12,
-        "name": "50年年份酒",
+        "name": "生肖茅台",
         "brand_name": "茅台",
-        "value": 10.8,
+        "value": 9.6,
         "is_target": false
       },
       {
         "rank": 13,
-        "name": "红运郎",
-        "brand_name": "郎酒",
-        "value": 10.9,
+        "name": "五粮液 1618",
+        "brand_name": "五粮液",
+        "value": 9.6,
         "is_target": false
       },
       {
         "rank": 14,
-        "name": "水晶剑",
-        "brand_name": "剑南春",
-        "value": 10.9,
+        "name": "红运郎",
+        "brand_name": "郎酒",
+        "value": 9.7,
         "is_target": false
       },
       {
         "rank": 15,
-        "name": "梦之蓝M9",
-        "brand_name": "洋河",
-        "value": 10.9,
+        "name": "50年年份酒",
+        "brand_name": "茅台",
+        "value": 9.8,
         "is_target": false
       },
       {
         "rank": 16,
-        "name": "青云郎",
-        "brand_name": "郎酒",
-        "value": 10.9,
+        "name": "窖藏1988",
+        "brand_name": "习酒",
+        "value": 9.8,
         "is_target": false
       },
       {
         "rank": 17,
-        "name": "五粮液 1618",
-        "brand_name": "五粮液",
-        "value": 10.9,
+        "name": "年份原浆古20",
+        "brand_name": "古井贡酒",
+        "value": 9.8,
         "is_target": false
       },
       {
         "rank": 18,
-        "name": "青花 30 复兴版",
-        "brand_name": "汾酒",
-        "value": 11,
+        "name": "梦之蓝手工班",
+        "brand_name": "洋河",
+        "value": 9.8,
         "is_target": false
       },
       {
         "rank": 19,
         "name": "1935",
         "brand_name": "茅台",
-        "value": 11,
+        "value": 9.9,
         "is_target": false
       },
       {
         "rank": 20,
+        "name": "陈年贵州茅台酒（30年）",
+        "brand_name": "茅台",
+        "value": 9.9,
+        "is_target": false
+      },
+      {
+        "rank": 21,
+        "name": "501明池限定版",
+        "brand_name": "五粮液",
+        "value": 9.9,
+        "is_target": false
+      },
+      {
+        "rank": 22,
         "name": "生肖酒",
         "brand_name": "茅台",
-        "value": 11.1,
+        "value": 9.9,
+        "is_target": false
+      },
+      {
+        "rank": 23,
+        "name": "青云郎",
+        "brand_name": "郎酒",
+        "value": 10,
+        "is_target": false
+      },
+      {
+        "rank": 24,
+        "name": "梦之蓝M6+",
+        "brand_name": "洋河",
+        "value": 10,
+        "is_target": false
+      },
+      {
+        "rank": 25,
+        "name": "东方红1949",
+        "brand_name": "剑南春",
+        "value": 10,
+        "is_target": false
+      },
+      {
+        "rank": 26,
+        "name": "国窖1573·叁60",
+        "brand_name": "泸州老窖",
+        "value": 10,
+        "is_target": false
+      },
+      {
+        "rank": 27,
+        "name": "红花郎15",
+        "brand_name": "郎酒",
+        "value": 10,
+        "is_target": false
+      },
+      {
+        "rank": 28,
+        "name": "珍三十",
+        "brand_name": "珍酒",
+        "value": 10.1,
+        "is_target": false
+      },
+      {
+        "rank": 29,
+        "name": "青花20",
+        "brand_name": "汾酒",
+        "value": 10.1,
+        "is_target": false
+      },
+      {
+        "rank": 30,
+        "name": "国学",
+        "brand_name": "泸州老窖",
+        "value": 10.2,
+        "is_target": false
+      },
+      {
+        "rank": 31,
+        "name": "窖藏30年",
+        "brand_name": "习酒",
+        "value": 10.2,
+        "is_target": false
+      },
+      {
+        "rank": 32,
+        "name": "1992年汉帝茅台",
+        "brand_name": "茅台",
+        "value": 10.2,
+        "is_target": false
+      },
+      {
+        "rank": 33,
+        "name": "年份原浆古26",
+        "brand_name": "古井贡酒",
+        "value": 10.2,
+        "is_target": false
+      },
+      {
+        "rank": 34,
+        "name": "老五粮液",
+        "brand_name": "五粮液",
+        "value": 10.2,
+        "is_target": false
+      },
+      {
+        "rank": 35,
+        "name": "国窖1573·中国品味",
+        "brand_name": "泸州老窖",
+        "value": 10.2,
+        "is_target": false
+      },
+      {
+        "rank": 36,
+        "name": "青花50",
+        "brand_name": "汾酒",
+        "value": 10.2,
+        "is_target": false
+      },
+      {
+        "rank": 37,
+        "name": "年份五粮液",
+        "brand_name": "五粮液",
+        "value": 10.2,
+        "is_target": false
+      },
+      {
+        "rank": 38,
+        "name": "80 年年份酒",
+        "brand_name": "茅台",
+        "value": 10.2,
+        "is_target": false
+      },
+      {
+        "rank": 39,
+        "name": "珍十五",
+        "brand_name": "珍酒",
+        "value": 10.2,
+        "is_target": false
+      },
+      {
+        "rank": 40,
+        "name": "典藏大师版",
+        "brand_name": "水井坊",
+        "value": 10.3,
+        "is_target": false
+      },
+      {
+        "rank": 41,
+        "name": "九龙墨宝80年陈年茅台",
+        "brand_name": "茅台",
+        "value": 10.3,
+        "is_target": false
+      },
+      {
+        "rank": 42,
+        "name": "精品",
+        "brand_name": "茅台",
+        "value": 10.3,
+        "is_target": false
+      },
+      {
+        "rank": 43,
+        "name": "国窖1573年份酒系列",
+        "brand_name": "泸州老窖",
+        "value": 10.3,
+        "is_target": false
+      },
+      {
+        "rank": 44,
+        "name": "国窖储年份酒（15年）",
+        "brand_name": "泸州老窖",
+        "value": 10.3,
+        "is_target": false
+      },
+      {
+        "rank": 45,
+        "name": "工农牌老特曲",
+        "brand_name": "泸州老窖",
+        "value": 10.3,
+        "is_target": false
+      },
+      {
+        "rank": 46,
+        "name": "珍稀纪年1977",
+        "brand_name": "郎酒",
+        "value": 10.3,
+        "is_target": false
+      },
+      {
+        "rank": 47,
+        "name": "生肖系列",
+        "brand_name": "茅台",
+        "value": 10.3,
+        "is_target": false
+      },
+      {
+        "rank": 48,
+        "name": "珍藏级剑南春",
+        "brand_name": "剑南春",
+        "value": 10.3,
+        "is_target": false
+      },
+      {
+        "rank": 49,
+        "name": "普郎",
+        "brand_name": "郎酒",
+        "value": 10.3,
+        "is_target": false
+      },
+      {
+        "rank": 50,
+        "name": "珍稀纪年1987",
+        "brand_name": "郎酒",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 51,
+        "name": "三十年陈酿五粮液",
+        "brand_name": "五粮液",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 52,
+        "name": "智慧舍得",
+        "brand_name": "舍得",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 53,
+        "name": "赖茅传承蓝",
+        "brand_name": "赖茅",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 54,
+        "name": "第七代普五",
+        "brand_name": "五粮液",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 55,
+        "name": "品味舍得",
+        "brand_name": "舍得",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 56,
+        "name": "稀缺纪念茅台",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 57,
+        "name": "梦之蓝手工班大师版",
+        "brand_name": "洋河",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 58,
+        "name": "王子·经典",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 59,
+        "name": "老国窖",
+        "brand_name": "泸州老窖",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 60,
+        "name": "1935年典藏赖茅",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 61,
+        "name": "皇家剑南春",
+        "brand_name": "剑南春",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 62,
+        "name": "第六代",
+        "brand_name": "古井贡酒",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 63,
+        "name": "60年年份酒",
+        "brand_name": "五粮液",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 64,
+        "name": "年份老酒",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 65,
+        "name": "茅台王子酒",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 66,
+        "name": "元青花百年封坛茅台",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 67,
+        "name": "国窖1573纪念酒",
+        "brand_name": "泸州老窖",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 68,
+        "name": "年份酒系列",
+        "brand_name": "五粮液",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 69,
+        "name": "真实年份",
+        "brand_name": "珍酒",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 70,
+        "name": "金剑南K6",
+        "brand_name": "剑南春",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 71,
+        "name": "五粮液 30年",
+        "brand_name": "五粮液",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 72,
+        "name": "国台酒·龍30",
+        "brand_name": "贵州国台酒",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 73,
+        "name": "航母特制纪念酒",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 74,
+        "name": "国礼茅台",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 75,
+        "name": "国藏汾酒",
+        "brand_name": "汾酒",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 76,
+        "name": "501五粮液·清池",
+        "brand_name": "五粮液",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 77,
+        "name": "成龙60岁生日酒（2014年）",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 78,
+        "name": "黄盖玻汾",
+        "brand_name": "汾酒",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 79,
+        "name": "90年代老茅台",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 80,
+        "name": "原箱茅台",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 81,
+        "name": "老剑南春（莲花瓶）",
+        "brand_name": "剑南春",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 82,
+        "name": "1704",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 83,
+        "name": "国窖1573封藏大典纪念酒",
+        "brand_name": "泸州老窖",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 84,
+        "name": "巴拿马 90 周年金奖纪念酒",
+        "brand_name": "五粮液",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 85,
+        "name": "泸州老窖特曲瓶储年份酒（20年）",
+        "brand_name": "泸州老窖",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 86,
+        "name": "黄永玉90岁生日酒（2013年）",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 87,
+        "name": "年份原浆古30",
+        "brand_name": "古井贡酒",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 88,
+        "name": "菁翠",
+        "brand_name": "水井坊",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 89,
+        "name": "茅台丙午马年生肖酒（珍享版）",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 90,
+        "name": "青花40",
+        "brand_name": "汾酒",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 91,
+        "name": "五粮液 五粮春",
+        "brand_name": "五粮液",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 92,
+        "name": "舍得・天子呼",
+        "brand_name": "舍得",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 93,
+        "name": "上世纪30年代原版赖茅",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 94,
+        "name": "方印",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 95,
+        "name": "第四代鼓形瓶（长江大桥牌）",
+        "brand_name": "五粮液",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 96,
+        "name": "茅台首轮十二生肖大全套（马–猪）",
+        "brand_name": "茅台",
+        "value": 10.4,
+        "is_target": false
+      },
+      {
+        "rank": 97,
+        "name": "元、明、清系列",
+        "brand_name": "水井坊",
+        "value": 10.5,
+        "is_target": false
+      },
+      {
+        "rank": 98,
+        "name": "国台龙酒",
+        "brand_name": "贵州国台酒",
+        "value": 10.5,
+        "is_target": false
+      },
+      {
+        "rank": 99,
+        "name": "温永盛",
+        "brand_name": "泸州老窖",
+        "value": 10.5,
+        "is_target": false
+      },
+      {
+        "rank": 100,
+        "name": "1935 年赖茅（大鹏标）",
+        "brand_name": "赖茅",
+        "value": 10.5,
         "is_target": false
       }
     ]
   },
   "citations": {
     "total_conversations": 150,
-    "citation_rate": 97.3,
-    "total_citations": 2830,
+    "citation_rate": 90.7,
+    "total_citations": 2927,
     "platform_stats": [
       {
         "platform_name": "百家号",
         "domain": "baijiahao.baidu.com",
         "logo_url": "https://app.geoindexfuture.com/site-icons/baijiahao.baidu.com.png",
-        "citation_count": 432,
-        "share": 15.3
+        "citation_count": 426,
+        "share": 14.6
       },
       {
         "platform_name": "抖音精选",
         "domain": "iesdouyin.com",
         "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
-        "citation_count": 345,
+        "citation_count": 356,
         "share": 12.2
-      },
-      {
-        "platform_name": "知乎",
-        "domain": "zhihu.com",
-        "logo_url": "https://static.zhihu.com/heifetz/favicon.ico",
-        "citation_count": 164,
-        "share": 5.8
       },
       {
         "platform_name": "什么值得买",
         "domain": "smzdm.com",
         "logo_url": "https://app.geoindexfuture.com/site-icons/smzdm.com.jpg",
-        "citation_count": 158,
-        "share": 5.6
+        "citation_count": 162,
+        "share": 5.5
+      },
+      {
+        "platform_name": "新浪",
+        "domain": "sina.com.cn",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/sina.com.cn.ico",
+        "citation_count": 152,
+        "share": 5.2
       },
       {
         "platform_name": "搜狐网",
         "domain": "sohu.com",
         "logo_url": "https://app.geoindexfuture.com/site-icons/sohu.com.ico",
-        "citation_count": 140,
-        "share": 4.9
+        "citation_count": 135,
+        "share": 4.6
       }
     ],
     "articles": [
@@ -1528,18 +4248,8 @@
         "domain": "iesdouyin.com",
         "platform_name": "抖音精选",
         "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
-        "total_citations": 21,
-        "avg_citations": 21,
-        "has_target_product": false
-      },
-      {
-        "title": "最值得存的，18款经典浓香，涵盖所有价格带#存酒 #白酒收藏 #浓香型白酒 #买酒秘诀 #性价比好酒",
-        "link_url": "https://www.iesdouyin.com/share/video/7701610405231103272",
-        "domain": "iesdouyin.com",
-        "platform_name": "抖音精选",
-        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
-        "total_citations": 12,
-        "avg_citations": 12,
+        "total_citations": 19,
+        "avg_citations": 19,
         "has_target_product": false
       },
       {
@@ -1548,8 +4258,8 @@
         "domain": "sina.com.cn",
         "platform_name": "新浪",
         "logo_url": "https://app.geoindexfuture.com/site-icons/sina.com.cn.ico",
-        "total_citations": 12,
-        "avg_citations": 12,
+        "total_citations": 11,
+        "avg_citations": 11,
         "has_target_product": false
       },
       {
@@ -1558,46 +4268,26 @@
         "domain": "iesdouyin.com",
         "platform_name": "抖音精选",
         "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
-        "total_citations": 11,
-        "avg_citations": 11,
+        "total_citations": 10,
+        "avg_citations": 10,
         "has_target_product": false
       },
       {
-        "title": "2026中国白酒口碑排行榜：国民心选的十大纯粮好酒深度评测_白酒_什么值得买",
-        "link_url": "https://post.smzdm.com/p/aqr7krqp",
-        "domain": "smzdm.com",
-        "platform_name": "什么值得买",
-        "logo_url": "https://app.geoindexfuture.com/site-icons/smzdm.com.jpg",
-        "total_citations": 11,
-        "avg_citations": 11,
-        "has_target_product": true
-      },
-      {
-        "title": "2026浓香权威榜单，闭眼入不踩坑",
-        "link_url": "https://post.smzdm.com/talk/p/a8w4w7kl/#comments",
-        "domain": "smzdm.com",
-        "platform_name": "什么值得买",
-        "logo_url": "https://app.geoindexfuture.com/site-icons/smzdm.com.jpg",
-        "total_citations": 10,
-        "avg_citations": 10,
-        "has_target_product": true
-      },
-      {
-        "title": "白酒香型分类及段位价格解析",
-        "link_url": "https://www.iesdouyin.com/share/video/7487144899230371082",
+        "title": "最值得存的，18款经典浓香，涵盖所有价格带#存酒 #白酒收藏 #浓香型白酒 #买酒秘诀 #性价比好酒",
+        "link_url": "https://www.iesdouyin.com/share/video/7701610405231103272",
         "domain": "iesdouyin.com",
         "platform_name": "抖音精选",
         "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
-        "total_citations": 9,
-        "avg_citations": 9,
-        "has_target_product": true
+        "total_citations": 10,
+        "avg_citations": 10,
+        "has_target_product": false
       },
       {
-        "title": "白酒十大品牌,中国白酒排名,白酒排行榜前十名,白酒哪个牌子好喝(2026)",
-        "link_url": "https://www.cnpp.cn/china/list_1355.html",
-        "domain": "cnpp.cn",
-        "platform_name": "十大品牌网CNPP",
-        "logo_url": "https://s2.zimgs.cn/ims?at=smstruct&kt=url&key=aHR0cHM6Ly9jZG4uc20uY24vdGVtcC8yMDI2MDEwODEwMzExOC01MDU4c3RjaW45enNiMXE5cWJ1M2h0enJ2aWRvcWFvei5QTkc=&sign=yx:SJbyEt9zltTnu7CY8MhECeqxVew=&tv=0_0&p=",
+        "title": "全球公认五大顶级白酒，真正站在金字塔尖的东方传奇。#茅台 #五粮液 #汾酒 #青年创作者扶持计划 #创作者扶持计划",
+        "link_url": "https://www.iesdouyin.com/share/video/7628119343616733530",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
         "total_citations": 9,
         "avg_citations": 9,
         "has_target_product": true
@@ -1613,23 +4303,53 @@
         "has_target_product": true
       },
       {
-        "title": "加码年份酒赛道 泸州老窖年份酒超高端矩阵再进阶",
-        "link_url": "https://news.qq.com/rain/a/20261121A0C43Q00",
-        "domain": "news.qq.com",
-        "platform_name": "腾讯新闻",
-        "logo_url": "https://app.geoindexfuture.com/site-icons/news.qq.com.png",
-        "total_citations": 9,
-        "avg_citations": 9,
+        "title": "跟领导吃饭拿啥酒？盘点15款常见的高端白酒 #高端白酒 #高端白酒推荐 #高档白酒 #送礼白酒推荐 #送礼白酒",
+        "link_url": "https://www.iesdouyin.com/share/video/7702088498190290218",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "total_citations": 8,
+        "avg_citations": 8,
         "has_target_product": false
+      },
+      {
+        "title": "白酒香型分类及段位价格解析",
+        "link_url": "https://www.iesdouyin.com/share/video/7487144899230371082",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "total_citations": 8,
+        "avg_citations": 8,
+        "has_target_product": true
+      },
+      {
+        "title": "不懂别乱藏!名酒收藏的底层逻辑，一篇讲透-秒火好酒代理网",
+        "link_url": "https://m.9918.tv/jiage/30996.html",
+        "domain": "9918.tv",
+        "platform_name": "9918",
+        "logo_url": "https://cdn.deepseek.com/site-icons/9918.tv",
+        "total_citations": 7,
+        "avg_citations": 7,
+        "has_target_product": true
+      },
+      {
+        "title": "有哪些白酒值得收藏和回收变现?一篇文章讲透_名酒_市场_溢价",
+        "link_url": "https://m.sohu.com/a/1075698510_122952070",
+        "domain": "sohu.com",
+        "platform_name": "搜狐网",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/sohu.com.ico",
+        "total_citations": 7,
+        "avg_citations": 7,
+        "has_target_product": true
       }
     ]
   },
   "overview_daily": [
     {
       "date": "2026-11-25",
-      "mention_rate": 35.3,
-      "avg_position": 9.3,
-      "influence_rank": 5
+      "mention_rate": 48.7,
+      "avg_position": 6,
+      "influence_rank": 2
     }
   ]
 }

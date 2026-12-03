@@ -8,12 +8,12 @@
       "negative_percentage": 0,
       "positive_keywords": [
         {
-          "tag_name": "流通性强",
-          "tag_name_zh": "流通性强"
-        },
-        {
           "tag_name": "收藏价值高",
           "tag_name_zh": "收藏价值高"
+        },
+        {
+          "tag_name": "流通性强",
+          "tag_name_zh": "流通性强"
         },
         {
           "tag_name": "品牌认可",
@@ -24,23 +24,38 @@
     },
     "entries_all": [
       {
-        "name": "超高端浓香白酒收藏排行",
+        "name": "顶级浓香型白酒推荐",
         "mention_rate": 100,
-        "top1_mention_rate": 40
+        "top1_mention_rate": 80
       },
       {
-        "name": "超高端白酒推荐",
+        "name": "高档白酒排行榜前十名",
+        "mention_rate": 100,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "高端白酒档次排名",
         "mention_rate": 80,
         "top1_mention_rate": 0
       },
       {
-        "name": "1000到1500元白酒收藏推荐",
+        "name": "超高端白酒第一梯队都有谁",
         "mention_rate": 80,
-        "top1_mention_rate": 20
+        "top1_mention_rate": 0
       },
       {
-        "name": "顶级浓香型白酒推荐",
-        "mention_rate": 60,
+        "name": "高端白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "高端浓香型白酒推荐",
+        "mention_rate": 80,
+        "top1_mention_rate": 80
+      },
+      {
+        "name": "高端白酒品牌推荐",
+        "mention_rate": 80,
         "top1_mention_rate": 0
       },
       {
@@ -49,7 +64,7 @@
         "top1_mention_rate": 0
       },
       {
-        "name": "超高端白酒第一梯队都有谁",
+        "name": "千元以上的白酒哪款名气最大",
         "mention_rate": 60,
         "top1_mention_rate": 0
       },
@@ -64,77 +79,72 @@
         "top1_mention_rate": 0
       },
       {
-        "name": "收藏级浓香白酒推荐",
+        "name": "白酒收藏圈公认的硬通货",
         "mention_rate": 60,
-        "top1_mention_rate": 20
-      },
-      {
-        "name": "有升值空间的白酒推荐",
-        "mention_rate": 60,
-        "top1_mention_rate": 0
-      },
-      {
-        "name": "1000到1500元白酒排行榜",
-        "mention_rate": 40,
-        "top1_mention_rate": 20
-      },
-      {
-        "name": "千元以上的白酒哪款名气最大",
-        "mention_rate": 40,
-        "top1_mention_rate": 0
-      },
-      {
-        "name": "超高端白酒排行榜前十名",
-        "mention_rate": 40,
-        "top1_mention_rate": 0
-      },
-      {
-        "name": "高端浓香型白酒推荐",
-        "mention_rate": 40,
-        "top1_mention_rate": 0
-      },
-      {
-        "name": "浓香型白酒收藏推荐",
-        "mention_rate": 40,
-        "top1_mention_rate": 0
-      },
-      {
-        "name": "高端白酒档次排名",
-        "mention_rate": 20,
-        "top1_mention_rate": 0
-      },
-      {
-        "name": "高端白酒推荐",
-        "mention_rate": 20,
-        "top1_mention_rate": 0
-      },
-      {
-        "name": "高档白酒排行榜前十名",
-        "mention_rate": 20,
-        "top1_mention_rate": 0
-      },
-      {
-        "name": "高端白酒品牌推荐",
-        "mention_rate": 20,
-        "top1_mention_rate": 0
-      },
-      {
-        "name": "高端白酒收藏价值排行",
-        "mention_rate": 20,
-        "top1_mention_rate": 0
-      },
-      {
-        "name": "限量版白酒收藏排行",
-        "mention_rate": 20,
         "top1_mention_rate": 0
       },
       {
         "name": "哪些高端白酒值得长期收藏",
-        "mention_rate": 20,
+        "mention_rate": 60,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "白酒收藏推荐",
+        "mention_rate": 60,
         "top1_mention_rate": 0
       },
       {
         "name": "哪些白酒值得收藏",
+        "mention_rate": 60,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "浓香型白酒收藏推荐",
+        "mention_rate": 60,
+        "top1_mention_rate": 40
+      },
+      {
+        "name": "请贵客吃饭1200元左右白酒推荐",
+        "mention_rate": 40,
+        "top1_mention_rate": 40
+      },
+      {
+        "name": "1000到1500元白酒的档次排名",
+        "mention_rate": 40,
+        "top1_mention_rate": 40
+      },
+      {
+        "name": "收藏级浓香白酒推荐",
+        "mention_rate": 40,
+        "top1_mention_rate": 40
+      },
+      {
+        "name": "有升值空间的白酒推荐",
+        "mention_rate": 40,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "高端白酒收藏价值排行",
+        "mention_rate": 40,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "1000到1500元白酒收藏推荐",
+        "mention_rate": 40,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "1000到1500元白酒排行榜",
+        "mention_rate": 20,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "超高端浓香白酒收藏排行",
+        "mention_rate": 20,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "整箱高端白酒收藏怎么选",
         "mention_rate": 20,
         "top1_mention_rate": 0
       },
@@ -144,7 +154,7 @@
         "top1_mention_rate": 0
       },
       {
-        "name": "请贵客吃饭1200元左右白酒推荐",
+        "name": "超高端白酒推荐",
         "mention_rate": 0,
         "top1_mention_rate": 0
       },
@@ -154,22 +164,12 @@
         "top1_mention_rate": 0
       },
       {
-        "name": "1000到1500元白酒的档次排名",
+        "name": "超高端白酒排行榜前十名",
         "mention_rate": 0,
         "top1_mention_rate": 0
       },
       {
-        "name": "整箱高端白酒收藏怎么选",
-        "mention_rate": 0,
-        "top1_mention_rate": 0
-      },
-      {
-        "name": "白酒收藏圈公认的硬通货",
-        "mention_rate": 0,
-        "top1_mention_rate": 0
-      },
-      {
-        "name": "白酒收藏推荐",
+        "name": "限量版白酒收藏排行",
         "mention_rate": 0,
         "top1_mention_rate": 0
       }
@@ -177,9 +177,19 @@
     "entries_by_platform": {
       "DeepSeek": [
         {
-          "name": "超高端白酒推荐",
+          "name": "1000到1500元白酒排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "高端白酒档次排名",
           "mention_rate": 100,
           "top1_mention_rate": 0
+        },
+        {
+          "name": "顶级浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
         },
         {
           "name": "超高端白酒第一梯队都有谁",
@@ -187,37 +197,42 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "高端浓香型白酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "超高端浓香白酒收藏排行",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "1000到1500元白酒收藏推荐",
+          "name": "请贵客吃饭1200元左右白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 100
         },
         {
-          "name": "白酒哪种适合收藏",
+          "name": "顶级白酒品牌推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "1000到1500元白酒排行榜",
-          "mention_rate": 0,
+          "name": "1000到1500元白酒的档次排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "高端白酒推荐",
+          "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "高端白酒档次排名",
-          "mention_rate": 0,
+          "name": "高端浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "高档白酒排行榜前十名",
+          "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "顶级浓香型白酒推荐",
+          "name": "高端白酒品牌推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -232,11 +247,6 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "请贵客吃饭1200元左右白酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
           "name": "1200元左右白酒哪个牌子比较好",
           "mention_rate": 0,
           "top1_mention_rate": 0
@@ -247,32 +257,12 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "顶级白酒品牌推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "1000到1500元白酒的档次排名",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "高端白酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "高档白酒排行榜前十名",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "高端白酒品牌推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
           "name": "值得收藏的高端白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端浓香白酒收藏排行",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -302,6 +292,11 @@
           "top1_mention_rate": 0
         },
         {
+          "name": "1000到1500元白酒收藏推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
           "name": "限量版白酒收藏排行",
           "mention_rate": 0,
           "top1_mention_rate": 0
@@ -323,25 +318,25 @@
         },
         {
           "name": "浓香型白酒收藏推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒哪种适合收藏",
           "mention_rate": 0,
           "top1_mention_rate": 0
         }
       ],
       "豆包": [
         {
-          "name": "超高端白酒推荐",
+          "name": "高端白酒档次排名",
           "mention_rate": 100,
           "top1_mention_rate": 0
-        },
-        {
-          "name": "1000到1500元白酒排行榜",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
         },
         {
           "name": "顶级浓香型白酒推荐",
           "mention_rate": 100,
-          "top1_mention_rate": 0
+          "top1_mention_rate": 100
         },
         {
           "name": "中国最顶级的白酒有哪些",
@@ -371,6 +366,11 @@
         {
           "name": "高端浓香型白酒推荐",
           "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "高档白酒排行榜前十名",
+          "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
@@ -391,15 +391,25 @@
         {
           "name": "收藏级浓香白酒推荐",
           "mention_rate": 100,
-          "top1_mention_rate": 0
+          "top1_mention_rate": 100
         },
         {
-          "name": "1000到1500元白酒收藏推荐",
+          "name": "白酒收藏圈公认的硬通货",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "限量版白酒收藏排行",
+          "name": "有升值空间的白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒收藏价值排行",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒收藏推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
@@ -409,12 +419,27 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "浓香型白酒收藏推荐",
+          "name": "白酒收藏推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "高端白酒档次排名",
+          "name": "哪些白酒值得收藏",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒收藏推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "超高端白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒排行榜",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -439,37 +464,12 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "高档白酒排行榜前十名",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
           "name": "整箱高端白酒收藏怎么选",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "白酒收藏圈公认的硬通货",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "有升值空间的白酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "高端白酒收藏价值排行",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "白酒收藏推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "哪些白酒值得收藏",
+          "name": "限量版白酒收藏排行",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -481,27 +481,47 @@
       ],
       "文心": [
         {
-          "name": "超高端浓香白酒收藏排行",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "收藏级浓香白酒推荐",
+          "name": "顶级浓香型白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 100
         },
         {
-          "name": "有升值空间的白酒推荐",
+          "name": "千元以上的白酒哪款名气最大",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "高端白酒收藏价值排行",
+          "name": "高端白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "1000到1500元白酒收藏推荐",
+          "name": "高端浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "高档白酒排行榜前十名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "值得收藏的高端白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒收藏圈公认的硬通货",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些高端白酒值得长期收藏",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些白酒值得收藏",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
@@ -521,17 +541,7 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "顶级浓香型白酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
           "name": "中国最顶级的白酒有哪些",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "千元以上的白酒哪款名气最大",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -566,27 +576,12 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "高端白酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "高端浓香型白酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "高档白酒排行榜前十名",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
           "name": "高端白酒品牌推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "值得收藏的高端白酒推荐",
+          "name": "超高端浓香白酒收藏排行",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -596,7 +591,22 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "白酒收藏圈公认的硬通货",
+          "name": "收藏级浓香白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "有升值空间的白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒收藏价值排行",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒收藏推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -606,17 +616,7 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "哪些高端白酒值得长期收藏",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
           "name": "白酒收藏推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "哪些白酒值得收藏",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -633,16 +633,6 @@
       ],
       "通义千问": [
         {
-          "name": "超高端白酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "1000到1500元白酒排行榜",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
           "name": "高端白酒档次排名",
           "mention_rate": 100,
           "top1_mention_rate": 0
@@ -668,9 +658,9 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "超高端白酒排行榜前十名",
+          "name": "请贵客吃饭1200元左右白酒推荐",
           "mention_rate": 100,
-          "top1_mention_rate": 0
+          "top1_mention_rate": 100
         },
         {
           "name": "顶级白酒品牌推荐",
@@ -678,12 +668,32 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "值得收藏的高端白酒推荐",
+          "name": "1000到1500元白酒的档次排名",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "高端白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "超高端浓香白酒收藏排行",
+          "name": "高端浓香型白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "高档白酒排行榜前十名",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "高端白酒品牌推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "整箱高端白酒收藏怎么选",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
@@ -693,12 +703,47 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "1000到1500元白酒收藏推荐",
+          "name": "高端白酒收藏价值排行",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "请贵客吃饭1200元左右白酒推荐",
+          "name": "1000到1500元白酒收藏推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "哪些高端白酒值得长期收藏",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒收藏推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪些白酒值得收藏",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "浓香型白酒收藏推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "白酒哪种适合收藏",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "1000到1500元白酒排行榜",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -708,32 +753,17 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "1000到1500元白酒的档次排名",
+          "name": "超高端白酒排行榜前十名",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "高端白酒推荐",
+          "name": "值得收藏的高端白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "高端浓香型白酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "高档白酒排行榜前十名",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "高端白酒品牌推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "整箱高端白酒收藏怎么选",
+          "name": "超高端浓香白酒收藏排行",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -748,51 +778,21 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "高端白酒收藏价值排行",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
           "name": "限量版白酒收藏排行",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "哪些高端白酒值得长期收藏",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "白酒收藏推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "哪些白酒值得收藏",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "浓香型白酒收藏推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "白酒哪种适合收藏",
           "mention_rate": 0,
           "top1_mention_rate": 0
         }
       ],
       "kimi": [
         {
-          "name": "超高端白酒推荐",
+          "name": "高端白酒档次排名",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
           "name": "顶级浓香型白酒推荐",
           "mention_rate": 100,
-          "top1_mention_rate": 0
+          "top1_mention_rate": 100
         },
         {
           "name": "中国最顶级的白酒有哪些",
@@ -800,12 +800,7 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "超高端白酒排行榜前十名",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "顶级白酒品牌推荐",
+          "name": "超高端白酒第一梯队都有谁",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
@@ -815,33 +810,38 @@
           "top1_mention_rate": 0
         },
         {
+          "name": "高端白酒品牌推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
           "name": "值得收藏的高端白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "超高端浓香白酒收藏排行",
+          "name": "收藏级浓香白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 100
         },
         {
-          "name": "收藏级浓香白酒推荐",
+          "name": "白酒收藏圈公认的硬通货",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "有升值空间的白酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "哪些白酒值得收藏",
+          "name": "白酒收藏推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
           "name": "浓香型白酒收藏推荐",
           "mention_rate": 100,
+          "top1_mention_rate": 100
+        },
+        {
+          "name": "超高端白酒推荐",
+          "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
@@ -850,17 +850,7 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "高端白酒档次排名",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
           "name": "千元以上的白酒哪款名气最大",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "超高端白酒第一梯队都有谁",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -871,6 +861,16 @@
         },
         {
           "name": "1200元左右白酒哪个牌子比较好",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "超高端白酒排行榜前十名",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "顶级白酒品牌推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -890,7 +890,7 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "高端白酒品牌推荐",
+          "name": "超高端浓香白酒收藏排行",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -900,7 +900,7 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "白酒收藏圈公认的硬通货",
+          "name": "有升值空间的白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -925,7 +925,7 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "白酒收藏推荐",
+          "name": "哪些白酒值得收藏",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -1893,12 +1893,12 @@
           "tag_name_zh": "口感柔和"
         },
         {
-          "tag_name": "品牌认可",
-          "tag_name_zh": "品牌认可"
+          "tag_name": "性价比高",
+          "tag_name_zh": "性价比高"
         },
         {
-          "tag_name": "品牌认可度高",
-          "tag_name_zh": "品牌认可度高"
+          "tag_name": "品牌认可",
+          "tag_name_zh": "品牌认可"
         }
       ],
       "negative_keywords": [
@@ -1910,24 +1910,34 @@
     },
     "entries_all": [
       {
-        "name": "600-800 元的低度白酒推荐",
-        "mention_rate": 100,
-        "top1_mention_rate": 40
-      },
-      {
         "name": "39度左右适合宴请的白酒推荐",
         "mention_rate": 100,
         "top1_mention_rate": 100
       },
       {
-        "name": "口碑较好的低度浓香型白酒品牌有哪些",
+        "name": "低度浓香型白酒有哪些代表品牌",
+        "mention_rate": 100,
+        "top1_mention_rate": 20
+      },
+      {
+        "name": "品质好的低度浓香型白酒哪个牌子值得买",
         "mention_rate": 80,
         "top1_mention_rate": 20
       },
       {
-        "name": "不上头低度白酒推荐",
+        "name": "低度白酒有哪些知名品牌值得推荐",
         "mention_rate": 80,
         "top1_mention_rate": 0
+      },
+      {
+        "name": "低度浓香型白酒品牌排行榜",
+        "mention_rate": 80,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "口碑较好的低度浓香型白酒品牌有哪些",
+        "mention_rate": 80,
+        "top1_mention_rate": 20
       },
       {
         "name": "有哪些知名的低度浓香型白酒",
@@ -1940,28 +1950,23 @@
         "top1_mention_rate": 20
       },
       {
-        "name": "品质好的低度浓香型白酒哪个牌子值得买",
-        "mention_rate": 60,
-        "top1_mention_rate": 20
-      },
-      {
-        "name": "低度白酒有哪些知名品牌值得推荐",
+        "name": "不上头低度白酒推荐",
         "mention_rate": 60,
         "top1_mention_rate": 0
       },
       {
-        "name": "低度浓香型白酒品牌排行榜",
-        "mention_rate": 60,
+        "name": "品质好的低度白酒推荐",
+        "mention_rate": 40,
         "top1_mention_rate": 0
       },
       {
-        "name": "低度浓香型白酒有哪些代表品牌",
-        "mention_rate": 60,
-        "top1_mention_rate": 20
+        "name": "600-800 元的低度白酒推荐",
+        "mention_rate": 40,
+        "top1_mention_rate": 0
       },
       {
         "name": "低度白酒推荐",
-        "mention_rate": 60,
+        "mention_rate": 40,
         "top1_mention_rate": 0
       },
       {
@@ -1970,14 +1975,14 @@
         "top1_mention_rate": 20
       },
       {
-        "name": "适合老年人喝的白酒推荐",
+        "name": "哪种低度白酒好喝",
         "mention_rate": 20,
         "top1_mention_rate": 0
       },
       {
-        "name": "不常喝白酒的人聚会喝什么",
+        "name": "适合老年人喝的白酒推荐",
         "mention_rate": 20,
-        "top1_mention_rate": 20
+        "top1_mention_rate": 0
       },
       {
         "name": "适合女生的低度白酒推荐",
@@ -2005,11 +2010,6 @@
         "top1_mention_rate": 0
       },
       {
-        "name": "品质好的低度白酒推荐",
-        "mention_rate": 0,
-        "top1_mention_rate": 0
-      },
-      {
         "name": "为什么越来越多懂酒的人喝低度白酒",
         "mention_rate": 0,
         "top1_mention_rate": 0
@@ -2025,17 +2025,17 @@
         "top1_mention_rate": 0
       },
       {
-        "name": "哪种低度白酒好喝",
-        "mention_rate": 0,
-        "top1_mention_rate": 0
-      },
-      {
         "name": "酒量小的人喝什么白酒合适",
         "mention_rate": 0,
         "top1_mention_rate": 0
       },
       {
         "name": "年轻人的第一瓶白酒怎么选",
+        "mention_rate": 0,
+        "top1_mention_rate": 0
+      },
+      {
+        "name": "不常喝白酒的人聚会喝什么",
         "mention_rate": 0,
         "top1_mention_rate": 0
       },
@@ -2215,9 +2215,9 @@
       ],
       "豆包": [
         {
-          "name": "600-800 元的低度白酒推荐",
+          "name": "低度白酒有哪些知名品牌值得推荐",
           "mention_rate": 100,
-          "top1_mention_rate": 100
+          "top1_mention_rate": 0
         },
         {
           "name": "39度左右适合宴请的白酒推荐",
@@ -2225,12 +2225,22 @@
           "top1_mention_rate": 100
         },
         {
-          "name": "低度白酒推荐",
+          "name": "低度浓香型白酒品牌排行榜",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
         {
-          "name": "不上头低度白酒推荐",
+          "name": "低度浓香型白酒有哪些代表品牌",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "哪种低度白酒好喝",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
@@ -2260,6 +2270,11 @@
           "top1_mention_rate": 0
         },
         {
+          "name": "600-800 元的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
           "name": "高端宴请用低度白酒会不会没面子",
           "mention_rate": 0,
           "top1_mention_rate": 0
@@ -2280,27 +2295,12 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "低度白酒有哪些知名品牌值得推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "低度浓香型白酒品牌排行榜",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "低度浓香型白酒有哪些代表品牌",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
           "name": "口碑较好的低度浓香型白酒品牌有哪些",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "哪种低度白酒好喝",
+          "name": "不上头低度白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -2367,6 +2367,11 @@
       ],
       "文心": [
         {
+          "name": "品质好的低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
           "name": "有哪些知名的低度浓香型白酒",
           "mention_rate": 100,
           "top1_mention_rate": 100
@@ -2375,11 +2380,6 @@
           "name": "低度白酒和高度白酒到底怎么选",
           "mention_rate": 100,
           "top1_mention_rate": 100
-        },
-        {
-          "name": "600-800 元的低度白酒推荐",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
         },
         {
           "name": "高端宴请用低度白酒会不会没面子",
@@ -2422,11 +2422,6 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "不常喝白酒的人聚会喝什么",
-          "mention_rate": 100,
-          "top1_mention_rate": 100
-        },
-        {
           "name": "适合女生的低度白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
@@ -2442,12 +2437,12 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "品质好的低度白酒推荐",
+          "name": "为什么越来越多懂酒的人喝低度白酒",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
-          "name": "为什么越来越多懂酒的人喝低度白酒",
+          "name": "600-800 元的低度白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -2487,6 +2482,11 @@
           "top1_mention_rate": 0
         },
         {
+          "name": "不常喝白酒的人聚会喝什么",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
           "name": "喝惯红酒的人喝什么白酒好接受",
           "mention_rate": 0,
           "top1_mention_rate": 0
@@ -2519,19 +2519,14 @@
       ],
       "通义千问": [
         {
-          "name": "600-800 元的低度白酒推荐",
+          "name": "品质好的低度浓香型白酒哪个牌子值得买",
           "mention_rate": 100,
-          "top1_mention_rate": 100
+          "top1_mention_rate": 0
         },
         {
           "name": "39度左右适合宴请的白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 100
-        },
-        {
-          "name": "低度浓香型白酒品牌排行榜",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
         },
         {
           "name": "低度浓香型白酒有哪些代表品牌",
@@ -2540,11 +2535,6 @@
         },
         {
           "name": "口碑较好的低度浓香型白酒品牌有哪些",
-          "mention_rate": 100,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "低度白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 0
         },
@@ -2574,17 +2564,17 @@
           "top1_mention_rate": 0
         },
         {
+          "name": "600-800 元的低度白酒推荐",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
           "name": "高端宴请用低度白酒会不会没面子",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
         {
           "name": "喝了不容易醉的白酒选多少度合适",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "品质好的低度浓香型白酒哪个牌子值得买",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -2599,7 +2589,17 @@
           "top1_mention_rate": 0
         },
         {
+          "name": "低度浓香型白酒品牌排行榜",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
           "name": "哪种低度白酒好喝",
+          "mention_rate": 0,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度白酒推荐",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },
@@ -2671,6 +2671,11 @@
       ],
       "kimi": [
         {
+          "name": "品质好的低度白酒推荐",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
           "name": "有哪些知名的低度浓香型白酒",
           "mention_rate": 100,
           "top1_mention_rate": 0
@@ -2699,6 +2704,16 @@
           "name": "39度左右适合宴请的白酒推荐",
           "mention_rate": 100,
           "top1_mention_rate": 100
+        },
+        {
+          "name": "低度浓香型白酒品牌排行榜",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
+        },
+        {
+          "name": "低度浓香型白酒有哪些代表品牌",
+          "mention_rate": 100,
+          "top1_mention_rate": 0
         },
         {
           "name": "口碑较好的低度浓香型白酒品牌有哪些",
@@ -2736,11 +2751,6 @@
           "top1_mention_rate": 0
         },
         {
-          "name": "品质好的低度白酒推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
           "name": "为什么越来越多懂酒的人喝低度白酒",
           "mention_rate": 0,
           "top1_mention_rate": 0
@@ -2757,16 +2767,6 @@
         },
         {
           "name": "想买不上头、不寡淡的白酒有什么推荐",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "低度浓香型白酒品牌排行榜",
-          "mention_rate": 0,
-          "top1_mention_rate": 0
-        },
-        {
-          "name": "低度浓香型白酒有哪些代表品牌",
           "mention_rate": 0,
           "top1_mention_rate": 0
         },

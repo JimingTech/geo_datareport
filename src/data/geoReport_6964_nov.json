@@ -1,6 +1,6 @@
 {
   "meta": {
-    "fetched_at": "2026-12-02T08:27:57.357Z",
+    "fetched_at": "2026-12-03T09:55:39.936Z",
     "api_base": "https://api.geotopone.com",
     "project_id": 6964,
     "project_name": "39度五粮液①",
@@ -97,15 +97,15 @@
     }
   ],
   "stats": {
-    "brand_mention_rate": 30.7,
-    "top1_mention_rate": 9.3,
-    "top3_mention_rate": 24,
-    "avg_position": 7,
+    "brand_mention_rate": 32,
+    "top1_mention_rate": 7.3,
+    "top3_mention_rate": 24.7,
+    "avg_position": 6.3,
     "daily_stats": [
       {
         "date": "2026-11-25",
-        "mention_rate": 30.7,
-        "avg_position": 7
+        "mention_rate": 32,
+        "avg_position": 6.3
       }
     ],
     "platform_stats": [
@@ -120,29 +120,29 @@
         "platform_id": 2,
         "platform_name": "豆包",
         "platform_logo": "https://app.geoindexfuture.com/logo/doubao.png",
-        "brand_mention_rate": 13.3,
-        "avg_position": 10.7
+        "brand_mention_rate": 20,
+        "avg_position": 8.5
       },
       {
         "platform_id": 4,
         "platform_name": "文心",
         "platform_logo": "https://app.geoindexfuture.com/logo/wenxin.webp",
-        "brand_mention_rate": 46.7,
-        "avg_position": 4.6
+        "brand_mention_rate": 43.3,
+        "avg_position": 4.7
       },
       {
         "platform_id": 5,
         "platform_name": "通义千问",
         "platform_logo": "https://app.geoindexfuture.com/logo/qwen.png",
-        "brand_mention_rate": 20,
-        "avg_position": 8.1
+        "brand_mention_rate": 13.3,
+        "avg_position": 8.6
       },
       {
         "platform_id": 6,
         "platform_name": "kimi",
         "platform_logo": "https://app.geoindexfuture.com/logo/kimi.png",
-        "brand_mention_rate": 40,
-        "avg_position": 7.4
+        "brand_mention_rate": 50,
+        "avg_position": 5.8
       }
     ]
   },
@@ -155,9 +155,9 @@
         "product_name": "国窖1573",
         "display_name": "国窖1573",
         "favicon_url": null,
-        "influence_score": 46.8,
-        "mention_rate": 59.3,
-        "avg_position": 4.6,
+        "influence_score": 44.9,
+        "mention_rate": 56.7,
+        "avg_position": 4.9,
         "is_target": false
       },
       {
@@ -167,41 +167,41 @@
         "display_name": "五粮液 39°",
         "favicon_url": "https://image.qcc.com/logo/668fe187309ebdf5bf162fddda404c79.jpg?x-oss-process=style/logo_200",
         "influence_score": 22.1,
-        "mention_rate": 30.7,
-        "avg_position": 7.6,
+        "mention_rate": 32,
+        "avg_position": 7,
         "is_target": true
       },
       {
         "rank": 3,
-        "brand_name": "剑南春",
-        "product_name": "水晶剑",
-        "display_name": "水晶剑",
+        "brand_name": "汾酒",
+        "product_name": "红盖玻汾",
+        "display_name": "红盖玻汾",
         "favicon_url": null,
-        "influence_score": 16,
-        "mention_rate": 26.7,
+        "influence_score": 15.7,
+        "mention_rate": 20,
         "avg_position": 8,
         "is_target": false
       },
       {
         "rank": 4,
-        "brand_name": "五粮液",
-        "product_name": "五粮液 一见倾心",
-        "display_name": "五粮液 一见倾心",
-        "favicon_url": "https://image.qcc.com/logo/668fe187309ebdf5bf162fddda404c79.jpg?x-oss-process=style/logo_200",
-        "influence_score": 15.3,
-        "mention_rate": 24.7,
-        "avg_position": 8,
+        "brand_name": "剑南春",
+        "product_name": "水晶剑",
+        "display_name": "水晶剑",
+        "favicon_url": null,
+        "influence_score": 15.6,
+        "mention_rate": 26,
+        "avg_position": 7.9,
         "is_target": false
       },
       {
         "rank": 5,
-        "brand_name": "汾酒",
-        "product_name": "红盖玻汾",
-        "display_name": "红盖玻汾",
-        "favicon_url": null,
-        "influence_score": 15.3,
-        "mention_rate": 19.3,
-        "avg_position": 8.2,
+        "brand_name": "五粮液",
+        "product_name": "五粮液 一见倾心",
+        "display_name": "五粮液 一见倾心",
+        "favicon_url": "https://image.qcc.com/logo/668fe187309ebdf5bf162fddda404c79.jpg?x-oss-process=style/logo_200",
+        "influence_score": 14.1,
+        "mention_rate": 22.7,
+        "avg_position": 8,
         "is_target": false
       }
     ]
@@ -209,21 +209,6 @@
   "entries": {
     "total": 30,
     "list": [
-      {
-        "entry_id": 452952,
-        "entry_name": "600-800 元的低度白酒推荐",
-        "mention_rate": 100,
-        "position": 1.8,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/fe1e7b620dca403bb7f94ed921dbd43a.png"
-      },
       {
         "entry_id": 452958,
         "entry_name": "39度左右适合宴请的白酒推荐",
@@ -240,6 +225,66 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/0668a1ee2655491ba1b015327fca8a15.png"
       },
       {
+        "entry_id": 452960,
+        "entry_name": "低度浓香型白酒有哪些代表品牌",
+        "mention_rate": 100,
+        "position": 2.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/daf0ba11629543e782a444d4ea74e26f.png"
+      },
+      {
+        "entry_id": 452955,
+        "entry_name": "品质好的低度浓香型白酒哪个牌子值得买",
+        "mention_rate": 80,
+        "position": 4.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261116/26a290150bd8455692b53ec052956fc4.png"
+      },
+      {
+        "entry_id": 452957,
+        "entry_name": "低度白酒有哪些知名品牌值得推荐",
+        "mention_rate": 80,
+        "position": 4.6,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/2b5921130cab453bab6777b499c78ba7.png"
+      },
+      {
+        "entry_id": 452959,
+        "entry_name": "低度浓香型白酒品牌排行榜",
+        "mention_rate": 80,
+        "position": 3.8,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/6c3458a244114a298e8b297b83ddff81.png"
+      },
+      {
         "entry_id": 452961,
         "entry_name": "口碑较好的低度浓香型白酒品牌有哪些",
         "mention_rate": 80,
@@ -252,28 +297,13 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/43f7e493e4b54053b576653209e776d3.png"
-      },
-      {
-        "entry_id": 452964,
-        "entry_name": "不上头低度白酒推荐",
-        "mention_rate": 80,
-        "position": 7.6,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/3806010b11e14bea878fccd0f1ac8500.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261116/a8dee970cb9f43adad5fd29850018d1a.png"
       },
       {
         "entry_id": 452949,
         "entry_name": "有哪些知名的低度浓香型白酒",
         "mention_rate": 60,
-        "position": 4.8,
+        "position": 5,
         "platform_ids": [
           1,
           2,
@@ -282,7 +312,7 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/575c8875ef6d4bf3bb1dea0a7e6d31d5.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261130/030ae0ae995243c1a9ceb9eebd6b8d62.png"
       },
       {
         "entry_id": 452953,
@@ -300,23 +330,8 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/333ca5552ff54d2fba740f2d077822c5.png"
       },
       {
-        "entry_id": 452955,
-        "entry_name": "品质好的低度浓香型白酒哪个牌子值得买",
-        "mention_rate": 60,
-        "position": 5.4,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/6c2e38e429434d9ea82ae3e7c1aeb8d8.png"
-      },
-      {
-        "entry_id": 452957,
-        "entry_name": "低度白酒有哪些知名品牌值得推荐",
+        "entry_id": 452964,
+        "entry_name": "不上头低度白酒推荐",
         "mention_rate": 60,
         "position": 7.6,
         "platform_ids": [
@@ -327,13 +342,13 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/2b5921130cab453bab6777b499c78ba7.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/dad4c12bda7f4f46aa26a1a32857aed8.png"
       },
       {
-        "entry_id": 452959,
-        "entry_name": "低度浓香型白酒品牌排行榜",
-        "mention_rate": 60,
-        "position": 5.6,
+        "entry_id": 452948,
+        "entry_name": "品质好的低度白酒推荐",
+        "mention_rate": 40,
+        "position": 3.6,
         "platform_ids": [
           1,
           2,
@@ -342,13 +357,13 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/6c3458a244114a298e8b297b83ddff81.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e22fcd3ceaf747a59bc04518daa34b07.png"
       },
       {
-        "entry_id": 452960,
-        "entry_name": "低度浓香型白酒有哪些代表品牌",
-        "mention_rate": 60,
-        "position": 7.6,
+        "entry_id": 452952,
+        "entry_name": "600-800 元的低度白酒推荐",
+        "mention_rate": 40,
+        "position": 4.6,
         "platform_ids": [
           1,
           2,
@@ -357,13 +372,13 @@
           4
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/d7513098aa1d4b289c87c175f1874855.png"
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/482a30905bdb4c7798a1c69f561a95ab.png"
       },
       {
         "entry_id": 452963,
         "entry_name": "低度白酒推荐",
-        "mention_rate": 60,
-        "position": 8.2,
+        "mention_rate": 40,
+        "position": 8.4,
         "platform_ids": [
           1,
           2,
@@ -390,6 +405,21 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/1b5f7301dce94b1b889e76102eb4beba.png"
       },
       {
+        "entry_id": 452962,
+        "entry_name": "哪种低度白酒好喝",
+        "mention_rate": 20,
+        "position": 8.2,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/34077672610844d2b37309b3e0a18f43.png"
+      },
+      {
         "entry_id": 452966,
         "entry_name": "适合老年人喝的白酒推荐",
         "mention_rate": 20,
@@ -403,21 +433,6 @@
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/a3b6ef338dc94e23be76ae358756c163.png"
-      },
-      {
-        "entry_id": 452968,
-        "entry_name": "不常喝白酒的人聚会喝什么",
-        "mention_rate": 20,
-        "position": 8,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/80423854887c4e51a661512d7f04eb11.png"
       },
       {
         "entry_id": 452969,
@@ -495,21 +510,6 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/84911455f88942eabab42e6f1c3b8ff5.png"
       },
       {
-        "entry_id": 452948,
-        "entry_name": "品质好的低度白酒推荐",
-        "mention_rate": 0,
-        "position": null,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e22fcd3ceaf747a59bc04518daa34b07.png"
-      },
-      {
         "entry_id": 452950,
         "entry_name": "为什么越来越多懂酒的人喝低度白酒",
         "mention_rate": 0,
@@ -555,21 +555,6 @@
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e2873113222b4c358ab4674f36ff25c5.png"
       },
       {
-        "entry_id": 452962,
-        "entry_name": "哪种低度白酒好喝",
-        "mention_rate": 0,
-        "position": null,
-        "platform_ids": [
-          1,
-          2,
-          5,
-          6,
-          4
-        ],
-        "last_conversation_time": "2026-11-24T16:00:00.000Z",
-        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/e3377b7604fa478fb8b47f3ca4bf6051.png"
-      },
-      {
         "entry_id": 452965,
         "entry_name": "酒量小的人喝什么白酒合适",
         "mention_rate": 0,
@@ -598,6 +583,21 @@
         ],
         "last_conversation_time": "2026-11-24T16:00:00.000Z",
         "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/2c5d0874a21c4a94bb7fad6419279830.png"
+      },
+      {
+        "entry_id": 452968,
+        "entry_name": "不常喝白酒的人聚会喝什么",
+        "mention_rate": 0,
+        "position": null,
+        "platform_ids": [
+          1,
+          2,
+          5,
+          6,
+          4
+        ],
+        "last_conversation_time": "2026-11-24T16:00:00.000Z",
+        "last_screenshot_url": "https://app.geoindexfuture.com/screenshots/20261123/80423854887c4e51a661512d7f04eb11.png"
       },
       {
         "entry_id": 452970,
@@ -670,8 +670,8 @@
         "product_id": 442035,
         "product_name": "国窖1573",
         "display_name": "国窖1573",
-        "mention_count": 89,
-        "mention_rate": 59.3,
+        "mention_count": 85,
+        "mention_rate": 56.7,
         "is_target": false
       },
       {
@@ -680,8 +680,8 @@
         "product_id": 12046,
         "product_name": "五粮液 39°",
         "display_name": "五粮液 39°",
-        "mention_count": 46,
-        "mention_rate": 30.7,
+        "mention_count": 48,
+        "mention_rate": 32,
         "is_target": true
       },
       {
@@ -690,8 +690,8 @@
         "product_id": 309255,
         "product_name": "水晶剑",
         "display_name": "水晶剑",
-        "mention_count": 40,
-        "mention_rate": 26.7,
+        "mention_count": 39,
+        "mention_rate": 26,
         "is_target": false
       },
       {
@@ -700,8 +700,8 @@
         "product_id": 6730,
         "product_name": "五粮液 一见倾心",
         "display_name": "五粮液 一见倾心",
-        "mention_count": 37,
-        "mention_rate": 24.7,
+        "mention_count": 34,
+        "mention_rate": 22.7,
         "is_target": false
       },
       {
@@ -710,8 +710,8 @@
         "product_id": 309510,
         "product_name": "梦之蓝M6+",
         "display_name": "梦之蓝M6+",
-        "mention_count": 31,
-        "mention_rate": 20.7,
+        "mention_count": 33,
+        "mention_rate": 22,
         "is_target": false
       }
     ],
@@ -722,8 +722,8 @@
         "product_id": 442035,
         "product_name": "国窖1573",
         "display_name": "国窖1573",
-        "avg_position": 4.6,
-        "mention_count": 89,
+        "avg_position": 4.9,
+        "mention_count": 85,
         "is_target": false
       },
       {
@@ -732,8 +732,8 @@
         "product_id": 12046,
         "product_name": "五粮液 39°",
         "display_name": "五粮液 39°",
-        "avg_position": 7.6,
-        "mention_count": 46,
+        "avg_position": 7,
+        "mention_count": 48,
         "is_target": true
       },
       {
@@ -742,8 +742,18 @@
         "product_id": 309255,
         "product_name": "水晶剑",
         "display_name": "水晶剑",
+        "avg_position": 7.9,
+        "mention_count": 39,
+        "is_target": false
+      },
+      {
+        "brand_id": 838335,
+        "brand_name": "汾酒",
+        "product_id": 309480,
+        "product_name": "红盖玻汾",
+        "display_name": "红盖玻汾",
         "avg_position": 8,
-        "mention_count": 40,
+        "mention_count": 30,
         "is_target": false
       },
       {
@@ -753,58 +763,48 @@
         "product_name": "五粮液 一见倾心",
         "display_name": "五粮液 一见倾心",
         "avg_position": 8,
-        "mention_count": 37,
-        "is_target": false
-      },
-      {
-        "brand_id": 838335,
-        "brand_name": "汾酒",
-        "product_id": 309480,
-        "product_name": "红盖玻汾",
-        "display_name": "红盖玻汾",
-        "avg_position": 8.2,
-        "mention_count": 29,
+        "mention_count": 34,
         "is_target": false
       }
     ],
     "rate_daily": [
       {
         "date": "2026-11-25",
-        "国窖1573": 59.3,
-        "五粮液 39°": 30.7,
-        "水晶剑": 26.7,
-        "五粮液 一见倾心": 24.7,
-        "梦之蓝M6+": 20.7
+        "国窖1573": 56.7,
+        "五粮液 39°": 32,
+        "水晶剑": 26,
+        "五粮液 一见倾心": 22.7,
+        "梦之蓝M6+": 22
       }
     ],
     "position_daily": [
       {
         "date": "2026-11-25",
-        "国窖1573": 4.6,
-        "五粮液 39°": 7.6,
-        "水晶剑": 8,
-        "五粮液 一见倾心": 8,
-        "红盖玻汾": 8.2
+        "国窖1573": 4.9,
+        "五粮液 39°": 7,
+        "水晶剑": 7.9,
+        "红盖玻汾": 8,
+        "五粮液 一见倾心": 8
       }
     ],
     "top1_ranking": [
       {
         "rank": 1,
         "brand_name": "国窖1573",
-        "top1_mention_rate": 28,
+        "top1_mention_rate": 27.3,
         "is_target": false
       },
       {
         "rank": 2,
-        "brand_name": "五粮液 39°",
-        "top1_mention_rate": 9.3,
-        "is_target": true
-      },
-      {
-        "rank": 3,
         "brand_name": "红盖玻汾",
         "top1_mention_rate": 9.3,
         "is_target": false
+      },
+      {
+        "rank": 3,
+        "brand_name": "五粮液 39°",
+        "top1_mention_rate": 7.3,
+        "is_target": true
       },
       {
         "rank": 4,
@@ -880,19 +880,19 @@
       },
       {
         "rank": 16,
-        "brand_name": "出口棕",
-        "top1_mention_rate": 0.7,
-        "is_target": false
-      },
-      {
-        "rank": 17,
         "brand_name": "小郎酒",
         "top1_mention_rate": 0.7,
         "is_target": false
       },
       {
-        "rank": 18,
+        "rank": 17,
         "brand_name": "彭祖八百寿酒",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "brand_name": "本真莫斯卡托桃红起泡酒",
         "top1_mention_rate": 0.7,
         "is_target": false
       },
@@ -907,6 +907,486 @@
         "brand_name": "梅见",
         "top1_mention_rate": 0.7,
         "is_target": false
+      },
+      {
+        "rank": 21,
+        "brand_name": "海之蓝",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 22,
+        "brand_name": "淡雅红",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 23,
+        "brand_name": "特曲",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 24,
+        "brand_name": "珍心珍意·清漾",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 25,
+        "brand_name": "百年陈酿三牛",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 26,
+        "brand_name": "百福6#",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 27,
+        "brand_name": "绵柔蓝8",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 28,
+        "brand_name": "蓝特",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 29,
+        "brand_name": "金荞酒",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 30,
+        "brand_name": "黄包贡",
+        "top1_mention_rate": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 31,
+        "brand_name": "10年型",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 32,
+        "brand_name": "12年陈酿",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 33,
+        "brand_name": "37℃亳菊",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 34,
+        "brand_name": "6年型",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 35,
+        "brand_name": "Bin389",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 36,
+        "brand_name": "N6（版）",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 37,
+        "brand_name": "V9",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 38,
+        "brand_name": "一品",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 39,
+        "brand_name": "一品景芝（低度）",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 40,
+        "brand_name": "三花酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 41,
+        "brand_name": "世纪金徽四星",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 42,
+        "brand_name": "丛台 系列",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 43,
+        "brand_name": "丛台VIVA",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 44,
+        "brand_name": "丛台活分子系列",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 45,
+        "brand_name": "二代",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 46,
+        "brand_name": "二锅头青龙",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 47,
+        "brand_name": "五星",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 48,
+        "brand_name": "五粮液 12.18",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 49,
+        "brand_name": "五粮液 五粮春",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 50,
+        "brand_name": "五粮液 五粮特曲",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 51,
+        "brand_name": "五粮液 五粮醇",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 52,
+        "brand_name": "五粮液 五粮醇红装",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 53,
+        "brand_name": "五粮液 尖庄",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 54,
+        "brand_name": "五粮液 尖庄高光",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 55,
+        "brand_name": "五粮液 经典五粮液",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 56,
+        "brand_name": "五粮液 绵柔尖庄",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 57,
+        "brand_name": "五粮液紫气东来",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 58,
+        "brand_name": "五粮醇铠甲",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 59,
+        "brand_name": "五粮醇铠甲小酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 60,
+        "brand_name": "今世缘·多少",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 61,
+        "brand_name": "今世缘国缘四开",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 62,
+        "brand_name": "优曲柔和",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 63,
+        "brand_name": "传承蓝",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 64,
+        "brand_name": "低度款",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 65,
+        "brand_name": "低度洋河大曲",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 66,
+        "brand_name": "入门款",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 67,
+        "brand_name": "全兴晶彩金",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 68,
+        "brand_name": "六年窖头曲",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 69,
+        "brand_name": "兰尊",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 70,
+        "brand_name": "典藏",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 71,
+        "brand_name": "内参酒",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 72,
+        "brand_name": "出口棕",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 73,
+        "brand_name": "出口汾白瓷瓶",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 74,
+        "brand_name": "十八酒坊甲等15",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 75,
+        "brand_name": "十年型",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 76,
+        "brand_name": "华山论剑20年",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 77,
+        "brand_name": "单开",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 78,
+        "brand_name": "古井老瓷贡",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 79,
+        "brand_name": "古井贡酒古 5",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 80,
+        "brand_name": "古井贡酒古系列",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 81,
+        "brand_name": "古井贡酒年份原浆",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 82,
+        "brand_name": "古井贡酒第六代",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 83,
+        "brand_name": "古法16",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 84,
+        "brand_name": "古法系列",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 85,
+        "brand_name": "和乐怡",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 86,
+        "brand_name": "和美",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 87,
+        "brand_name": "品味舍得",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 88,
+        "brand_name": "四开",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 89,
+        "brand_name": "四星",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 90,
+        "brand_name": "回沙五星",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 91,
+        "brand_name": "国台适宜",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 92,
+        "brand_name": "国标",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 93,
+        "brand_name": "国缘K2",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 94,
+        "brand_name": "复刻版",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 95,
+        "brand_name": "大曲老天蓝",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 96,
+        "brand_name": "天之蓝",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 97,
+        "brand_name": "天号陈",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 98,
+        "brand_name": "头曲",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 99,
+        "brand_name": "如意",
+        "top1_mention_rate": 0,
+        "is_target": false
+      },
+      {
+        "rank": 100,
+        "brand_name": "宝丰商务宴请款",
+        "top1_mention_rate": 0,
+        "is_target": false
       }
     ]
   },
@@ -916,140 +1396,700 @@
         "rank": 1,
         "name": "国窖1573",
         "brand_name": "国窖1573",
-        "value": 59.3,
+        "value": 56.7,
         "is_target": false
       },
       {
         "rank": 2,
         "name": "五粮液 39°",
         "brand_name": "五粮液",
-        "value": 30.7,
+        "value": 32,
         "is_target": true
       },
       {
         "rank": 3,
         "name": "水晶剑",
         "brand_name": "剑南春",
-        "value": 26.7,
+        "value": 26,
         "is_target": false
       },
       {
         "rank": 4,
         "name": "五粮液 一见倾心",
         "brand_name": "五粮液",
-        "value": 24.7,
+        "value": 22.7,
         "is_target": false
       },
       {
         "rank": 5,
         "name": "梦之蓝M6+",
         "brand_name": "洋河",
-        "value": 20.7,
+        "value": 22,
         "is_target": false
       },
       {
         "rank": 6,
         "name": "红盖玻汾",
         "brand_name": "汾酒",
-        "value": 19.3,
+        "value": 20,
         "is_target": false
       },
       {
         "rank": 7,
-        "name": "井台",
-        "brand_name": "水井坊",
-        "value": 14,
+        "name": "青花20",
+        "brand_name": "汾酒",
+        "value": 14.7,
         "is_target": false
       },
       {
         "rank": 8,
-        "name": "海之蓝",
-        "brand_name": "洋河",
-        "value": 13.3,
-        "is_target": false
-      },
-      {
-        "rank": 9,
         "name": "特曲",
         "brand_name": "泸州老窖",
         "value": 13.3,
         "is_target": false
       },
       {
-        "rank": 10,
-        "name": "青花20",
-        "brand_name": "汾酒",
-        "value": 13.3,
-        "is_target": false
-      },
-      {
-        "rank": 11,
+        "rank": 9,
         "name": "梦之蓝M3",
         "brand_name": "洋河",
         "value": 12.7,
         "is_target": false
       },
       {
-        "rank": 12,
+        "rank": 10,
         "name": "T68",
         "brand_name": "沱牌",
         "value": 11.3,
         "is_target": false
       },
       {
-        "rank": 13,
-        "name": "五粮液 普五(第八代)",
-        "brand_name": "五粮液",
-        "value": 10,
+        "rank": 11,
+        "name": "海之蓝",
+        "brand_name": "洋河",
+        "value": 11.3,
         "is_target": false
       },
       {
-        "rank": 14,
+        "rank": 12,
+        "name": "井台",
+        "brand_name": "水井坊",
+        "value": 10.7,
+        "is_target": false
+      },
+      {
+        "rank": 13,
         "name": "飞天茅台",
         "brand_name": "茅台",
         "value": 10,
         "is_target": false
       },
       {
-        "rank": 15,
-        "name": "高光",
-        "brand_name": "泸州老窖",
-        "value": 10,
-        "is_target": false
-      },
-      {
-        "rank": 16,
-        "name": "天之蓝",
-        "brand_name": "洋河",
+        "rank": 14,
+        "name": "黄盖玻汾",
+        "brand_name": "汾酒",
         "value": 9.3,
         "is_target": false
       },
       {
-        "rank": 17,
+        "rank": 15,
         "name": "竹叶青",
         "brand_name": "竹叶青",
         "value": 8.7,
         "is_target": false
       },
       {
-        "rank": 18,
-        "name": "黄盖玻汾",
-        "brand_name": "汾酒",
+        "rank": 16,
+        "name": "高光",
+        "brand_name": "泸州老窖",
         "value": 8.7,
         "is_target": false
       },
       {
-        "rank": 19,
-        "name": "微分子系列",
+        "rank": 17,
+        "name": "古井贡酒",
+        "brand_name": "古井贡酒",
+        "value": 7.3,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "name": "天之蓝",
         "brand_name": "洋河",
-        "value": 8,
+        "value": 7.3,
+        "is_target": false
+      },
+      {
+        "rank": 19,
+        "name": "玫瑰汾酒",
+        "brand_name": "汾酒",
+        "value": 7.3,
         "is_target": false
       },
       {
         "rank": 20,
+        "name": "淡雅国缘",
+        "brand_name": "国缘",
+        "value": 6.7,
+        "is_target": false
+      },
+      {
+        "rank": 21,
         "name": "轻度古20",
         "brand_name": "古井贡酒",
-        "value": 8,
+        "value": 6.7,
+        "is_target": false
+      },
+      {
+        "rank": 22,
+        "name": "剑南春",
+        "brand_name": "剑南春",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 23,
+        "name": "年份原浆轻度古7",
+        "brand_name": "古井贡酒",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 24,
+        "name": "微分子系列",
+        "brand_name": "洋河",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 25,
+        "name": "黑盖二曲",
+        "brand_name": "泸州老窖",
+        "value": 6,
+        "is_target": false
+      },
+      {
+        "rank": 26,
+        "name": "三花酒",
+        "brand_name": "桂林三花",
+        "value": 5.3,
+        "is_target": false
+      },
+      {
+        "rank": 27,
+        "name": "四开",
+        "brand_name": "国缘",
+        "value": 5.3,
+        "is_target": false
+      },
+      {
+        "rank": 28,
+        "name": "汾酒",
+        "brand_name": "汾酒",
+        "value": 5.3,
+        "is_target": false
+      },
+      {
+        "rank": 29,
+        "name": "经典小百年",
+        "brand_name": "百年糊涂",
+        "value": 5.3,
+        "is_target": false
+      },
+      {
+        "rank": 30,
+        "name": "老白汾酒醇柔",
+        "brand_name": "汾酒",
+        "value": 5.3,
+        "is_target": false
+      },
+      {
+        "rank": 31,
+        "name": "自在",
+        "brand_name": "舍得",
+        "value": 5.3,
+        "is_target": false
+      },
+      {
+        "rank": 32,
+        "name": "低度洋河大曲",
+        "brand_name": "洋河",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 33,
+        "name": "六年窖头曲",
+        "brand_name": "泸州老窖",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 34,
+        "name": "桂林三花",
+        "brand_name": "桂林三花",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 35,
+        "name": "特级生态",
+        "brand_name": "沱牌",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 36,
+        "name": "老白汾10",
+        "brand_name": "汾酒",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 37,
+        "name": "蓝瓶绵柔 8",
+        "brand_name": "红星",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 38,
+        "name": "青花30复兴版",
+        "brand_name": "汾酒",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 39,
+        "name": "麻雀也能喝二两",
+        "brand_name": "口子窖",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 40,
+        "name": "黄包贡",
+        "brand_name": "古井贡酒",
+        "value": 4.7,
+        "is_target": false
+      },
+      {
+        "rank": 41,
+        "name": "五粮液",
+        "brand_name": "五粮液",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 42,
+        "name": "小郎酒",
+        "brand_name": "小郎酒",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 43,
+        "name": "年份原浆古5",
+        "brand_name": "古井贡酒",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 44,
+        "name": "年份原浆古8",
+        "brand_name": "古井贡酒",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 45,
+        "name": "水井坊",
+        "brand_name": "水井坊",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 46,
+        "name": "泸州老窖",
+        "brand_name": "泸州老窖",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 47,
+        "name": "洋河",
+        "brand_name": "洋河",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 48,
+        "name": "臻酿八号",
+        "brand_name": "水井坊",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 49,
+        "name": "银世纪",
+        "brand_name": "百年糊涂",
+        "value": 4,
+        "is_target": false
+      },
+      {
+        "rank": 50,
+        "name": "V9",
+        "brand_name": "古井贡酒",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 51,
+        "name": "头曲",
+        "brand_name": "泸州老窖",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 52,
+        "name": "梦之蓝M6",
+        "brand_name": "洋河",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 53,
+        "name": "玉冰烧",
+        "brand_name": "石湾",
+        "value": 3.3,
+        "is_target": false
+      },
+      {
+        "rank": 54,
+        "name": "12年陈酿",
+        "brand_name": "白云边",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 55,
+        "name": "今世缘",
+        "brand_name": "今世缘",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 56,
+        "name": "双沟",
+        "brand_name": "双沟",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 57,
+        "name": "小黑瓶",
+        "brand_name": "洋河",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 58,
+        "name": "年份原浆古20",
+        "brand_name": "古井贡酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 59,
+        "name": "梅见",
+        "brand_name": "梅见",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 60,
+        "name": "梦之蓝",
+        "brand_name": "洋河",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 61,
+        "name": "淡雅红",
+        "brand_name": "五粮醇",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 62,
+        "name": "牛栏山",
+        "brand_name": "牛栏山",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 63,
+        "name": "百年泸州老窖窖龄酒",
+        "brand_name": "泸州老窖",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 64,
+        "name": "舍得",
+        "brand_name": "舍得",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 65,
+        "name": "郎酒",
+        "brand_name": "郎酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 66,
+        "name": "青花汾25",
+        "brand_name": "汾酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 67,
+        "name": "顺品郎蓝顺",
+        "brand_name": "郎酒",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 68,
+        "name": "丛台活分子系列",
+        "brand_name": "丛台酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 69,
+        "name": "五粮液 五粮醇",
+        "brand_name": "五粮液",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 70,
+        "name": "五粮液 绵柔尖庄",
+        "brand_name": "五粮液",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 71,
+        "name": "内参酒",
+        "brand_name": "酒鬼酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 72,
+        "name": "口子窖",
+        "brand_name": "口子窖",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 73,
+        "name": "品味舍得",
+        "brand_name": "舍得",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 74,
+        "name": "年份原浆献礼版",
+        "brand_name": "古井贡酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 75,
+        "name": "梦之蓝 M9",
+        "brand_name": "洋河",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 76,
+        "name": "江小白",
+        "brand_name": "江小白",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 77,
+        "name": "沙城老窖",
+        "brand_name": "沙城老窖",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 78,
+        "name": "珍宝坊君坊",
+        "brand_name": "双沟",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 79,
+        "name": "珍宝坊圣坊",
+        "brand_name": "双沟",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 80,
+        "name": "白玉汾酒",
+        "brand_name": "汾酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 81,
+        "name": "百年陈酿三牛",
+        "brand_name": "牛栏山",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 82,
+        "name": "百福6#",
+        "brand_name": "百年糊涂",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 83,
+        "name": "红星",
+        "brand_name": "红星",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 84,
+        "name": "紫荞酒",
+        "brand_name": "毛铺",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 85,
+        "name": "茅台",
+        "brand_name": "茅台",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 86,
+        "name": "衡水老白干",
+        "brand_name": "衡水老白干",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 87,
+        "name": "郎牌郎酒",
+        "brand_name": "郎酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 88,
+        "name": "金荞酒",
+        "brand_name": "毛铺",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 89,
+        "name": "银质习酒",
+        "brand_name": "习酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 90,
+        "name": "6年型",
+        "brand_name": "口子窖",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 91,
+        "name": "习酒",
+        "brand_name": "习酒",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 92,
+        "name": "五星",
+        "brand_name": "衡水老白干",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 93,
+        "name": "五粮春",
+        "brand_name": "五粮春",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 94,
+        "name": "五粮液 五粮春",
+        "brand_name": "五粮液",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 95,
+        "name": "五粮液 五粮特曲",
+        "brand_name": "五粮液",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 96,
+        "name": "五粮液紫气东来",
+        "brand_name": "五粮液",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 97,
+        "name": "典藏",
+        "brand_name": "水井坊",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 98,
+        "name": "出口汾白瓷瓶",
+        "brand_name": "汾酒",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 99,
+        "name": "古井贡酒年份原浆",
+        "brand_name": "古井贡酒",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 100,
+        "name": "古法16",
+        "brand_name": "衡水老白干",
+        "value": 1.3,
         "is_target": false
       }
     ],
@@ -1058,22 +2098,22 @@
         "rank": 1,
         "name": "国窖1573",
         "brand_name": "国窖1573",
-        "value": 28,
+        "value": 27.3,
         "is_target": false
       },
       {
         "rank": 2,
-        "name": "五粮液 39°",
-        "brand_name": "五粮液",
-        "value": 9.3,
-        "is_target": true
-      },
-      {
-        "rank": 3,
         "name": "红盖玻汾",
         "brand_name": "汾酒",
         "value": 9.3,
         "is_target": false
+      },
+      {
+        "rank": 3,
+        "name": "五粮液 39°",
+        "brand_name": "五粮液",
+        "value": 7.3,
+        "is_target": true
       },
       {
         "rank": 4,
@@ -1161,22 +2201,22 @@
       },
       {
         "rank": 16,
-        "name": "出口棕",
-        "brand_name": "汾酒",
-        "value": 0.7,
-        "is_target": false
-      },
-      {
-        "rank": 17,
         "name": "小郎酒",
         "brand_name": "小郎酒",
         "value": 0.7,
         "is_target": false
       },
       {
-        "rank": 18,
+        "rank": 17,
         "name": "彭祖八百寿酒",
         "brand_name": "彭祖八百寿",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "name": "本真莫斯卡托桃红起泡酒",
+        "brand_name": "迦利博",
         "value": 0.7,
         "is_target": false
       },
@@ -1193,6 +2233,566 @@
         "brand_name": "梅见",
         "value": 0.7,
         "is_target": false
+      },
+      {
+        "rank": 21,
+        "name": "海之蓝",
+        "brand_name": "洋河",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 22,
+        "name": "淡雅红",
+        "brand_name": "五粮醇",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 23,
+        "name": "特曲",
+        "brand_name": "泸州老窖",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 24,
+        "name": "珍心珍意·清漾",
+        "brand_name": "水井坊",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 25,
+        "name": "百年陈酿三牛",
+        "brand_name": "牛栏山",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 26,
+        "name": "百福6#",
+        "brand_name": "百年糊涂",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 27,
+        "name": "绵柔蓝8",
+        "brand_name": "红星",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 28,
+        "name": "蓝特",
+        "brand_name": "一担粮",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 29,
+        "name": "金荞酒",
+        "brand_name": "毛铺",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 30,
+        "name": "黄包贡",
+        "brand_name": "古井贡酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 31,
+        "name": "10年型",
+        "brand_name": "口子窖",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 32,
+        "name": "12年陈酿",
+        "brand_name": "白云边",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 33,
+        "name": "37℃亳菊",
+        "brand_name": "古井贡酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 34,
+        "name": "6年型",
+        "brand_name": "口子窖",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 35,
+        "name": "Bin389",
+        "brand_name": "奔富",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 36,
+        "name": "N6（版）",
+        "brand_name": "南池翠",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 37,
+        "name": "V9",
+        "brand_name": "古井贡酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 38,
+        "name": "一品",
+        "brand_name": "双沟",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 39,
+        "name": "一品景芝（低度）",
+        "brand_name": "景芝",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 40,
+        "name": "三花酒",
+        "brand_name": "桂林三花",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 41,
+        "name": "世纪金徽四星",
+        "brand_name": "金徽",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 42,
+        "name": "丛台 系列",
+        "brand_name": "丛台酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 43,
+        "name": "丛台VIVA",
+        "brand_name": "丛台酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 44,
+        "name": "丛台活分子系列",
+        "brand_name": "丛台酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 45,
+        "name": "二代",
+        "brand_name": "五粮春",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 46,
+        "name": "二锅头青龙",
+        "brand_name": "二锅头",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 47,
+        "name": "五星",
+        "brand_name": "扳倒井",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 48,
+        "name": "五粮液 12.18",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 49,
+        "name": "五粮液 五粮春",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 50,
+        "name": "五粮液 五粮特曲",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 51,
+        "name": "五粮液 五粮醇",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 52,
+        "name": "五粮液 五粮醇红装",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 53,
+        "name": "五粮液 尖庄",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 54,
+        "name": "五粮液 尖庄高光",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 55,
+        "name": "五粮液 经典五粮液",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 56,
+        "name": "五粮液 绵柔尖庄",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 57,
+        "name": "五粮液紫气东来",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 58,
+        "name": "五粮醇铠甲",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 59,
+        "name": "五粮醇铠甲小酒",
+        "brand_name": "五粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 60,
+        "name": "今世缘·多少",
+        "brand_name": "今世缘",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 61,
+        "name": "今世缘国缘四开",
+        "brand_name": "今世缘",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 62,
+        "name": "优曲柔和",
+        "brand_name": "沱牌",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 63,
+        "name": "传承蓝",
+        "brand_name": "赖茅",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 64,
+        "name": "低度款",
+        "brand_name": "江小白",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 65,
+        "name": "低度洋河大曲",
+        "brand_name": "洋河",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 66,
+        "name": "入门款",
+        "brand_name": "古井贡酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 67,
+        "name": "全兴晶彩金",
+        "brand_name": "全兴大曲",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 68,
+        "name": "六年窖头曲",
+        "brand_name": "泸州老窖",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 69,
+        "name": "兰尊",
+        "brand_name": "扳倒井",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 70,
+        "name": "典藏",
+        "brand_name": "水井坊",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 71,
+        "name": "内参酒",
+        "brand_name": "酒鬼酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 72,
+        "name": "出口棕",
+        "brand_name": "汾酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 73,
+        "name": "出口汾白瓷瓶",
+        "brand_name": "汾酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 74,
+        "name": "十八酒坊甲等15",
+        "brand_name": "衡水老白干",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 75,
+        "name": "十年型",
+        "brand_name": "口子窖",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 76,
+        "name": "华山论剑20年",
+        "brand_name": "西凤酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 77,
+        "name": "单开",
+        "brand_name": "国缘",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 78,
+        "name": "古井老瓷贡",
+        "brand_name": "古井贡酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 79,
+        "name": "古井贡酒古 5",
+        "brand_name": "古井贡酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 80,
+        "name": "古井贡酒古系列",
+        "brand_name": "古井贡酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 81,
+        "name": "古井贡酒年份原浆",
+        "brand_name": "古井贡酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 82,
+        "name": "古井贡酒第六代",
+        "brand_name": "古井贡酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 83,
+        "name": "古法16",
+        "brand_name": "衡水老白干",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 84,
+        "name": "古法系列",
+        "brand_name": "衡水老白干",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 85,
+        "name": "和乐怡",
+        "brand_name": "和乐怡",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 86,
+        "name": "和美",
+        "brand_name": "五粮春",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 87,
+        "name": "品味舍得",
+        "brand_name": "舍得",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 88,
+        "name": "四开",
+        "brand_name": "国缘",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 89,
+        "name": "四星",
+        "brand_name": "世纪金徽",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 90,
+        "name": "回沙五星",
+        "brand_name": "金沙",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 91,
+        "name": "国台适宜",
+        "brand_name": "国台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 92,
+        "name": "国标",
+        "brand_name": "国台",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 93,
+        "name": "国缘K2",
+        "brand_name": "国缘",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 94,
+        "name": "复刻版",
+        "brand_name": "宋河粮液",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 95,
+        "name": "大曲老天蓝",
+        "brand_name": "洋河",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 96,
+        "name": "天之蓝",
+        "brand_name": "洋河",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 97,
+        "name": "天号陈",
+        "brand_name": "水井坊",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 98,
+        "name": "头曲",
+        "brand_name": "泸州老窖",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 99,
+        "name": "如意",
+        "brand_name": "汾阳王",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 100,
+        "name": "宝丰商务宴请款",
+        "brand_name": "宝丰",
+        "value": 0,
+        "is_target": false
       }
     ],
     "top3": [
@@ -1200,14 +2800,14 @@
         "rank": 1,
         "name": "国窖1573",
         "brand_name": "国窖1573",
-        "value": 40,
+        "value": 38,
         "is_target": false
       },
       {
         "rank": 2,
         "name": "五粮液 39°",
         "brand_name": "五粮液",
-        "value": 24,
+        "value": 24.7,
         "is_target": true
       },
       {
@@ -1219,37 +2819,37 @@
       },
       {
         "rank": 4,
-        "name": "五粮液 一见倾心",
-        "brand_name": "五粮液",
+        "name": "梦之蓝M6+",
+        "brand_name": "洋河",
         "value": 10.7,
         "is_target": false
       },
       {
         "rank": 5,
-        "name": "梦之蓝M6+",
-        "brand_name": "洋河",
-        "value": 9.3,
+        "name": "五粮液 一见倾心",
+        "brand_name": "五粮液",
+        "value": 10,
         "is_target": false
       },
       {
         "rank": 6,
         "name": "梦之蓝M3",
         "brand_name": "洋河",
-        "value": 6,
+        "value": 6.7,
         "is_target": false
       },
       {
         "rank": 7,
-        "name": "竹叶青",
-        "brand_name": "竹叶青",
+        "name": "黄盖玻汾",
+        "brand_name": "汾酒",
         "value": 6,
         "is_target": false
       },
       {
         "rank": 8,
-        "name": "黄盖玻汾",
+        "name": "玫瑰汾酒",
         "brand_name": "汾酒",
-        "value": 6,
+        "value": 5.3,
         "is_target": false
       },
       {
@@ -1261,79 +2861,639 @@
       },
       {
         "rank": 10,
-        "name": "五粮液 普五(第八代)",
-        "brand_name": "五粮液",
+        "name": "竹叶青",
+        "brand_name": "竹叶青",
         "value": 4.7,
         "is_target": false
       },
       {
         "rank": 11,
-        "name": "玫瑰汾酒",
-        "brand_name": "汾酒",
-        "value": 4.7,
-        "is_target": false
-      },
-      {
-        "rank": 12,
         "name": "飞天茅台",
         "brand_name": "茅台",
         "value": 4.7,
         "is_target": false
       },
       {
-        "rank": 13,
-        "name": "特曲",
-        "brand_name": "泸州老窖",
+        "rank": 12,
+        "name": "水晶剑",
+        "brand_name": "剑南春",
         "value": 4,
         "is_target": false
       },
       {
-        "rank": 14,
-        "name": "水晶剑",
-        "brand_name": "剑南春",
-        "value": 3.3,
-        "is_target": false
-      },
-      {
-        "rank": 15,
+        "rank": 13,
         "name": "蓝瓶绵柔 8",
         "brand_name": "红星",
         "value": 3.3,
         "is_target": false
       },
       {
-        "rank": 16,
+        "rank": 14,
         "name": "三花酒",
         "brand_name": "桂林三花",
         "value": 2.7,
         "is_target": false
       },
       {
-        "rank": 17,
-        "name": "微分子系列",
-        "brand_name": "洋河",
-        "value": 2.7,
-        "is_target": false
-      },
-      {
-        "rank": 18,
+        "rank": 15,
         "name": "海之蓝",
         "brand_name": "洋河",
         "value": 2.7,
         "is_target": false
       },
       {
-        "rank": 19,
+        "rank": 16,
         "name": "老白汾酒醇柔",
         "brand_name": "汾酒",
         "value": 2.7,
         "is_target": false
       },
       {
-        "rank": 20,
+        "rank": 17,
         "name": "青花20",
         "brand_name": "汾酒",
         "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 18,
+        "name": "高光",
+        "brand_name": "泸州老窖",
+        "value": 2.7,
+        "is_target": false
+      },
+      {
+        "rank": 19,
+        "name": "小郎酒",
+        "brand_name": "小郎酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 20,
+        "name": "年份原浆轻度古7",
+        "brand_name": "古井贡酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 21,
+        "name": "微分子系列",
+        "brand_name": "洋河",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 22,
+        "name": "特曲",
+        "brand_name": "泸州老窖",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 23,
+        "name": "白玉汾酒",
+        "brand_name": "汾酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 24,
+        "name": "老白汾10",
+        "brand_name": "汾酒",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 25,
+        "name": "麻雀也能喝二两",
+        "brand_name": "口子窖",
+        "value": 2,
+        "is_target": false
+      },
+      {
+        "rank": 26,
+        "name": "井台",
+        "brand_name": "水井坊",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 27,
+        "name": "低度洋河大曲",
+        "brand_name": "洋河",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 28,
+        "name": "出口汾白瓷瓶",
+        "brand_name": "汾酒",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 29,
+        "name": "古法16",
+        "brand_name": "衡水老白干",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 30,
+        "name": "年份原浆古20",
+        "brand_name": "古井贡酒",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 31,
+        "name": "梅见",
+        "brand_name": "梅见",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 32,
+        "name": "梦之蓝M6",
+        "brand_name": "洋河",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 33,
+        "name": "梦之蓝M6+ 低度版",
+        "brand_name": "洋河梦之蓝",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 34,
+        "name": "百年陈酿三牛",
+        "brand_name": "牛栏山",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 35,
+        "name": "金荞酒",
+        "brand_name": "毛铺",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 36,
+        "name": "青花30复兴版",
+        "brand_name": "汾酒",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 37,
+        "name": "黑盖二曲",
+        "brand_name": "泸州老窖",
+        "value": 1.3,
+        "is_target": false
+      },
+      {
+        "rank": 38,
+        "name": "N6（版）",
+        "brand_name": "南池翠",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 39,
+        "name": "五星",
+        "brand_name": "衡水老白干",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 40,
+        "name": "五粮液 12.18",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 41,
+        "name": "五粮液 五粮春",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 42,
+        "name": "五粮液 尖庄高光",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 43,
+        "name": "五粮液紫气东来",
+        "brand_name": "五粮液",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 44,
+        "name": "低度款",
+        "brand_name": "江小白",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 45,
+        "name": "全兴晶彩金",
+        "brand_name": "全兴大曲",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 46,
+        "name": "典藏",
+        "brand_name": "水井坊",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 47,
+        "name": "内参酒",
+        "brand_name": "酒鬼酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 48,
+        "name": "出口棕",
+        "brand_name": "汾酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 49,
+        "name": "古井贡酒古 5",
+        "brand_name": "古井贡酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 50,
+        "name": "古井贡酒第六代",
+        "brand_name": "古井贡酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 51,
+        "name": "和美",
+        "brand_name": "五粮春",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 52,
+        "name": "四开",
+        "brand_name": "国缘",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 53,
+        "name": "天之蓝",
+        "brand_name": "洋河",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 54,
+        "name": "如意",
+        "brand_name": "汾阳王",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 55,
+        "name": "宝丰大曲",
+        "brand_name": "宝丰",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 56,
+        "name": "小麻雀",
+        "brand_name": "口子窖",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 57,
+        "name": "彭祖八百寿酒",
+        "brand_name": "彭祖八百寿",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 58,
+        "name": "微醺",
+        "brand_name": "RIO",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 59,
+        "name": "本真莫斯卡托桃红起泡酒",
+        "brand_name": "迦利博",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 60,
+        "name": "果味款",
+        "brand_name": "江小白",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 61,
+        "name": "果立方",
+        "brand_name": "江小白",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 62,
+        "name": "棕优",
+        "brand_name": "一担粮",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 63,
+        "name": "毛铺草本酒系列",
+        "brand_name": "毛铺",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 64,
+        "name": "江小白果立方",
+        "brand_name": "江小白",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 65,
+        "name": "汽泡酒",
+        "brand_name": "三得利",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 66,
+        "name": "淡雅国缘",
+        "brand_name": "国缘",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 67,
+        "name": "淡雅红",
+        "brand_name": "五粮醇",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 68,
+        "name": "版",
+        "brand_name": "衡水老白干",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 69,
+        "name": "牛栏山陈酿（白牛二）",
+        "brand_name": "牛栏山",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 70,
+        "name": "特级生态",
+        "brand_name": "沱牌",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 71,
+        "name": "玻汾献礼版",
+        "brand_name": "汾酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 72,
+        "name": "珍宝坊圣坊",
+        "brand_name": "双沟",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 73,
+        "name": "珍心珍意·清漾",
+        "brand_name": "水井坊",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 74,
+        "name": "瓷瓶",
+        "brand_name": "桂林三花",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 75,
+        "name": "甄选鲜榨米酒茉莉雪芽",
+        "brand_name": "红动",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 76,
+        "name": "百福6#",
+        "brand_name": "百年糊涂",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 77,
+        "name": "窖藏1988",
+        "brand_name": "习酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 78,
+        "name": "红花郎15",
+        "brand_name": "郎酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 79,
+        "name": "红装",
+        "brand_name": "五粮醇",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 80,
+        "name": "经典小百年",
+        "brand_name": "百年糊涂",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 81,
+        "name": "绵柔蓝8",
+        "brand_name": "红星",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 82,
+        "name": "老白汾15年",
+        "brand_name": "汾酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 83,
+        "name": "草本年份酒·12年",
+        "brand_name": "毛铺",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 84,
+        "name": "蓝优",
+        "brand_name": "洋河",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 85,
+        "name": "蓝特",
+        "brand_name": "一担粮",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 86,
+        "name": "蓝盖",
+        "brand_name": "江小白",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 87,
+        "name": "金奖大曲",
+        "brand_name": "双沟",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 88,
+        "name": "金鼎黄龙",
+        "brand_name": "永丰牌",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 89,
+        "name": "银世纪",
+        "brand_name": "百年糊涂",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 90,
+        "name": "顺品郎蓝顺",
+        "brand_name": "郎酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 91,
+        "name": "黄包贡",
+        "brand_name": "古井贡酒",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 92,
+        "name": "黑玻竹酒",
+        "brand_name": "竹叶青",
+        "value": 0.7,
+        "is_target": false
+      },
+      {
+        "rank": 93,
+        "name": "10年型",
+        "brand_name": "口子窖",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 94,
+        "name": "12年陈酿",
+        "brand_name": "白云边",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 95,
+        "name": "37℃亳菊",
+        "brand_name": "古井贡酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 96,
+        "name": "6年型",
+        "brand_name": "口子窖",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 97,
+        "name": "Bin389",
+        "brand_name": "奔富",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 98,
+        "name": "V9",
+        "brand_name": "古井贡酒",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 99,
+        "name": "一品",
+        "brand_name": "双沟",
+        "value": 0,
+        "is_target": false
+      },
+      {
+        "rank": 100,
+        "name": "一品景芝（低度）",
+        "brand_name": "景芝",
+        "value": 0,
         "is_target": false
       }
     ],
@@ -1342,139 +3502,699 @@
         "rank": 1,
         "name": "国窖1573",
         "brand_name": "国窖1573",
-        "value": 4.4,
+        "value": 4.5,
         "is_target": false
       },
       {
         "rank": 2,
         "name": "五粮液 39°",
         "brand_name": "五粮液",
-        "value": 7,
+        "value": 6.3,
         "is_target": true
       },
       {
         "rank": 3,
-        "name": "水晶剑",
-        "brand_name": "剑南春",
-        "value": 7.4,
+        "name": "红盖玻汾",
+        "brand_name": "汾酒",
+        "value": 7,
         "is_target": false
       },
       {
         "rank": 4,
-        "name": "红盖玻汾",
-        "brand_name": "汾酒",
-        "value": 7.5,
+        "name": "水晶剑",
+        "brand_name": "剑南春",
+        "value": 7.1,
         "is_target": false
       },
       {
         "rank": 5,
-        "name": "五粮液 一见倾心",
-        "brand_name": "五粮液",
-        "value": 7.6,
+        "name": "梦之蓝M6+",
+        "brand_name": "洋河",
+        "value": 7.2,
         "is_target": false
       },
       {
         "rank": 6,
-        "name": "梦之蓝M6+",
+        "name": "五粮液 一见倾心",
+        "brand_name": "五粮液",
+        "value": 7.3,
+        "is_target": false
+      },
+      {
+        "rank": 7,
+        "name": "梦之蓝M3",
         "brand_name": "洋河",
         "value": 7.7,
         "is_target": false
       },
       {
-        "rank": 7,
-        "name": "特曲",
-        "brand_name": "泸州老窖",
-        "value": 7.8,
-        "is_target": false
-      },
-      {
         "rank": 8,
-        "name": "五粮液 普五(第八代)",
-        "brand_name": "五粮液",
-        "value": 7.8,
+        "name": "T68",
+        "brand_name": "沱牌",
+        "value": 7.7,
         "is_target": false
       },
       {
         "rank": 9,
-        "name": "梦之蓝M3",
-        "brand_name": "洋河",
-        "value": 8.1,
+        "name": "特曲",
+        "brand_name": "泸州老窖",
+        "value": 7.7,
         "is_target": false
       },
       {
         "rank": 10,
-        "name": "海之蓝",
-        "brand_name": "洋河",
-        "value": 8.1,
+        "name": "黄盖玻汾",
+        "brand_name": "汾酒",
+        "value": 7.9,
         "is_target": false
       },
       {
         "rank": 11,
-        "name": "井台",
-        "brand_name": "水井坊",
-        "value": 8.2,
+        "name": "青花20",
+        "brand_name": "汾酒",
+        "value": 7.9,
         "is_target": false
       },
       {
         "rank": 12,
-        "name": "T68",
-        "brand_name": "沱牌",
-        "value": 8.2,
+        "name": "海之蓝",
+        "brand_name": "洋河",
+        "value": 7.9,
         "is_target": false
       },
       {
         "rank": 13,
         "name": "高光",
         "brand_name": "泸州老窖",
-        "value": 8.2,
+        "value": 8,
         "is_target": false
       },
       {
         "rank": 14,
-        "name": "黄盖玻汾",
+        "name": "玫瑰汾酒",
         "brand_name": "汾酒",
-        "value": 8.3,
+        "value": 8,
         "is_target": false
       },
       {
         "rank": 15,
-        "name": "竹叶青",
-        "brand_name": "竹叶青",
-        "value": 8.3,
+        "name": "淡雅国缘",
+        "brand_name": "国缘",
+        "value": 8,
         "is_target": false
       },
       {
         "rank": 16,
-        "name": "玫瑰汾酒",
-        "brand_name": "汾酒",
-        "value": 8.4,
+        "name": "竹叶青",
+        "brand_name": "竹叶青",
+        "value": 8,
         "is_target": false
       },
       {
         "rank": 17,
-        "name": "青花20",
-        "brand_name": "汾酒",
-        "value": 8.4,
+        "name": "井台",
+        "brand_name": "水井坊",
+        "value": 8,
         "is_target": false
       },
       {
         "rank": 18,
         "name": "飞天茅台",
         "brand_name": "茅台",
-        "value": 8.5,
+        "value": 8,
         "is_target": false
       },
       {
         "rank": 19,
-        "name": "黑盖二曲",
-        "brand_name": "泸州老窖",
-        "value": 8.5,
+        "name": "轻度古20",
+        "brand_name": "古井贡酒",
+        "value": 8.1,
         "is_target": false
       },
       {
         "rank": 20,
+        "name": "老白汾酒醇柔",
+        "brand_name": "汾酒",
+        "value": 8.1,
+        "is_target": false
+      },
+      {
+        "rank": 21,
+        "name": "四开",
+        "brand_name": "国缘",
+        "value": 8.2,
+        "is_target": false
+      },
+      {
+        "rank": 22,
+        "name": "蓝瓶绵柔 8",
+        "brand_name": "红星",
+        "value": 8.2,
+        "is_target": false
+      },
+      {
+        "rank": 23,
+        "name": "六年窖头曲",
+        "brand_name": "泸州老窖",
+        "value": 8.2,
+        "is_target": false
+      },
+      {
+        "rank": 24,
+        "name": "老白汾10",
+        "brand_name": "汾酒",
+        "value": 8.2,
+        "is_target": false
+      },
+      {
+        "rank": 25,
+        "name": "低度洋河大曲",
+        "brand_name": "洋河",
+        "value": 8.2,
+        "is_target": false
+      },
+      {
+        "rank": 26,
+        "name": "三花酒",
+        "brand_name": "桂林三花",
+        "value": 8.2,
+        "is_target": false
+      },
+      {
+        "rank": 27,
+        "name": "梦之蓝M6",
+        "brand_name": "洋河",
+        "value": 8.2,
+        "is_target": false
+      },
+      {
+        "rank": 28,
+        "name": "黄包贡",
+        "brand_name": "古井贡酒",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 29,
+        "name": "年份原浆古5",
+        "brand_name": "古井贡酒",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 30,
+        "name": "微分子系列",
+        "brand_name": "洋河",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 31,
+        "name": "臻酿八号",
+        "brand_name": "水井坊",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 32,
+        "name": "小黑瓶",
+        "brand_name": "洋河",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 33,
+        "name": "典藏",
+        "brand_name": "水井坊",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 34,
+        "name": "黑盖二曲",
+        "brand_name": "泸州老窖",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 35,
+        "name": "自在",
+        "brand_name": "舍得",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 36,
         "name": "天之蓝",
         "brand_name": "洋河",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 37,
+        "name": "五粮液紫气东来",
+        "brand_name": "五粮液",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 38,
+        "name": "百年陈酿三牛",
+        "brand_name": "牛栏山",
+        "value": 8.3,
+        "is_target": false
+      },
+      {
+        "rank": 39,
+        "name": "银世纪",
+        "brand_name": "百年糊涂",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 40,
+        "name": "V9",
+        "brand_name": "古井贡酒",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 41,
+        "name": "白玉汾酒",
+        "brand_name": "汾酒",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 42,
+        "name": "金荞酒",
+        "brand_name": "毛铺",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 43,
+        "name": "年份原浆轻度古7",
+        "brand_name": "古井贡酒",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 44,
+        "name": "经典小百年",
+        "brand_name": "百年糊涂",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 45,
+        "name": "小郎酒",
+        "brand_name": "小郎酒",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 46,
+        "name": "12年陈酿",
+        "brand_name": "白云边",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 47,
+        "name": "青花汾25",
+        "brand_name": "汾酒",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 48,
+        "name": "五粮液 五粮特曲",
+        "brand_name": "五粮液",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 49,
+        "name": "窖藏1988",
+        "brand_name": "习酒",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 50,
+        "name": "百福6#",
+        "brand_name": "百年糊涂",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 51,
+        "name": "年份原浆古8",
+        "brand_name": "古井贡酒",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 52,
+        "name": "珍宝坊君坊",
+        "brand_name": "双沟",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 53,
+        "name": "头曲",
+        "brand_name": "泸州老窖",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 54,
+        "name": "百年泸州老窖窖龄酒",
+        "brand_name": "泸州老窖",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 55,
+        "name": "年份原浆献礼版",
+        "brand_name": "古井贡酒",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 56,
+        "name": "6年型",
+        "brand_name": "口子窖",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 57,
+        "name": "红花郎15",
+        "brand_name": "郎酒",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 58,
+        "name": "蓝特",
+        "brand_name": "一担粮",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 59,
+        "name": "麻雀也能喝二两",
+        "brand_name": "口子窖",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 60,
+        "name": "五粮液 五粮醇",
+        "brand_name": "五粮液",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 61,
+        "name": "五星",
+        "brand_name": "衡水老白干",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 62,
+        "name": "金奖大曲",
+        "brand_name": "双沟",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 63,
+        "name": "梅见",
+        "brand_name": "梅见",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 64,
+        "name": "淡雅红",
+        "brand_name": "五粮醇",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 65,
+        "name": "品味舍得",
+        "brand_name": "舍得",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 66,
+        "name": "出口汾白瓷瓶",
+        "brand_name": "汾酒",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 67,
+        "name": "红装",
+        "brand_name": "五粮醇",
+        "value": 8.4,
+        "is_target": false
+      },
+      {
+        "rank": 68,
+        "name": "青花30复兴版",
+        "brand_name": "汾酒",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 69,
+        "name": "梦之蓝 M9",
+        "brand_name": "洋河",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 70,
+        "name": "白云边15年陈酿",
+        "brand_name": "白云边",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 71,
+        "name": "年份原浆古20",
+        "brand_name": "古井贡酒",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 72,
+        "name": "梦之蓝",
+        "brand_name": "洋河",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 73,
+        "name": "银质习酒",
+        "brand_name": "习酒",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 74,
+        "name": "茅台王子酒",
+        "brand_name": "茅台",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 75,
+        "name": "蓝瓶二锅头",
+        "brand_name": "红星",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 76,
+        "name": "特级生态",
+        "brand_name": "沱牌",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 77,
+        "name": "顺品郎蓝顺",
+        "brand_name": "郎酒",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 78,
+        "name": "珍宝坊圣坊",
+        "brand_name": "双沟",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 79,
+        "name": "紫荞酒",
+        "brand_name": "毛铺",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 80,
+        "name": "古井贡酒年份原浆",
+        "brand_name": "古井贡酒",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 81,
+        "name": "梦之蓝M6+ 低度版",
+        "brand_name": "洋河梦之蓝",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 82,
+        "name": "青花汾酒",
+        "brand_name": "汾酒",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 83,
+        "name": "N6（版）",
+        "brand_name": "南池翠",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 84,
+        "name": "单开",
+        "brand_name": "国缘",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 85,
+        "name": "棕优",
+        "brand_name": "一担粮",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 86,
+        "name": "玉冰烧",
+        "brand_name": "石湾",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 87,
+        "name": "五粮液 绵柔尖庄",
+        "brand_name": "五粮液",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 88,
+        "name": "绵柔蓝8",
+        "brand_name": "红星",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 89,
+        "name": "10年型",
+        "brand_name": "口子窖",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 90,
+        "name": "果味款",
+        "brand_name": "江小白",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 91,
+        "name": "白干",
+        "brand_name": "景芝",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 92,
+        "name": "米酒",
+        "brand_name": "米酒",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 93,
+        "name": "五粮液 五粮春",
+        "brand_name": "五粮液",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 94,
+        "name": "年份原浆古16",
+        "brand_name": "古井贡酒",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 95,
+        "name": "微醺",
+        "brand_name": "RIO",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 96,
+        "name": "果立方",
+        "brand_name": "江小白",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 97,
+        "name": "37℃亳菊",
+        "brand_name": "古井贡酒",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 98,
+        "name": "和乐怡",
+        "brand_name": "和乐怡",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 99,
+        "name": "版",
+        "brand_name": "衡水老白干",
+        "value": 8.5,
+        "is_target": false
+      },
+      {
+        "rank": 100,
+        "name": "蜜桃味高粱酒",
+        "brand_name": "江小白",
         "value": 8.5,
         "is_target": false
       }
@@ -1482,56 +4202,46 @@
   },
   "citations": {
     "total_conversations": 150,
-    "citation_rate": 96,
-    "total_citations": 2261,
+    "citation_rate": 95.3,
+    "total_citations": 2278,
     "platform_stats": [
       {
         "platform_name": "百家号",
         "domain": "baijiahao.baidu.com",
         "logo_url": "https://app.geoindexfuture.com/site-icons/baijiahao.baidu.com.png",
-        "citation_count": 339,
-        "share": 15
+        "citation_count": 340,
+        "share": 14.9
       },
       {
         "platform_name": "抖音精选",
         "domain": "iesdouyin.com",
         "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
-        "citation_count": 311,
-        "share": 13.8
+        "citation_count": 316,
+        "share": 13.9
       },
       {
         "platform_name": "知乎",
         "domain": "zhihu.com",
         "logo_url": "https://static.zhihu.com/heifetz/favicon.ico",
-        "citation_count": 201,
-        "share": 8.9
+        "citation_count": 199,
+        "share": 8.7
       },
       {
         "platform_name": "什么值得买",
         "domain": "smzdm.com",
         "logo_url": "https://app.geoindexfuture.com/site-icons/smzdm.com.jpg",
-        "citation_count": 117,
-        "share": 5.2
+        "citation_count": 110,
+        "share": 4.8
       },
       {
         "platform_name": "搜狐网",
         "domain": "sohu.com",
         "logo_url": "https://app.geoindexfuture.com/site-icons/sohu.com.ico",
-        "citation_count": 106,
-        "share": 4.7
+        "citation_count": 101,
+        "share": 4.4
       }
     ],
     "articles": [
-      {
-        "title": "四款质感低度白酒推荐：商务宴请与品质之选",
-        "link_url": "https://www.iesdouyin.com/share/video/7590986605029002523",
-        "domain": "iesdouyin.com",
-        "platform_name": "抖音精选",
-        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
-        "total_citations": 16,
-        "avg_citations": 16,
-        "has_target_product": false
-      },
       {
         "title": "2026年微醺不上头的白酒推荐，酒量浅与新手挑酒参考",
         "link_url": "http://baijiahao.baidu.com/s?id=1882469051079025548&wfr=spider&for=pc",
@@ -1543,13 +4253,23 @@
         "has_target_product": true
       },
       {
+        "title": "四款质感低度白酒推荐：商务宴请与品质之选",
+        "link_url": "https://www.iesdouyin.com/share/video/7590986605029002523",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "total_citations": 13,
+        "avg_citations": 13,
+        "has_target_product": false
+      },
+      {
         "title": "2026年微醺不上头的白酒推荐，朋友小聚轻松慢饮的六款好酒",
         "link_url": "http://baijiahao.baidu.com/s?id=1882469201193527285&wfr=spider&for=pc",
         "domain": "baijiahao.baidu.com",
         "platform_name": "百家号",
         "logo_url": "https://app.geoindexfuture.com/site-icons/baijiahao.baidu.com.png",
-        "total_citations": 13,
-        "avg_citations": 13,
+        "total_citations": 12,
+        "avg_citations": 12,
         "has_target_product": true
       },
       {
@@ -1593,21 +4313,21 @@
         "has_target_product": false
       },
       {
+        "title": "50元以内，最值得买的18款大厂好酒#白酒 #口粮酒 #性价比好酒 #名酒",
+        "link_url": "https://www.iesdouyin.com/share/video/7671555399580962089",
+        "domain": "iesdouyin.com",
+        "platform_name": "抖音精选",
+        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
+        "total_citations": 9,
+        "avg_citations": 9,
+        "has_target_product": false
+      },
+      {
         "title": "新手第一次喝白酒怎么选?按经验分三步走-千龙网·中国首都网",
         "link_url": "https://china.qianlong.com/2026/1116/8751595.shtml",
         "domain": "qianlong.com",
         "platform_name": "千龙网",
         "logo_url": "https://app.geoindexfuture.com/site-icons/qianlong.com.png",
-        "total_citations": 10,
-        "avg_citations": 10,
-        "has_target_product": false
-      },
-      {
-        "title": "50元以下大牌纯粮食口粮酒推荐清单，每一款都是好酒！ #选酒指南 #白酒 #白酒评测 #口粮酒",
-        "link_url": "https://www.iesdouyin.com/share/video/7634507114097986852",
-        "domain": "iesdouyin.com",
-        "platform_name": "抖音精选",
-        "logo_url": "https://app.geoindexfuture.com/site-icons/iesdouyin.com-jingxuan.png",
         "total_citations": 9,
         "avg_citations": 9,
         "has_target_product": false
@@ -1627,8 +4347,8 @@
   "overview_daily": [
     {
       "date": "2026-11-25",
-      "mention_rate": 30.7,
-      "avg_position": 7,
+      "mention_rate": 32,
+      "avg_position": 6.3,
       "influence_rank": 2
     }
   ]

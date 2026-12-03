@@ -87,7 +87,7 @@ export default function Page_CoreDataOverview() {
           </div>
           <div className="flex-1 flex items-center min-h-0">
             <p className="text-[22px] leading-relaxed text-zinc-700 font-bold">
-              普五八代提及率由66.7%升至75.3%，综合排名由NO.3升至NO.1。经典五粮液提及率由6.7%升至35.3%，综合排名由NO.27升至NO.5。39度五粮液提及率由16.7%升至30.7%，综合排名由NO.8升至NO.2。
+              普五八代提及率由66.7%升至75.3%，综合排名由NO.3升至NO.1。经典五粮液提及率由6.7%升至48.7%，综合排名由NO.27升至NO.2。39度五粮液提及率由16.7%升至32%，综合排名由NO.8升至NO.2。
             </p>
           </div>
         </div>
@@ -99,7 +99,7 @@ export default function Page_CoreDataOverview() {
           </div>
           <div className="flex-1 flex items-center min-h-0">
             <p className="text-[22px] leading-relaxed text-zinc-700 font-bold">
-              普五八代守住NO.1，Top1从9.3%向飞天茅台20%靠拢，补齐文心端53.3%。经典五粮液补齐文心16.7%和DeepSeek 20%，Top1向飞天茅台42%靠拢。39度五粮液补齐豆包13.3%，Top1向国窖1573的28%靠拢。
+              普五八代守住NO.1，Top1从9.3%向飞天茅台20%靠拢，补齐文心端53.3%。经典五粮液守住NO.2，补齐文心端30%，Top1从12.7%向飞天茅台35.3%靠拢。39度五粮液补齐通义端13.3%，Top1从7.3%向国窖1573的27.3%靠拢。
             </p>
           </div>
         </div>
